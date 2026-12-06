@@ -1,0 +1,3339 @@
+<!DOCTYPE html>
+<html lang="vi" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Học cùng Cô Nguyệt Anh | Tiếng Trung HSK 3.0 • Tiếng Anh cho trẻ em • Tiếng Việt cho người nước ngoài</title>
+  <meta name="description" content="Đào tạo ngoại ngữ trực tuyến qua Google Meet cùng Giáo viên & Gia sư Lê Nguyệt Anh (HSK 5 272/300). Thứ 2 – Thứ 6, nghỉ Thứ 7 & Chủ Nhật, học thử miễn phí 0 VNĐ, có Video Record.">
+
+  <!-- Load Tailwind CSS and Google Fonts -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Noto+Serif+SC:wght@400;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+
+  <!-- Tailwind theme tokens for fonts and ocean color palette -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Be Vietnam Pro"', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            simsun: ['"Noto Serif SC"', 'serif'],
+          },
+          colors: {
+            ocean: {
+              950: '#0C2444',
+              900: '#103460',
+              800: '#1E40AF',
+              700: '#1D4ED8',
+              600: '#2563EB',
+              500: '#0284C7',
+              100: '#DBEAFE',
+              50: '#F4F8FF',
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Global box-sizing and horizontal overflow prevention */
+    *, *::before, *::after { box-sizing: border-box; }
+    html {
+      font-size: clamp(14.5px, 0.2vw + 14px, 16px);
+      overflow-x: clip;
+      max-width: 100%;
+      width: 100%;
+      -webkit-text-size-adjust: 100%;
+      text-size-adjust: 100%;
+    }
+    body, h3, h4, p, li, td, th, label, input, select, textarea, button, a, span, div, pre {
+      font-family: 'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+    body {
+      background-color: #F7FAFF;
+      color: #132A46;
+      font-weight: 400;
+      font-size: 1rem;
+      line-height: 1.72;
+      letter-spacing: 0.004em;
+      overflow-x: clip;
+      max-width: 100%;
+      width: 100%;
+      padding-left: env(safe-area-inset-left);
+      padding-right: env(safe-area-inset-right);
+    }
+
+    /* Editorial display typography */
+    h1, h2, .font-heading {
+      font-family: 'Playfair Display', Georgia, serif !important;
+      letter-spacing: -0.01em;
+      text-wrap: balance;
+    }
+    h1 {
+      font-size: clamp(1.45rem, 2.3vw + 0.85rem, 2.1875rem) !important;
+      line-height: 1.38 !important;
+    }
+    h2 { line-height: 1.35 !important; }
+    .section-heading-single {
+      font-size: clamp(1.3rem, 1.9vw + 0.75rem, 1.9rem);
+      line-height: 1.34 !important;
+    }
+    h3, h4 {
+      font-family: 'Be Vietnam Pro', sans-serif !important;
+      line-height: 1.36 !important;
+    }
+
+    /* Unified Latin & numeric font across VI & EN */
+    .num-zero,
+    .latin-num-font {
+      font-family: 'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, sans-serif !important;
+      font-variant-numeric: lining-nums tabular-nums;
+      letter-spacing: 0.004em;
+    }
+
+    /* Accessible touch target sizes and responsive media */
+    button, a.inline-flex, a.block, [role="button"], input, select, textarea {
+      min-height: 44px;
+    }
+    button, a.inline-flex, a.block, [role="button"] {
+      min-width: 44px;
+    }
+    .lang-pill-btn {
+      min-height: 44px;
+      min-width: 44px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+    img, svg, video, iframe { max-width: 100%; }
+    img { height: auto; }
+
+    /* Unified Chinese typography using Noto Serif SC with clear regular vs. bold weight contrast */
+    html[lang="zh"] body,
+    html[lang="zh"] h3,
+    html[lang="zh"] h4,
+    html[lang="zh"] p,
+    html[lang="zh"] span,
+    html[lang="zh"] a,
+    html[lang="zh"] button,
+    html[lang="zh"] input,
+    html[lang="zh"] select,
+    html[lang="zh"] textarea,
+    html[lang="zh"] label,
+    html[lang="zh"] li,
+    html[lang="zh"] td,
+    html[lang="zh"] th,
+    html[lang="zh"] div,
+    html[lang="zh"] pre,
+    html[lang="zh"] .num-zero,
+    html[lang="zh"] .latin-num-font,
+    html[lang="zh"] .en-in-zh,
+    html[lang="zh"] input::placeholder,
+    html[lang="zh"] textarea::placeholder,
+    .zh-font {
+      font-family: "Noto Serif SC", serif !important;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    html[lang="zh"] h1,
+    html[lang="zh"] h2,
+    html[lang="zh"] .font-heading {
+      font-family: "Noto Serif SC", serif !important;
+      font-variant-numeric: lining-nums tabular-nums;
+      font-weight: 700 !important;
+      line-height: 1.38 !important;
+    }
+    html[lang="zh"] body {
+      font-size: 1rem;
+      font-weight: 400;
+      letter-spacing: 0.015em;
+      line-height: 1.78;
+    }
+    html[lang="zh"] p,
+    html[lang="zh"] li,
+    html[lang="zh"] label,
+    html[lang="zh"] input,
+    html[lang="zh"] select,
+    html[lang="zh"] textarea,
+    html[lang="zh"] pre,
+    html[lang="zh"] span,
+    html[lang="zh"] a,
+    html[lang="zh"] button {
+      font-weight: 400;
+    }
+    html[lang="zh"] .font-bold,
+    html[lang="zh"] .font-semibold,
+    html[lang="zh"] a.font-bold,
+    html[lang="zh"] button.font-semibold,
+    html[lang="zh"] [data-i18n="heroBtnTrial"],
+    html[lang="zh"] [data-i18n="heroBtnCourses"],
+    html[lang="zh"] [data-i18n="btnViewMore"],
+    html[lang="zh"] [data-i18n="btnChooseCourse"],
+    html[lang="zh"] [data-i18n="c1H1Label"],
+    html[lang="zh"] [data-i18n="c1H1Price"],
+    html[lang="zh"] [data-i18n="c1H2Label"],
+    html[lang="zh"] [data-i18n="c1H2Price"],
+    html[lang="zh"] [data-i18n="c1H3Label"],
+    html[lang="zh"] [data-i18n="c1H3Price"],
+    html[lang="zh"] [data-i18n="c2H1Label"],
+    html[lang="zh"] [data-i18n="c2H1Price"],
+    html[lang="zh"] [data-i18n="c2H2Label"],
+    html[lang="zh"] [data-i18n="c2H2Price"],
+    html[lang="zh"] [data-i18n="c2H3Label"],
+    html[lang="zh"] [data-i18n="c2H3Price"],
+    html[lang="zh"] [data-i18n="c3H1Label"],
+    html[lang="zh"] [data-i18n="c3H1Price"],
+    html[lang="zh"] [data-i18n="c3H2Label"],
+    html[lang="zh"] [data-i18n="c3H2Price"],
+    html[lang="zh"] [data-i18n="c3H3Label"],
+    html[lang="zh"] [data-i18n="c3H3Price"],
+    html[lang="zh"] [data-i18n="m3KidsRow"],
+    html[lang="zh"] [data-i18n="m3KidsPrice"],
+    html[lang="zh"] [data-i18n="m3ViRow"],
+    html[lang="zh"] [data-i18n="m3ViPrice"],
+    html[lang="zh"] [data-i18n="spotTag"],
+    html[lang="zh"] [data-i18n="sched1Course"],
+    html[lang="zh"] [data-i18n="sched1"],
+    html[lang="zh"] [data-i18n="sched2Course"],
+    html[lang="zh"] [data-i18n="sched2"],
+    html[lang="zh"] [data-i18n="sched3Course"],
+    html[lang="zh"] [data-i18n="sched3"] {
+      font-weight: 700 !important;
+    }
+    html[lang="zh"] h3,
+    html[lang="zh"] h4 {
+      font-family: "Noto Serif SC", serif !important;
+      font-weight: 600 !important;
+      line-height: 1.38 !important;
+    }
+    html[lang="zh"] strong,
+    html[lang="zh"] b {
+      font-family: "Noto Serif SC", serif !important;
+      font-weight: 700 !important;
+    }
+
+    /* Bright ocean-to-sky hero backdrop */
+    .hero-bright-bg {
+      background:
+        radial-gradient(circle at 12% 16%, rgba(14, 165, 233, 0.16) 0%, transparent 45%),
+        radial-gradient(circle at 88% 82%, rgba(245, 158, 11, 0.14) 0%, transparent 45%),
+        linear-gradient(135deg, #EBF5FF 0%, #FFFFFF 52%, #E0F2FE 100%);
+      color: #0F294A;
+    }
+    .hero-bright-bg h1 {
+      color: #0B2447 !important;
+    }
+    .hero-bright-bg p {
+      color: #334E68 !important;
+    }
+
+    /* Class format cards & interactive cards */
+    .model-card {
+      min-width: 0;
+      overflow: hidden !important;
+      border: 1.5px solid #BAE6FD;
+      --mx: 50%;
+      --my: 50%;
+      --glow-rgb: 125, 211, 252;
+      --hover-border: #38BDF8;
+      background-color: #FFFFFF;
+      background-image: none;
+      transition: border-color 0.22s ease, box-shadow 0.22s ease, transform 0.22s ease;
+    }
+    .model-card:hover {
+      border-color: var(--hover-border);
+      background-image: radial-gradient(320px circle at var(--mx) var(--my), rgba(var(--glow-rgb), 0.28), rgba(var(--glow-rgb), 0.08) 58%, transparent 80%);
+      box-shadow: 0 0 0 3px rgba(var(--glow-rgb), 0.38), 0 16px 32px -10px rgba(var(--glow-rgb), 0.25);
+      transform: translateY(-3px);
+    }
+
+    .hover-glow-card {
+      position: relative;
+      overflow: hidden;
+      --mx: 50%;
+      --my: 50%;
+      --glow-rgb: 125, 211, 252;
+      --hover-border: #38BDF8;
+      background-image: none;
+      transition: border-color 0.22s ease, box-shadow 0.22s ease, transform 0.22s ease, background-color 0.22s ease;
+    }
+    .hover-glow-card:hover {
+      border-color: var(--hover-border) !important;
+      background-image: radial-gradient(300px circle at var(--mx) var(--my), rgba(var(--glow-rgb), 0.34), rgba(var(--glow-rgb), 0.1) 58%, transparent 82%);
+      box-shadow: 0 0 0 3.5px rgba(var(--glow-rgb), 0.44), 0 14px 28px -8px rgba(var(--glow-rgb), 0.28);
+      transform: translateY(-2.5px);
+    }
+
+    .detail-hover-item {
+      position: relative;
+      --mx: 50%;
+      --my: 50%;
+      --glow-rgb: 125, 211, 252;
+      --hover-border: #38BDF8;
+      background-image: none;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease, background-color 0.2s ease;
+    }
+    .detail-hover-item:hover {
+      border-color: var(--hover-border) !important;
+      background-image: radial-gradient(260px circle at var(--mx) var(--my), rgba(var(--glow-rgb), 0.32), rgba(var(--glow-rgb), 0.09) 60%, transparent 82%);
+      box-shadow: 0 0 0 3px rgba(var(--glow-rgb), 0.42), 0 10px 22px -6px rgba(var(--glow-rgb), 0.26);
+      transform: translateY(-2px);
+    }
+
+    .form-field-hover {
+      transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease, background-color 0.2s ease;
+    }
+    .form-field-hover:hover {
+      border-color: #38BDF8 !important;
+      background-color: #F0F9FF;
+      box-shadow: 0 0 0 3px rgba(125, 211, 252, 0.38), 0 8px 18px -6px rgba(56, 189, 248, 0.22);
+      transform: translateY(-1.5px);
+    }
+
+    .glow-tone-sky { --glow-rgb: 125, 211, 252; --hover-border: #38BDF8; }
+    .glow-tone-emerald { --glow-rgb: 110, 231, 183; --hover-border: #34D399; }
+    .glow-tone-amber { --glow-rgb: 252, 211, 77; --hover-border: #FBBF24; }
+    .glow-tone-teal { --glow-rgb: 94, 234, 212; --hover-border: #2DD4BF; }
+    .glow-tone-indigo { --glow-rgb: 165, 180, 252; --hover-border: #818CF8; }
+
+    .hover-lift-btn {
+      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;
+    }
+    .hover-lift-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 0 0 3px rgba(125, 211, 252, 0.35), 0 10px 20px -6px rgba(15, 41, 74, 0.22);
+    }
+
+    section, header, footer, main, article, aside, div, form, pre { max-width: 100%; }
+    section, header, footer { overflow-x: clip !important; }
+    .grid, .flex { max-width: 100%; }
+    .grid > *, .flex > * { min-width: 0; }
+    .model-card, .model-card * {
+      min-width: 0;
+      max-width: 100%;
+      overflow-wrap: break-word;
+      word-break: normal;
+    }
+    pre {
+      white-space: pre-wrap !important;
+      overflow-wrap: anywhere !important;
+      word-break: break-word !important;
+    }
+
+    @media (max-width: 639px) {
+      .section-heading-single { font-size: clamp(1.25rem, 5.2vw, 1.55rem); }
+      #rules-schedule .whitespace-nowrap, #models .whitespace-nowrap { white-space: normal !important; }
+      #rules-schedule .flex.items-center.justify-between { flex-wrap: wrap; gap: 0.25rem; }
+      .lang-pill-btn { min-width: 38px; padding-left: 0.625rem; padding-right: 0.625rem; }
+    }
+    @media (min-width: 640px) and (max-width: 1023px) {
+      section { scroll-margin-top: 5.5rem; }
+      .section-heading-single { font-size: clamp(1.45rem, 3vw, 1.8rem); }
+    }
+    @media (min-width: 1024px) and (max-width: 1279px) {
+      header .max-w-6xl, section .max-w-6xl, footer .max-w-6xl { max-width: 100%; padding-left: 2rem; padding-right: 2rem; }
+      .section-heading-single { font-size: clamp(1.55rem, 2.2vw, 1.95rem); }
+    }
+    @media (min-width: 1280px) {
+      header .max-w-6xl, section .max-w-6xl, footer .max-w-6xl { max-width: 72rem; }
+      .section-heading-single { font-size: clamp(1.55rem, 2.2vw, 1.95rem); }
+    }
+
+    .date-picker-trigger {
+      position: relative;
+      width: 36px;
+      height: 36px;
+      min-width: 36px !important;
+      min-height: 36px !important;
+      border-radius: 10px;
+      background-color: #FFFFFF;
+      border: 1px solid #BFDBFE;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      overflow: hidden;
+      cursor: pointer;
+    }
+    .date-picker-trigger:hover { background-color: #EFF6FF; border-color: #38BDF8; }
+    .date-picker-trigger input[type="date"] {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      min-width: 0 !important;
+      min-height: 0 !important;
+      font-size: 0 !important;
+      color: transparent !important;
+      background: transparent !important;
+      border: 0 !important;
+      padding: 0 !important;
+      margin: 0 !important;
+      opacity: 0;
+      -webkit-appearance: none;
+      appearance: none;
+      cursor: pointer;
+    }
+    .date-picker-trigger input[type="date"]::-webkit-datetime-edit,
+    .date-picker-trigger input[type="date"]::-webkit-datetime-edit-fields-wrapper,
+    .date-picker-trigger input[type="date"]::-webkit-datetime-edit-text,
+    .date-picker-trigger input[type="date"]::-webkit-datetime-edit-month-field,
+    .date-picker-trigger input[type="date"]::-webkit-datetime-edit-day-field,
+    .date-picker-trigger input[type="date"]::-webkit-datetime-edit-year-field,
+    .date-picker-trigger input[type="date"]::-webkit-inner-spin-button,
+    .date-picker-trigger input[type="date"]::-webkit-clear-button {
+      display: none !important;
+      opacity: 0 !important;
+    }
+    .date-picker-trigger input[type="date"]::-webkit-calendar-picker-indicator {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      margin: 0;
+      padding: 0;
+      opacity: 0;
+      cursor: pointer;
+    }
+
+    /* Ensure EN/VI/ZH tuition rows in #models wrap cleanly inside cards without right-edge overflow */
+    #models [data-i18n$="Price"] {
+      white-space: normal !important;
+      overflow-wrap: anywhere !important;
+      word-break: break-word !important;
+      min-width: 0 !important;
+      max-width: 100% !important;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-blue-100 selection:text-ocean-900">
+
+  <!-- TOAST NOTIFICATION -->
+  <div id="toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-[70] transform translate-y-12 opacity-0 transition-all duration-300 pointer-events-none">
+    <div class="bg-ocean-700 text-white px-5 py-3.5 rounded-2xl shadow-xl border border-blue-300/40 flex items-center gap-2.5">
+      <svg class="w-5 h-5 text-sky-200 flex-shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+      </svg>
+      <span id="toast-msg" class="text-xs sm:text-sm font-semibold">Đã cập nhật!</span>
+    </div>
+  </div>
+
+  <!-- STICKY HEADER & LANGUAGE SWITCHER -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-blue-100">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center gap-3 h-16 sm:h-20">
+        <a href="#" class="flex items-center gap-3 min-w-0">
+          <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-ocean-700 to-ocean-500 text-white flex items-center justify-center font-heading font-bold text-base shadow-xs shrink-0">
+            NA
+          </div>
+          <div class="min-w-0">
+            <span data-i18n="brandName" class="block font-heading font-bold text-ocean-950 text-sm sm:text-[15.5px] leading-tight truncate">Học cùng Cô Nguyệt Anh</span>
+            <span data-i18n="brandSub" class="block text-[11px] font-medium text-ocean-600 truncate">Google Meet • Có Video Record</span>
+          </div>
+        </a>
+
+        <nav class="hidden md:flex items-center gap-5">
+          <a href="#teacher" data-i18n="navTeacher" class="text-[13px] font-medium text-slate-600 hover:text-ocean-600 transition-colors whitespace-nowrap">Về Giáo viên</a>
+          <a href="#models" data-i18n="navModels" class="text-[13px] font-medium text-slate-600 hover:text-ocean-600 transition-colors whitespace-nowrap">Khóa học &amp; Học phí</a>
+          <a href="#rules-schedule" data-i18n="navRules" class="text-[13px] font-medium text-slate-600 hover:text-ocean-600 transition-colors whitespace-nowrap">Nội quy &amp; Lịch học</a>
+          <a href="#trial-contact" data-i18n="navRegister" class="text-xs font-semibold text-white bg-ocean-600 hover:bg-ocean-700 px-4 py-2.5 rounded-xl shadow-xs transition-colors whitespace-nowrap">Học thử <span class="num-zero">0</span> VNĐ</a>
+        </nav>
+
+        <div class="flex items-center gap-2 shrink-0">
+          <div class="flex items-center bg-ocean-50 p-1 rounded-full border border-blue-200 text-xs font-semibold">
+            <button type="button" onclick="setLanguage('vi')" id="lang-vi" class="lang-pill-btn px-3 py-2 rounded-full bg-ocean-600 text-white shadow-xs transition-all">VI</button>
+            <button type="button" onclick="setLanguage('en')" id="lang-en" class="lang-pill-btn px-3 py-2 rounded-full text-slate-600 hover:text-ocean-600 transition-all">EN</button>
+            <button type="button" onclick="setLanguage('zh')" id="lang-zh" class="lang-pill-btn px-3 py-2 rounded-full text-slate-600 hover:text-ocean-600 transition-all zh-font">中文</button>
+          </div>
+          <button type="button" onclick="toggleMobileMenu()" class="md:hidden w-11 h-11 flex items-center justify-center rounded-xl text-ocean-900 hover:bg-ocean-50" aria-label="Menu">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile navigation drawer -->
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-blue-100 px-4 py-3 space-y-1.5 shadow-md">
+      <a href="#teacher" onclick="toggleMobileMenu()" data-i18n="navTeacher" class="block px-4 py-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-ocean-50">Về Giáo viên</a>
+      <a href="#models" onclick="toggleMobileMenu()" data-i18n="navModels" class="block px-4 py-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-ocean-50">Khóa học &amp; Học phí</a>
+      <a href="#rules-schedule" onclick="toggleMobileMenu()" data-i18n="navRules" class="block px-4 py-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-ocean-50">Nội quy &amp; Lịch học</a>
+      <a href="#trial-contact" onclick="toggleMobileMenu()" data-i18n="navRegister" class="block px-4 py-2.5 rounded-xl text-sm font-semibold text-white bg-ocean-600 text-center">Học thử <span class="num-zero">0</span> VNĐ</a>
+    </div>
+  </header>
+
+  <!-- 1. HERO SECTION -->
+  <section class="hero-bright-bg py-12 sm:py-16 lg:py-20 border-b border-blue-100 overflow-x-clip">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 lg:px-10">
+      <div class="grid grid-cols-1 lg:grid-cols-[repeat(12,minmax(0,1fr))] gap-8 lg:gap-10 items-center">
+        <div class="lg:col-span-7 space-y-5">
+          <div class="inline-flex items-center gap-2 bg-white border border-blue-200 text-ocean-700 px-4 py-1.5 rounded-full text-xs font-semibold tracking-wide shadow-2xs">
+            <span class="w-2 h-2 rounded-full bg-ocean-600 shrink-0"></span>
+            <span data-i18n="heroBadge">HỌC THỬ MIỄN PHÍ <span class="num-zero">0</span> VNĐ • GOOGLE MEET</span>
+          </div>
+
+          <h1 data-i18n="heroTitle" class="font-heading text-[25px] sm:text-[31px] lg:text-[35px] font-bold text-ocean-950">
+            Học cùng Cô Nguyệt Anh — Tiếng Trung HSK 3.0, Tiếng Anh cho trẻ em &amp; Tiếng Việt cho người nước ngoài
+          </h1>
+
+          <p data-i18n="heroSub" class="text-[14px] sm:text-[15px] text-slate-600 leading-[1.75]">
+            Lớp học trực tuyến tương tác cao qua Google Meet, có đầy đủ Video Record xem lại bài học sau mỗi buổi, lộ trình linh hoạt từ Thứ 2 đến Thứ 6 (nghỉ Thứ 7 &amp; Chủ Nhật).
+          </p>
+
+          <div class="flex flex-wrap gap-3 pt-1">
+            <a href="#trial-contact" class="inline-flex items-center justify-center gap-2 bg-amber-400 hover:bg-amber-300 text-slate-950 font-bold text-sm sm:text-[15px] px-7 py-3.5 rounded-xl shadow-lg transition-all">
+              <span data-i18n="heroBtnTrial">Đăng ký học thử <span class="num-zero">0</span> VNĐ</span>
+              <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"/>
+              </svg>
+            </a>
+            <a href="#models" class="inline-flex items-center justify-center gap-2 bg-white hover:bg-sky-50 text-ocean-700 border-2 border-blue-200 font-bold text-sm sm:text-[15px] px-7 py-3.5 rounded-xl shadow-xs transition-all">
+              <span data-i18n="heroBtnCourses">Chọn khóa học &amp; Tạo mã QR</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 grid grid-cols-1 gap-3.5">
+          <div class="hover-glow-card bg-white rounded-2xl border border-blue-200/80 p-4 sm:p-5 shadow-2xs flex items-center gap-4">
+            <div class="w-11 h-11 rounded-xl bg-blue-50 text-ocean-600 flex items-center justify-center shrink-0">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 10.5l4.72-4.72a.75.75 0 011.28.53v11.38a.75.75 0 01-1.28.53l-4.72-4.72M4.5 18.75h9a2.25 2.25 0 002.25-2.25v-9a2.25 2.25 0 00-2.25-2.25h-9A2.25 2.25 0 002.25 7.5v9a2.25 2.25 0 002.25 2.25z"/>
+              </svg>
+            </div>
+            <div>
+              <h3 data-i18n="val1Title" class="text-sm sm:text-base font-bold text-ocean-950">Trực tuyến Google Meet • 60 phút mỗi buổi</h3>
+              <p data-i18n="val1Desc" class="text-xs sm:text-[13px] text-slate-600 mt-0.5">Tương tác trực tiếp, sửa phát âm &amp; luyện phản xạ ngay tại lớp.</p>
+            </div>
+          </div>
+
+          <div class="hover-glow-card glow-tone-sky bg-white rounded-2xl border border-sky-200/90 p-4 sm:p-5 shadow-2xs flex items-center gap-4">
+            <div class="w-11 h-11 rounded-xl bg-sky-50 text-ocean-500 flex items-center justify-center shrink-0">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15.91 11.672a.375.375 0 010 .656l-5.603 3.113a.375.375 0 01-.557-.328V8.887c0-.286.307-.466.557-.327l5.603 3.112z"/>
+              </svg>
+            </div>
+            <div>
+              <h3 data-i18n="val2Title" class="text-sm sm:text-base font-bold text-ocean-950">Có Video Record &amp; Audio Bài khóa</h3>
+              <p data-i18n="val2Desc" class="text-xs sm:text-[13px] text-slate-600 mt-0.5">Dễ dàng xem lại toàn bộ nội dung bài giảng và ôn tập mọi lúc.</p>
+            </div>
+          </div>
+
+          <div class="hover-glow-card glow-tone-emerald bg-white rounded-2xl border border-emerald-200 p-4 sm:p-5 shadow-2xs flex items-center gap-4">
+            <div class="w-11 h-11 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center shrink-0">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+              </svg>
+            </div>
+            <div>
+              <h3 data-i18n="val3Title" class="text-sm sm:text-base font-bold text-ocean-950">Học thử miễn phí <span class="num-zero">0</span> VNĐ trước</h3>
+              <p data-i18n="val3Desc" class="text-xs sm:text-[13px] text-slate-600 mt-0.5">Trải nghiệm 1 buổi thực tế với cô trước khi quyết định đăng ký.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. TEACHER CREDENTIALS & PROFILE -->
+  <section id="teacher" class="py-14 sm:py-18 bg-white border-b border-blue-100 overflow-x-clip">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 lg:px-10">
+      <div class="mb-8">
+        <span data-i18n="teacherPill" class="inline-block text-xs font-semibold uppercase tracking-wider text-ocean-600 bg-ocean-50 border border-blue-100 px-3.5 py-1 rounded-full mb-2.5">
+          Học vấn &amp; Năng lực giảng dạy
+        </span>
+        <h2 data-i18n="teacherTitle" class="font-heading section-heading-single font-bold text-ocean-950">
+          Giáo Viên &amp; Gia Sư Lê Nguyệt Anh (黎月英)
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-[repeat(2,minmax(0,1fr))] lg:grid-cols-[repeat(4,minmax(0,1fr))] gap-4 items-stretch mb-6">
+        <div class="hover-glow-card rounded-2xl bg-ocean-50/80 border border-blue-200 p-5 flex flex-col justify-between">
+          <div>
+            <span data-i18n="statEduTag" class="block text-[11px] font-semibold uppercase tracking-wide text-ocean-600">Học vấn chính quy</span>
+            <h3 data-i18n="statEduTitle" class="text-[15px] font-bold text-ocean-950 mt-1.5">Cử nhân Ngôn ngữ Anh (Song ngữ Anh – Trung)</h3>
+          </div>
+          <span data-i18n="statEduSub" class="inline-block self-start mt-3 text-[10.5px] sm:text-[11px] font-semibold text-ocean-800 bg-blue-100 px-2.5 py-1 rounded-md sm:whitespace-nowrap">Loại Giỏi • ĐH Nha Trang</span>
+        </div>
+
+        <div class="hover-glow-card glow-tone-sky rounded-2xl bg-sky-50/80 border border-sky-200 p-5 flex flex-col justify-between">
+          <div>
+            <span data-i18n="statHskTag" class="block text-[11px] font-semibold uppercase tracking-wide text-sky-700">Chứng chỉ Hán ngữ</span>
+            <div class="font-heading text-3xl font-bold text-ocean-950 mt-1.5 leading-none latin-num-font">
+              272<span class="text-sm font-normal text-slate-500"> / 300</span>
+            </div>
+          </div>
+          <span data-i18n="statHskSub" class="inline-block self-start mt-3 text-[11px] font-semibold bg-sky-100 text-sky-800 px-2.5 py-1 rounded-md latin-num-font">HSK5</span>
+        </div>
+
+        <div class="hover-glow-card glow-tone-amber rounded-2xl bg-amber-50/80 border border-amber-300 p-5 flex flex-col justify-between">
+          <div>
+            <span data-i18n="statHskkTag" class="block text-[11px] font-semibold uppercase tracking-wide text-amber-800">Khẩu ngữ Hán ngữ</span>
+            <div class="font-heading text-3xl font-bold text-ocean-950 mt-1.5 leading-none latin-num-font">
+              63<span class="text-sm font-normal text-slate-500"> / 100</span>
+            </div>
+          </div>
+          <span data-i18n="statHskkSub" class="inline-block self-start mt-3 text-[11px] font-semibold bg-amber-100 text-amber-800 px-2.5 py-1 rounded-md">HSKK Cao cấp</span>
+        </div>
+
+        <div class="hover-glow-card glow-tone-teal rounded-2xl bg-teal-50/70 border border-teal-200 p-5 flex flex-col justify-between">
+          <div>
+            <span data-i18n="statPedTag" class="block text-[11px] font-semibold uppercase tracking-wide text-teal-800">Nghiệp vụ &amp; Quốc tế</span>
+            <h3 data-i18n="statPedTitle" class="text-[15px] font-bold text-ocean-950 mt-1.5">Chứng chỉ Sư phạm (Loại Giỏi) &amp; Thực tập NCCU Đài Loan</h3>
+          </div>
+          <span data-i18n="statPedSub" class="inline-block self-start mt-3 text-[11px] font-semibold bg-teal-100 text-teal-900 px-2.5 py-1 rounded-md">Đại biểu APEC • Đài Bắc</span>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-[repeat(2,minmax(0,1fr))] gap-5 items-stretch">
+        <div class="hover-glow-card rounded-2xl bg-ocean-50/70 border border-blue-200 p-5 sm:p-6 space-y-2.5 text-[13px] text-slate-700 leading-relaxed">
+          <h3 data-i18n="cred1Title" class="font-bold text-ocean-950 text-sm sm:text-[15px]">1. Học vấn &amp; Chứng chỉ ngoại ngữ</h3>
+          <p data-i18n="cred1Item1">• <strong>Cử nhân Ngôn ngữ Anh (Song ngữ Anh – Trung) loại Giỏi</strong> – ĐH Nha Trang (GPA 3.49/4.00).</p>
+          <p data-i18n="cred1Item2">• <strong>HSK 5 (272/300)</strong> &amp; <strong>HSKK Cao cấp (63/100)</strong>.</p>
+        </div>
+
+        <div class="hover-glow-card glow-tone-sky rounded-2xl bg-sky-50/70 border border-sky-200 p-5 sm:p-6 space-y-2.5 text-[13px] text-slate-700 leading-relaxed">
+          <h3 data-i18n="cred2Title" class="font-bold text-ocean-950 text-sm sm:text-[15px]">2. Chứng chỉ Sư phạm &amp; Đào tạo quốc tế</h3>
+          <p data-i18n="cred2Item1">• <strong>Chứng nhận Bồi dưỡng Nghiệp vụ Sư phạm (Loại Giỏi – ĐTB 8,93/10)</strong> – 10/2026 – ĐH Sư phạm Hà Nội 2.</p>
+          <p data-i18n="cred2Item2">• <strong>Chứng nhận "Lớp học Tiếng Trung Trực tuyến – Đào tạo Hè 2026"</strong> – 09/2026 – ĐH Bách khoa Ninh Ba.</p>
+          <p data-i18n="cred2Item3">• <strong>Giấy chứng nhận hoàn thành xuất sắc lớp HSK 7–9</strong> – 07/2026 – QTEDU &amp; Trại hè Quốc tế ĐH Hồ Bắc.</p>
+          <p data-i18n="cred2Item4">• <strong>Thực tập Giảng dạy Tiếng Trung Song ngữ 6 tuần</strong> – 04–06/2024 – NCCU Đài Loan &amp; ĐH Nha Trang.</p>
+        </div>
+
+        <div class="hover-glow-card glow-tone-amber rounded-2xl bg-amber-50/80 border border-amber-200 p-5 sm:p-6 space-y-2.5 text-[13px] text-slate-700 leading-relaxed">
+          <h3 data-i18n="cred3Title" class="font-bold text-ocean-950 text-sm sm:text-[15px]">3. Giải thưởng &amp; Đối ngoại</h3>
+          <p data-i18n="cred3Item1">• <strong>Sinh viên Giỏi toàn khóa 2021–2025</strong> – 07/2025 – ĐH Nha Trang.</p>
+          <p data-i18n="cred3Item2">• <strong>Đại biểu Thanh niên Quốc tế tại Diễn đàn APEC Đài Bắc</strong> – 11/2024.</p>
+          <p data-i18n="cred3Item3">• <strong>Lọt vào Top 10, đạt "Giải Khuyến khích" &amp; Giải "Video được yêu thích nhất"</strong> Cuộc thi Hùng biện Tiếng Trung ĐH Nha Trang – 05/2024.</p>
+        </div>
+
+        <div class="hover-glow-card glow-tone-teal rounded-2xl bg-teal-50/70 border border-teal-200 p-5 sm:p-6 space-y-2.5 text-[13px] text-slate-700 leading-relaxed">
+          <h3 data-i18n="cred4Title" class="font-bold text-ocean-950 text-sm sm:text-[15px]">4. Kinh nghiệm giảng dạy &amp; làm việc</h3>
+          <p data-i18n="cred4Item1">• <strong>Giáo viên &amp; Gia sư ngoại ngữ trực tuyến (2024–2026):</strong> HSK 1–4, YCT, HSKK, Tiếng Anh trẻ em, Tiếng Việt cho người nước ngoài.</p>
+          <p data-i18n="cred4Item2">• <strong>Phiên dịch viên đa ngôn ngữ Anh – Trung – Việt &amp; Chăm sóc khách hàng quốc tế (2023–2025).</strong></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. 3 CLASS FORMATS -->
+  <section id="models" class="py-14 sm:py-18 bg-ocean-50/50 border-b border-blue-100 overflow-x-clip">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 lg:px-10">
+      <div class="text-center max-w-3xl mx-auto mb-10">
+        <span data-i18n="modelsPill" class="inline-block text-xs font-semibold uppercase tracking-wider text-ocean-600 bg-white border border-blue-100 px-4 py-1.5 rounded-full mb-3">
+          Khóa học &amp; Học phí theo phân loại
+        </span>
+        <h2 data-i18n="modelsTitle" class="font-heading section-heading-single font-bold text-ocean-950">
+          3 Hình Thức Học Linh Hoạt
+        </h2>
+        <p data-i18n="modelsSub" class="text-sm text-slate-600 mt-2">
+          Chọn hình thức lớp phù hợp bên dưới, sau đó bấm <strong>Chọn khóa học</strong> để chọn cấp độ và hiển thị ngay cửa sổ mã VietQR VietinBank.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-[repeat(3,minmax(0,1fr))] gap-6 items-stretch">
+        <!-- CARD 1: LỚP TINH HOA (4-6 HV) -->
+        <div class="model-card rounded-3xl bg-white p-6 flex flex-col justify-between shadow-2xs">
+          <div class="space-y-4">
+            <div>
+              <span data-i18n="m1Tag" class="inline-block text-[11px] font-semibold uppercase tracking-wider text-ocean-700 bg-ocean-50 px-3 py-1 rounded-full border border-blue-200 mb-2.5">
+                NHÓM 4–6 HỌC VIÊN • SIÊU TIẾT KIỆM
+              </span>
+              <h3 data-i18n="m1Title" class="text-xl font-bold text-ocean-950">Lớp Tinh Hoa (4–6 học viên)</h3>
+              <p data-i18n="m1Summary" class="text-[13px] text-slate-600 mt-1 leading-relaxed">
+                Tương tác nhóm sôi nổi, luyện phản xạ đều đặn với chi phí tối ưu nhất.
+              </p>
+            </div>
+
+            <div class="rounded-2xl bg-ocean-50/80 border border-blue-100 px-4 py-3 divide-y divide-blue-100 text-[13px]">
+              <div class="flex flex-wrap items-center justify-between min-w-0 gap-x-3 gap-y-1 py-2.5 first:pt-0 last:pb-0">
+                <span data-i18n="c1H1Label" class="font-bold text-ocean-950"><span class="latin-num-font">HSK 1 3.0</span> <span class="text-xs font-normal text-slate-500 latin-num-font">(45 buổi)</span></span>
+                <span data-i18n="c1H1Price" class="font-bold text-ocean-700 latin-num-font whitespace-normal break-words min-w-0 text-right">79.000đ / buổi • 3.555.000đ</span>
+              </div>
+              <div class="flex flex-wrap items-center justify-between min-w-0 gap-x-3 gap-y-1 py-2.5 first:pt-0 last:pb-0">
+                <span data-i18n="c1H2Label" class="font-bold text-ocean-950"><span class="latin-num-font">HSK 2 3.0</span> <span class="text-xs font-normal text-slate-500 latin-num-font">(45 buổi)</span></span>
+                <span data-i18n="c1H2Price" class="font-bold text-ocean-700 latin-num-font whitespace-normal break-words min-w-0 text-right">89.000đ / buổi • 4.005.000đ</span>
+              </div>
+              <div class="flex flex-wrap items-center justify-between min-w-0 gap-x-3 gap-y-1 py-2.5 first:pt-0 last:pb-0">
+                <span data-i18n="c1H3Label" class="font-bold text-ocean-950"><span class="latin-num-font">HSK 3 3.0</span> <span class="text-xs font-normal text-slate-500 latin-num-font">(50 buổi)</span></span>
+                <span data-i18n="c1H3Price" class="font-bold text-ocean-700 latin-num-font whitespace-normal break-words min-w-0 text-right">119.000đ / buổi • 5.950.000đ</span>
+              </div>
+            </div>
+
+            <div data-i18n="m1TipBox" class="p-3.5 rounded-2xl bg-amber-50/90 border border-amber-200 text-xs text-slate-700 leading-relaxed space-y-1">
+              <p class="font-bold text-amber-900">💡 Rủ thêm bạn bè — Khai giảng sớm &amp; chọn giờ đẹp:</p>
+              <p>Rủ thêm bạn cùng đăng ký đủ nhóm 4–6 học viên để lớp khai giảng sớm và ưu tiên khung giờ thuận tiện nhất cho cả nhóm. Đóng trọn khóa 1 lần để giữ ổn định sĩ số.</p>
+            </div>
+          </div>
+
+          <div class="mt-6 flex items-center gap-2.5">
+            <button type="button" onclick="openModelDetailModal('elite')"
+                    class="px-4 py-3 rounded-xl bg-ocean-50 hover:bg-blue-100 text-ocean-800 border border-blue-200 text-xs sm:text-sm font-semibold transition-colors">
+              <span data-i18n="btnViewMore">Xem thêm</span>
+            </button>
+            <button type="button" onclick="openCoursePickerModal('elite')"
+                    class="flex-1 py-3 px-4 rounded-xl bg-ocean-600 hover:bg-ocean-700 text-white text-xs sm:text-sm font-semibold shadow-xs transition-colors">
+              <span data-i18n="btnChooseCourse">Chọn khóa học</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- CARD 2: LỚP SONG HÀNH (1:2) -->
+        <div class="model-card glow-tone-teal rounded-3xl bg-white p-6 flex flex-col justify-between shadow-2xs">
+          <div class="space-y-4">
+            <div>
+              <span data-i18n="m2Tag" class="inline-block text-[11px] font-semibold uppercase tracking-wider text-teal-800 bg-teal-50 px-3 py-1 rounded-full border border-teal-200 mb-2.5">
+                HỌC CÙNG BẠN ĐỒNG HÀNH (1:2)
+              </span>
+              <h3 data-i18n="m2Title" class="text-xl font-bold text-ocean-950">Lớp Song Hành (1:2)</h3>
+              <p data-i18n="m2Summary" class="text-[13px] text-slate-600 mt-1 leading-relaxed">
+                Dành cho 2 bạn cùng trình độ, linh hoạt sắp xếp lịch từ Thứ 2 đến Thứ 6.
+              </p>
+            </div>
+
+            <div class="rounded-2xl bg-ocean-50/80 border border-blue-100 px-4 py-3 divide-y divide-blue-100 text-[13px]">
+              <div class="flex flex-wrap items-center justify-between min-w-0 gap-x-3 gap-y-1 py-2.5 first:pt-0 last:pb-0">
+                <span data-i18n="c2H1Label" class="font-bold text-ocean-950"><span class="latin-num-font">HSK 1 3.0</span> <span class="text-xs font-normal text-slate-500 latin-num-font">(45 buổi)</span></span>
+                <span data-i18n="c2H1Price" class="font-bold text-ocean-700 latin-num-font whitespace-normal break-words min-w-0 text-right">109.000đ / buổi • 4.905.000đ</span>
+              </div>
+              <div class="flex flex-wrap items-center justify-between min-w-0 gap-x-3 gap-y-1 py-2.5 first:pt-0 last:pb-0">
+                <span data-i18n="c2H2Label" class="font-bold text-ocean-950"><span class="latin-num-font">HSK 2 3.0</span> <span class="text-xs font-normal text-slate-500 latin-num-font">(45 buổi)</span></span>
+                <span data-i18n="c2H2Price" class="font-bold text-ocean-700 latin-num-font whitespace-normal break-words min-w-0 text-right">129.000đ / buổi • 5.805.000đ</span>
+              </div>
+              <div class="flex flex-wrap items-center justify-between min-w-0 gap-x-3 gap-y-1 py-2.5 first:pt-0 last:pb-0">
+                <span data-i18n="c2H3Label" class="font-bold text-ocean-950"><span class="latin-num-font">HSK 3 3.0</span> <span class="text-xs font-normal text-slate-500 latin-num-font">(50 buổi)</span></span>
+                <span data-i18n="c2H3Price" class="font-bold text-ocean-700 latin-num-font whitespace-normal break-words min-w-0 text-right">169.000đ / buổi • 8.450.000đ</span>
+              </div>
+            </div>
+
+            <div data-i18n="m2TipBox" class="p-3.5 rounded-2xl bg-teal-50/70 border border-teal-200 text-xs text-slate-700 leading-relaxed">
+              <p>✓ Đóng trọn khóa hoặc linh hoạt đóng trước 50% học phí để chốt lịch học chính thức và giữ trọn ưu đãi cho 2 bạn lớp 1:2.</p>
+            </div>
+          </div>
+
+          <div class="mt-6 flex items-center gap-2.5">
+            <button type="button" onclick="openModelDetailModal('duo')"
+                    class="px-4 py-3 rounded-xl bg-ocean-50 hover:bg-blue-100 text-ocean-800 border border-blue-200 text-xs sm:text-sm font-semibold transition-colors">
+              <span data-i18n="btnViewMore">Xem thêm</span>
+            </button>
+            <button type="button" onclick="openCoursePickerModal('duo')"
+                    class="flex-1 py-3 px-4 rounded-xl bg-ocean-600 hover:bg-ocean-700 text-white text-xs sm:text-sm font-semibold shadow-xs transition-colors">
+              <span data-i18n="btnChooseCourse">Chọn khóa học</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- CARD 3: LỚP CÁ NHÂN HÓA (1:1) -->
+        <div class="model-card glow-tone-indigo rounded-3xl bg-white p-6 flex flex-col justify-between shadow-2xs">
+          <div class="space-y-4">
+            <div>
+              <span data-i18n="m3Tag" class="inline-block text-[11px] font-semibold uppercase tracking-wider text-indigo-800 bg-indigo-50 px-3 py-1 rounded-full border border-indigo-200 mb-2.5">
+                1 CÔ 1 TRÒ • 1:1
+              </span>
+              <h3 data-i18n="m3Title" class="text-xl font-bold text-ocean-950">Lớp Cá Nhân Hóa (1:1)</h3>
+              <p data-i18n="m3Summary" class="text-[13px] text-slate-600 mt-1 leading-relaxed">
+                Thiết kế giáo án riêng bám sát mục tiêu, linh hoạt lịch Thứ 2 – Thứ 6 và có thể thay đổi lịch linh hoạt trong tuần.
+              </p>
+            </div>
+
+            <div class="rounded-2xl bg-ocean-50/80 border border-blue-100 px-4 py-3 divide-y divide-blue-100 text-[12.5px]">
+              <div class="flex flex-wrap items-center justify-between min-w-0 gap-x-2 gap-y-0.5 py-2 first:pt-0 last:pb-0">
+                <span data-i18n="c3H1Label" class="font-bold text-ocean-950"><span class="latin-num-font">HSK 1 3.0</span> <span class="text-[11px] font-normal text-slate-500 latin-num-font">(45 buổi)</span></span>
+                <span data-i18n="c3H1Price" class="font-bold text-ocean-700 latin-num-font whitespace-normal break-words min-w-0 text-right">149.000đ / buổi • 6.705.000đ</span>
+              </div>
+              <div class="flex flex-wrap items-center justify-between min-w-0 gap-x-2 gap-y-0.5 py-2 first:pt-0 last:pb-0">
+                <span data-i18n="c3H2Label" class="font-bold text-ocean-950"><span class="latin-num-font">HSK 2 3.0</span> <span class="text-[11px] font-normal text-slate-500 latin-num-font">(45 buổi)</span></span>
+                <span data-i18n="c3H2Price" class="font-bold text-ocean-700 latin-num-font whitespace-normal break-words min-w-0 text-right">169.000đ / buổi • 7.605.000đ</span>
+              </div>
+              <div class="flex flex-wrap items-center justify-between min-w-0 gap-x-2 gap-y-0.5 py-2 first:pt-0 last:pb-0">
+                <span data-i18n="c3H3Label" class="font-bold text-ocean-950"><span class="latin-num-font">HSK 3 3.0</span> <span class="text-[11px] font-normal text-slate-500 latin-num-font">(50 buổi)</span></span>
+                <span data-i18n="c3H3Price" class="font-bold text-ocean-700 latin-num-font whitespace-normal break-words min-w-0 text-right">199.000đ / buổi • 9.950.000đ</span>
+              </div>
+              <div class="flex flex-wrap items-center justify-between min-w-0 gap-x-2 gap-y-0.5 py-2 first:pt-0 last:pb-0">
+                <span data-i18n="m3KidsRow" class="font-bold text-ocean-950">Tiếng Anh cho trẻ em <span class="text-[11px] font-normal text-slate-500 latin-num-font">(40 buổi)</span></span>
+                <span data-i18n="m3KidsPrice" class="font-bold text-ocean-700 latin-num-font whitespace-normal break-words min-w-0 text-right">159.000đ / buổi • 6.360.000đ</span>
+              </div>
+              <div class="flex flex-wrap items-center justify-between min-w-0 gap-x-2 gap-y-0.5 py-2 first:pt-0 last:pb-0">
+                <span data-i18n="m3ViRow" class="font-bold text-ocean-950">Tiếng Việt cho người nước ngoài <span class="text-[11px] font-normal text-slate-500 latin-num-font">(30 buổi)</span></span>
+                <span data-i18n="m3ViPrice" class="font-bold text-ocean-700 latin-num-font whitespace-normal break-words min-w-0 text-right">259.000đ / buổi • 7.770.000đ</span>
+              </div>
+            </div>
+
+            <div data-i18n="m3TipBox" class="p-3.5 rounded-2xl bg-indigo-50/70 border border-indigo-200 text-xs text-slate-700 leading-relaxed">
+              <p>✓ Đóng theo đợt 10 buổi/lần; riêng khóa 45 buổi chia 10 – 10 – 10 – 15 (đợt cuối 15 buổi). Có thể đóng trọn khóa hoặc đóng hết phần còn lại bất kỳ lúc nào; có thể thay đổi lịch linh hoạt trong tuần.</p>
+            </div>
+          </div>
+
+          <div class="mt-6 flex items-center gap-2.5">
+            <button type="button" onclick="openModelDetailModal('solo')"
+                    class="px-4 py-3 rounded-xl bg-ocean-50 hover:bg-blue-100 text-ocean-800 border border-blue-200 text-xs sm:text-sm font-semibold transition-colors">
+              <span data-i18n="btnViewMore">Xem thêm</span>
+            </button>
+            <button type="button" onclick="openCoursePickerModal('solo')"
+                    class="flex-1 py-3 px-4 rounded-xl bg-ocean-600 hover:bg-ocean-700 text-white text-xs sm:text-sm font-semibold shadow-xs transition-colors">
+              <span data-i18n="btnChooseCourse">Chọn khóa học</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. CLASSROOM RULES & TENTATIVE SCHEDULE -->
+  <section id="rules-schedule" class="py-14 sm:py-18 bg-white border-b border-blue-100 overflow-x-clip">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 lg:px-10">
+      <div class="grid grid-cols-1 lg:grid-cols-[repeat(12,minmax(0,1fr))] gap-8 items-stretch">
+        <div class="hover-glow-card lg:col-span-5 bg-ocean-50/70 rounded-3xl border border-blue-200 p-6 sm:p-7 flex flex-col justify-between space-y-4">
+          <div class="space-y-4">
+            <div class="flex items-center justify-between gap-2 border-b border-blue-100 pb-3.5">
+              <div>
+                <span data-i18n="spotTag" class="block text-xs font-semibold uppercase tracking-wider text-ocean-600">LỊCH HỌC DỰ KIẾN HSK 3.0</span>
+                <p data-i18n="spotMeta" class="text-xs text-slate-600 mt-0.5">60 phút mỗi buổi • Thứ 2 – Thứ 6 (Nghỉ Thứ 7 &amp; Chủ Nhật)</p>
+              </div>
+              <span data-i18n="spotStartLbl" class="px-3.5 py-1.5 rounded-xl bg-emerald-100 text-emerald-800 font-semibold text-xs whitespace-nowrap shrink-0 inline-flex items-center justify-center w-fit">Thứ 2 – Thứ 6</span>
+            </div>
+
+            <div class="space-y-3">
+              <div class="detail-hover-item px-3.5 py-3.5 rounded-2xl bg-white border border-blue-100 flex items-center justify-between gap-2 min-w-0">
+                <span data-i18n="sched1Course" class="text-xs font-bold text-ocean-950 whitespace-nowrap shrink-0"><span class="latin-num-font">HSK 1 3.0</span> <span class="text-[11px] font-normal text-slate-500 latin-num-font">(45 buổi)</span></span>
+                <span data-i18n="sched1" class="text-[11px] sm:text-xs font-semibold text-ocean-700 text-right whitespace-nowrap latin-num-font">Thứ 2 &amp; Thứ 4 • 19:00 – 20:00</span>
+              </div>
+              <div class="detail-hover-item px-3.5 py-3.5 rounded-2xl bg-white border border-blue-100 flex items-center justify-between gap-2 min-w-0">
+                <span data-i18n="sched2Course" class="text-xs font-bold text-ocean-950 whitespace-nowrap shrink-0"><span class="latin-num-font">HSK 2 3.0</span> <span class="text-[11px] font-normal text-slate-500 latin-num-font">(45 buổi)</span></span>
+                <span data-i18n="sched2" class="text-[11px] sm:text-xs font-semibold text-ocean-700 text-right whitespace-nowrap latin-num-font">Thứ 3 &amp; Thứ 5 • 20:00 – 21:00</span>
+              </div>
+              <div class="detail-hover-item px-3.5 py-3.5 rounded-2xl bg-white border border-blue-100 flex items-center justify-between gap-2 min-w-0">
+                <span data-i18n="sched3Course" class="text-xs font-bold text-ocean-950 whitespace-nowrap shrink-0"><span class="latin-num-font">HSK 3 3.0</span> <span class="text-[11px] font-normal text-slate-500 latin-num-font">(50 buổi)</span></span>
+                <span data-i18n="sched3" class="text-[11px] sm:text-xs font-semibold text-ocean-700 text-right whitespace-nowrap latin-num-font">Thứ 4 &amp; Thứ 6 • 20:00 – 21:00</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="space-y-3">
+            <div data-i18n="spotNoteBox" class="detail-hover-item glow-tone-amber text-xs text-slate-700 leading-relaxed bg-amber-50 border border-amber-200 rounded-2xl p-4 space-y-1.5">
+              <p>• <strong>Lớp nhóm 4–6 học viên:</strong> Khai giảng ngay khi đủ sĩ số (rủ thêm bạn bè để khai giảng sớm &amp; ưu tiên chọn giờ đẹp).</p>
+              <p>• <strong>Lớp 1:2 &amp; Lớp 1:1:</strong> Chủ động sắp xếp khung giờ linh hoạt từ Thứ 2 đến Thứ 6.</p>
+            </div>
+
+            <div data-i18n="spotExtraBox" class="detail-hover-item rounded-2xl bg-white border border-blue-100 p-4 space-y-2 text-xs text-slate-700 leading-relaxed">
+              <p class="font-bold text-ocean-950 text-[13px]">Quyền lợi đi kèm mỗi buổi học:</p>
+              <p>• Học trực tuyến qua <strong>Google Meet</strong>, sửa thanh điệu &amp; khẩu ngữ trực tiếp.</p>
+              <p>• Gửi đầy đủ <strong>Video Record</strong> bài giảng &amp; <strong>Audio Bài khóa</strong> ôn tập sau buổi.</p>
+              <p>• Trải nghiệm <strong>học thử miễn phí 0 VNĐ</strong> trước khi đăng ký chính thức.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="hover-glow-card lg:col-span-7 bg-white rounded-3xl border border-blue-100 p-6 sm:p-7 space-y-4 shadow-2xs">
+          <div class="border-b border-blue-100 pb-3.5">
+            <span data-i18n="rulesPill" class="block text-xs font-semibold uppercase tracking-wider text-ocean-600">Cam kết chất lượng &amp; Kỷ luật học tập</span>
+            <h2 data-i18n="rulesTitle" class="font-heading text-xl sm:text-2xl font-bold text-ocean-950 mt-0.5">Nội Quy &amp; Chính Sách Lớp Học</h2>
+          </div>
+
+          <div class="space-y-3 text-[13px] text-slate-700 leading-relaxed">
+            <div class="detail-hover-item p-4 rounded-2xl bg-ocean-50/70 border border-blue-100 space-y-1">
+              <h3 data-i18n="r1Title" class="font-bold text-ocean-950 text-sm">1. Chuẩn bị bài &amp; Ôn tập</h3>
+              <p data-i18n="r1a">• Sau mỗi buổi, học viên chủ động nghe lại file ghi âm/ghi hình (<strong>Record</strong>) và <strong>audio Bài khóa</strong> để luyện phát âm chuẩn ngữ điệu, luyện phản xạ trôi chảy trước buổi kế tiếp.</p>
+              <p data-i18n="r1b">• Hoàn thành đầy đủ <strong>bài tập về nhà</strong>; riêng các lớp <strong>HSK</strong> chủ động làm đầy đủ <strong>Sách bài tập</strong>.</p>
+            </div>
+
+            <div class="detail-hover-item p-4 rounded-2xl bg-ocean-50/70 border border-blue-100 space-y-1">
+              <h3 data-i18n="r2Title" class="font-bold text-ocean-950 text-sm">2. Chuyên cần &amp; Quy định nghỉ phép</h3>
+              <p data-i18n="r2a">• <strong>Lớp nhóm (4–6 học viên):</strong> Học theo lộ trình chung nên không tổ chức học bù riêng; học viên nghỉ buổi nào xem lại <strong>Video Record đầy đủ</strong> của buổi đó.</p>
+              <p data-i18n="r2b">• <strong>Lớp 1:1 &amp; 1:2:</strong> Báo nghỉ có phép trước giờ học <strong>tối thiểu 4 tiếng</strong> để sắp xếp học bù không trừ buổi; xin vào trễ 10–15 phút cần báo trước giờ học; vắng không phép hoặc báo sau giờ học sẽ <strong>trừ trực tiếp 1 buổi</strong> (tối đa <strong>5 buổi nghỉ mỗi khóa</strong>).</p>
+            </div>
+
+            <div class="detail-hover-item glow-tone-amber p-4 rounded-2xl bg-amber-50/70 border border-amber-200 space-y-1">
+              <h3 data-i18n="r3Title" class="font-bold text-ocean-950 text-sm">3. Bảo lưu &amp; Thời hạn đóng học phí</h3>
+              <p data-i18n="r3a">• Hỗ trợ bảo lưu khóa học <strong>tối đa 30 ngày</strong> (duy nhất <strong>1 lần mỗi khóa</strong>) trong trường hợp bất khả kháng.</p>
+              <p data-i18n="r3b">• <strong>Thời hạn đóng học phí:</strong> Hoàn tất học phí trước khi bắt đầu buổi học đầu tiên của mỗi khóa hoặc mỗi chặng.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. FINAL SECTION: FREE 0 VND TRIAL & DIRECT CONTACT CHANNELS -->
+  <section id="trial-contact" class="py-14 sm:py-20 bg-ocean-50/50 overflow-x-clip">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 lg:px-10">
+      <div class="text-center max-w-3xl mx-auto mb-10">
+        <span data-i18n="regPill" class="inline-block text-xs font-semibold uppercase tracking-wider text-emerald-700 bg-emerald-50 border border-emerald-200 px-4 py-1.5 rounded-full mb-3">
+          Trải nghiệm học thử 0 VNĐ • Không cần đóng phí trước
+        </span>
+        <h2 data-i18n="regTitle" class="font-heading section-heading-single font-bold text-ocean-950">
+          Đăng Ký Học Thử Miễn Phí <span class="num-zero">0</span> VNĐ &amp; Liên Hệ Cô
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-[repeat(12,minmax(0,1fr))] gap-8 items-start">
+        <div class="hover-glow-card lg:col-span-6 bg-white rounded-3xl border border-blue-200 p-6 sm:p-8 shadow-xs">
+          <div class="flex items-center justify-between gap-3 pb-4 mb-5 border-b border-blue-100">
+            <h3 data-i18n="formHeaderTrial" class="text-lg font-bold text-ocean-950">Phiếu Đăng Ký Học Thử <span class="num-zero">0</span> VNĐ</h3>
+            <span class="text-xs font-semibold bg-emerald-100 text-emerald-800 px-3 py-1 rounded-full num-zero">0 VNĐ</span>
+          </div>
+
+          <form id="trial-form" onsubmit="handleTrialSubmit(event)" class="space-y-4">
+            <div class="grid grid-cols-1 sm:grid-cols-[repeat(2,minmax(0,1fr))] gap-4">
+              <div>
+                <label for="trial-name" data-i18n="lblName" class="block text-xs font-semibold text-ocean-950 uppercase tracking-wide mb-1.5">Họ và tên học viên *</label>
+                <input type="text" id="trial-name" required oninput="updateTrialPreview()" placeholder="VD: Lê Nguyệt Anh" data-i18n-placeholder="phName"
+                       class="form-field-hover w-full px-4 py-3 rounded-xl bg-ocean-50/40 border border-blue-200 text-sm font-medium text-ocean-950 latin-num-font focus:outline-none focus:border-ocean-600">
+              </div>
+              <div>
+                <label for="trial-phone" data-i18n="lblPhone" class="block text-xs font-semibold text-ocean-950 uppercase tracking-wide mb-1.5">SĐT / Zalo / WeChat *</label>
+                <input type="text" id="trial-phone" required oninput="updateTrialPreview()" placeholder="VD: 0982 926 303" data-i18n-placeholder="phPhone"
+                       class="form-field-hover w-full px-4 py-3 rounded-xl bg-ocean-50/40 border border-blue-200 text-sm font-medium text-ocean-950 latin-num-font focus:outline-none focus:border-ocean-600">
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-[repeat(2,minmax(0,1fr))] gap-4">
+              <div>
+                <label for="trial-course" data-i18n="lblCourse" class="block text-xs font-semibold text-ocean-950 uppercase tracking-wide mb-1.5">Khóa học quan tâm *</label>
+                <select id="trial-course" required onchange="onTrialCourseChange()"
+                        class="form-field-hover w-full px-4 py-3 rounded-xl bg-ocean-50/40 border border-blue-200 text-sm font-semibold text-ocean-950 focus:outline-none focus:border-ocean-600">
+                  <option value="" data-placeholder-course selected>-- Chọn khóa học --</option>
+                  <option value="H1">HSK 1 3.0 (45 buổi)</option>
+                  <option value="H2">HSK 2 3.0 (45 buổi)</option>
+                  <option value="H3">HSK 3 3.0 (50 buổi)</option>
+                  <option value="TA Tre Em">Tiếng Anh cho trẻ em (40 buổi)</option>
+                  <option value="TV NNN">Tiếng Việt cho người nước ngoài (30 buổi)</option>
+                </select>
+              </div>
+              <div>
+                <label for="trial-model" data-i18n="lblModel" class="block text-xs font-semibold text-ocean-950 uppercase tracking-wide mb-1.5">Hình thức lớp *</label>
+                <select id="trial-model" required onchange="updateTrialPreview()"
+                        class="form-field-hover w-full px-4 py-3 rounded-xl bg-ocean-50/40 border border-blue-200 text-sm font-semibold text-ocean-950 focus:outline-none focus:border-ocean-600">
+                  <option value="" data-placeholder-model selected>-- Chọn hình thức lớp --</option>
+                  <option value="elite">Lớp Tinh Hoa (4–6 học viên)</option>
+                  <option value="duo">Lớp Song Hành (1:2)</option>
+                  <option value="solo">Lớp Cá Nhân Hóa (1:1)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-[repeat(2,minmax(0,1fr))] gap-4">
+              <div>
+                <label for="trial-date-input" data-i18n="lblTrialDate" class="block text-xs font-semibold text-ocean-950 uppercase tracking-wide mb-1.5">Ngày / Tháng / Năm *</label>
+                <div class="form-field-hover relative flex items-center justify-between w-full min-h-[48px] rounded-xl bg-ocean-50/40 border border-blue-200 focus-within:border-ocean-600 px-3.5 py-2 gap-2 overflow-hidden">
+                  <div class="flex items-center gap-1.5 min-w-0 flex-1 pr-1">
+                    <span id="trial-ddmmyyyy-box-text" class="min-w-0 text-sm font-semibold text-slate-400 select-none latin-num-font truncate">Ngày / Tháng / Năm</span>
+                    <span id="trial-weekday-inside" class="hidden text-[11px] font-bold text-ocean-700 bg-blue-100/90 px-2 py-0.5 rounded-md shrink-0 whitespace-nowrap latin-num-font"></span>
+                  </div>
+                  <label class="date-picker-trigger ml-auto shrink-0" title="Chọn ngày">
+                    <svg class="w-4 h-4 text-ocean-800 pointer-events-none" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                      <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+                      <line x1="16" y1="2" x2="16" y2="6"/>
+                      <line x1="8" y1="2" x2="8" y2="6"/>
+                      <line x1="3" y1="10" x2="21" y2="10"/>
+                    </svg>
+                    <input type="date" id="trial-date-input" required value="" onchange="updateTrialPreview()" aria-label="Ngày / Tháng / Năm">
+                  </label>
+                </div>
+              </div>
+
+              <div>
+                <label for="trial-time-input" data-i18n="lblTrialTime" class="block text-xs font-semibold text-ocean-950 uppercase tracking-wide mb-1.5">Thời gian học thử *</label>
+                <select id="trial-time-input" required onchange="updateTrialPreview()"
+                        class="form-field-hover w-full px-4 py-3 rounded-xl bg-ocean-50/40 border border-blue-200 text-sm font-semibold text-ocean-950 latin-num-font focus:outline-none focus:border-ocean-600">
+                  <option value="" data-placeholder-time selected>-- Chọn giờ học thử --</option>
+                  <option value="08:00">08:00</option><option value="09:00">09:00</option>
+                  <option value="10:00">10:00</option><option value="11:00">11:00</option>
+                  <option value="12:00">12:00</option><option value="13:00">13:00</option>
+                  <option value="14:00">14:00</option><option value="15:00">15:00</option>
+                  <option value="16:00">16:00</option><option value="17:00">17:00</option>
+                  <option value="18:00">18:00</option><option value="19:00">19:00</option>
+                  <option value="20:00">20:00</option><option value="21:00">21:00</option>
+                </select>
+                <span id="trial-duration-preview" class="inline-block mt-1 text-xs font-semibold text-emerald-700 latin-num-font"></span>
+              </div>
+            </div>
+
+            <div>
+              <label for="trial-note" data-i18n="lblNote" class="block text-xs font-semibold text-ocean-950 uppercase tracking-wide mb-1.5">Ghi chú</label>
+              <textarea id="trial-note" rows="2" oninput="updateTrialPreview()" placeholder="VD: Có thể học thử dự phòng thêm khung 19:00 – 20:00 hoặc 20:00 – 21:00 nếu giờ trên bận..." data-i18n-placeholder="phNote"
+                        class="form-field-hover w-full px-4 py-3 rounded-xl bg-ocean-50/40 border border-blue-200 text-sm text-ocean-950 focus:outline-none focus:border-ocean-600"></textarea>
+            </div>
+
+            <button type="submit" id="btn-trial-submit"
+                    class="hover-lift-btn w-full py-4 px-6 bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-sm rounded-xl shadow-md transition-all flex items-center justify-center gap-2">
+              <span data-i18n="btnTrialSubmit">Gửi đăng ký học thử <span class="num-zero">0</span> VNĐ qua Zalo</span>
+            </button>
+          </form>
+        </div>
+
+        <div class="hover-glow-card glow-tone-emerald lg:col-span-6 bg-white rounded-3xl border-2 border-emerald-200 p-6 sm:p-8 shadow-sm space-y-5">
+          <div class="flex items-center justify-between gap-2 border-b border-emerald-100 pb-3.5">
+            <div>
+              <span data-i18n="previewTag" class="block text-xs font-semibold uppercase tracking-wider text-emerald-700">XÁC NHẬN LỊCH HỌC THỬ</span>
+              <h3 data-i18n="previewTitle" class="text-lg font-bold text-ocean-950 mt-0.5">Tin Nhắn Gửi Giáo Viên</h3>
+            </div>
+            <button type="button" onclick="copyTrialMessage()" data-i18n="btnCopy"
+                    class="hover-lift-btn px-3.5 py-2 rounded-xl bg-ocean-600 hover:bg-ocean-700 text-white text-xs font-semibold transition-colors">
+              Sao chép
+            </button>
+          </div>
+
+          <pre id="trial-message-preview" class="detail-hover-item whitespace-pre-wrap text-[12.5px] text-ocean-950 bg-ocean-50/70 p-4 rounded-2xl border border-blue-100 leading-relaxed"></pre>
+
+          <div class="space-y-2.5">
+            <span data-i18n="contactLbl" class="block text-xs font-semibold uppercase tracking-wider text-slate-500">Gửi nhanh qua kênh liên hệ của Cô Nguyệt Anh:</span>
+            <div class="grid grid-cols-1 sm:grid-cols-[repeat(2,minmax(0,1fr))] gap-2.5">
+              <a id="contact-zalo-link" href="https://zalo.me/0982926303" target="_blank" rel="noopener noreferrer" onclick="handleContactChannelClick(event, 'zalo')"
+                 class="hover-lift-btn group py-2.5 px-3.5 rounded-xl bg-gradient-to-r from-blue-600 to-sky-500 hover:from-blue-700 hover:to-sky-600 text-white text-xs font-semibold flex items-center gap-2.5 shadow-2xs transition-all">
+                <span class="w-7 h-7 rounded-lg bg-white p-1 flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5" viewBox="0 0 48 48" fill="none"><rect width="48" height="48" rx="12" fill="#0068FF"/><text x="24" y="29" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="700" font-family="sans-serif">Zalo</text></svg>
+                </span>
+                <span class="truncate latin-num-font">0982 926 303</span>
+              </a>
+
+              <button type="button" id="contact-wechat-btn" onclick="handleContactChannelClick(event, 'wechat')"
+                      class="hover-lift-btn py-2.5 px-3.5 rounded-xl bg-teal-50 hover:bg-teal-100 text-teal-950 border border-teal-200 text-xs font-semibold flex items-center gap-2.5 transition-all">
+                <span class="w-7 h-7 rounded-lg bg-white p-1 border border-teal-200 flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5" viewBox="0 0 48 48" fill="none"><rect width="48" height="48" rx="12" fill="#07C160"/><path d="M20.5 13C14.149 13 9 17.369 9 22.75c0 3.046 1.644 5.764 4.222 7.552l-1.153 3.46 4.075-2.038c1.35.374 2.802.576 4.356.576.53 0 1.05-.024 1.56-.07A9.62 9.62 0 0119.5 28.5c0-5.247 4.477-9.5 10-9.5.39 0 .774.022 1.152.065C29.47 15.497 25.335 13 20.5 13z" fill="#FFFFFF"/><circle cx="16.8" cy="20.2" r="1.45" fill="#07C160"/><circle cx="24.2" cy="20.2" r="1.45" fill="#07C160"/><path d="M29.5 20.5c-4.694 0-8.5 3.358-8.5 7.5s3.806 7.5 8.5 7.5c1.054 0 2.063-.17 2.996-.48l3.52 1.76-.982-3.175C37.367 32.222 38.5 30.233 38.5 28c0-4.142-3.806-7.5-8.5-7.5z" fill="#FFFFFF"/><circle cx="26.7" cy="26.8" r="1.25" fill="#07C160"/><circle cx="32.3" cy="26.8" r="1.25" fill="#07C160"/></svg>
+                </span>
+                <span class="truncate latin-num-font">yueying1503</span>
+              </button>
+
+              <a id="contact-tiktok-link" href="https://www.tiktok.com/@yueyinglaoshi?is_from_webapp=1&sender_device=pc" target="_blank" rel="noopener noreferrer" onclick="handleContactChannelClick(event, 'tiktok')"
+                 class="hover-lift-btn py-2.5 px-3.5 rounded-xl bg-neutral-950 hover:bg-neutral-900 text-white border border-neutral-800 text-xs font-semibold flex items-center gap-2.5 shadow-2xs transition-all">
+                <span class="w-7 h-7 rounded-lg bg-neutral-900 border border-neutral-700 p-1 flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5" viewBox="0 0 48 48" fill="none"><path d="M31.6 13.5c.8 1.9 2.3 3.4 4.2 4.2v4.3c-1.6-.1-3.2-.6-4.5-1.5v9.8c0 4.8-3.9 8.7-8.7 8.7s-8.7-3.9-8.7-8.7 3.9-8.7 8.7-8.7c.4 0 .9 0 1.3.1v4.5c-.4-.1-.8-.2-1.3-.2-2.3 0-4.2 1.9-4.2 4.2s1.9 4.2 4.2 4.2 4.4-1.8 4.4-4.2V13.5h4.6z" fill="#FFFFFF"/></svg>
+                </span>
+                <span class="truncate latin-num-font">@yueyinglaoshi</span>
+              </a>
+
+              <a id="contact-facebook-link" href="https://www.facebook.com/nguyetanh.1503.lna/" target="_blank" rel="noopener noreferrer" onclick="handleContactChannelClick(event, 'facebook')"
+                 class="hover-lift-btn group py-2.5 px-3.5 rounded-xl bg-gradient-to-r from-[#1877F2] to-blue-600 hover:from-[#166FE5] hover:to-blue-700 text-white text-xs font-semibold flex items-center gap-2.5 shadow-2xs transition-all">
+                <span class="w-7 h-7 rounded-lg bg-white p-1 flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5" viewBox="0 0 48 48" fill="none"><rect width="48" height="48" rx="12" fill="#1877F2"/><path d="M26.8 38V25.5h4.2l.6-4.9h-4.8v-3.1c0-1.4.4-2.4 2.4-2.4h2.6v-4.4c-.4-.1-2-.2-3.8-.2-3.8 0-6.4 2.3-6.4 6.5v3.6h-4.3v4.9h4.3V38h5.2z" fill="#FFFFFF"/></svg>
+                </span>
+                <span class="truncate latin-num-font">Nguyet Anh</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-white border-t border-blue-100 py-8">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-600">
+      <div class="flex items-center gap-2.5">
+        <span class="w-8 h-8 rounded-lg bg-ocean-600 text-white font-heading font-bold flex items-center justify-center">NA</span>
+        <div>
+          <span data-i18n="brandName" class="block font-heading font-bold text-ocean-950">Học cùng Cô Nguyệt Anh</span>
+          <span data-i18n="footerSub" class="block text-slate-500">Tiếng Trung HSK 3.0 • Tiếng Anh cho trẻ em • Tiếng Việt cho người nước ngoài</span>
+        </div>
+      </div>
+      <div class="text-center sm:text-right space-y-1">
+        <p class="text-xs font-medium text-ocean-950 flex flex-wrap items-center justify-center sm:justify-end gap-x-2 gap-y-1 latin-num-font">
+          <span class="inline-flex items-center gap-1 text-xs">
+            <strong data-i18n="footerWaLbl" class="font-semibold text-ocean-950 text-xs">WhatsApp:</strong>
+            <a id="footer-whatsapp-link" href="https://wa.me/84982926303" target="_blank" rel="noopener noreferrer" onclick="handleContactChannelClick(event, 'whatsapp')" class="text-xs font-medium text-ocean-950 underline decoration-emerald-300 hover:text-emerald-700 transition-colors"> +84 982 926 303</a>
+          </span>
+          <span class="text-slate-300 text-xs">•</span>
+          <span class="inline-flex items-center gap-1 text-xs">
+            <strong data-i18n="footerIgLbl" class="font-semibold text-ocean-950 text-xs">Instagram:</strong>
+            <a href="https://www.instagram.com/pcy__61loey/" target="_blank" rel="noopener noreferrer" class="text-xs font-medium text-ocean-950 underline decoration-blue-300 hover:text-ocean-600 transition-colors">Nguyet Anh</a>
+          </span>
+        </p>
+        <p class="text-xs text-slate-500 latin-num-font">
+          <span data-i18n="footerEmailLbl">Email:</span>
+          <a id="footer-gmail-link" href="https://mail.google.com/mail/?view=cm&fs=1&to=nguyetanh.ji.61@gmail.com" target="_blank" rel="noopener noreferrer" onclick="handleContactChannelClick(event, 'email')" class="underline decoration-blue-300 hover:text-ocean-600 transition-colors">nguyetanh.ji.61@gmail.com</a>
+        </p>
+        <p class="text-xs text-slate-500 flex items-center justify-center sm:justify-end pt-0.5 latin-num-font">
+          <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-ocean-50 border border-blue-200/80 text-ocean-800 text-xs">
+            <span class="w-1.5 h-1.5 rounded-full bg-emerald-500 shrink-0"></span>
+            <strong data-i18n="footerVisitLbl" class="font-semibold text-ocean-950 text-xs">Lượt truy cập:</strong>
+            <span id="visit-counter-value" class="font-bold text-ocean-700 latin-num-font">145</span>
+          </span>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODAL 1: COURSE PICKER MODAL -->
+  <div id="course-picker-modal" class="hidden fixed inset-0 z-50 bg-slate-900/55 backdrop-blur-xs flex items-center justify-center p-4" onclick="if(event.target===this) closeModal('course-picker-modal')">
+    <div class="bg-white rounded-3xl border border-blue-100 max-w-lg w-full p-6 sm:p-7 shadow-2xl space-y-5 max-h-[90vh] overflow-y-auto">
+      <div class="flex items-start justify-between gap-3 border-b border-blue-100 pb-4">
+        <div>
+          <span id="picker-model-tag" class="inline-block text-[11px] font-semibold uppercase tracking-wider text-ocean-600 bg-ocean-50 px-3 py-0.5 rounded-full">Hình thức lớp</span>
+          <h3 id="picker-modal-title" class="text-xl font-bold text-ocean-950 mt-1">Chọn khóa học</h3>
+        </div>
+        <button type="button" onclick="closeModal('course-picker-modal')" class="w-10 h-10 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 flex items-center justify-center font-bold">✕</button>
+      </div>
+
+      <div id="picker-course-list" class="space-y-3"></div>
+
+      <div id="picker-plan-box" class="hidden rounded-2xl bg-ocean-50 border border-blue-200 p-4 space-y-2.5">
+        <span data-i18n="pickerPlanLbl" class="block text-xs font-semibold text-ocean-950 uppercase">Hình thức đóng học phí:</span>
+        <div id="picker-installment-options" class="grid grid-cols-1 sm:grid-cols-1 gap-2.5 gap-3"></div>
+      </div>
+
+      <div>
+        <label for="picker-student-name" data-i18n="pickerNameLbl" class="block text-xs font-semibold text-ocean-950 uppercase tracking-wide mb-1.5">Họ và tên học viên (để tạo nội dung chuyển khoản)</label>
+        <input type="text" id="picker-student-name" oninput="updatePickerPreviewOnly()" placeholder="VD: Lê Nguyệt Anh" data-i18n-placeholder="phName"
+               class="w-full px-4 py-3 rounded-xl bg-ocean-50/40 border border-blue-200 text-sm font-medium text-ocean-950 latin-num-font focus:outline-none focus:border-ocean-600">
+      </div>
+
+      <div class="pt-2 flex items-center justify-between gap-3 border-t border-blue-100">
+        <div>
+          <span data-i18n="pickerPayLbl" class="block text-xs text-slate-500">Số tiền thanh toán</span>
+          <span id="picker-total-preview" class="text-lg font-bold text-ocean-600 num-zero">3.555.000 VNĐ</span>
+        </div>
+        <button type="button" onclick="openDirectVietQRModal()" data-i18n="btnCreateQR"
+                class="px-6 py-3.5 rounded-xl bg-ocean-600 hover:bg-ocean-700 text-white text-sm font-semibold shadow-md transition-all">
+          Tạo mã QR
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL 2: DIRECT VIETQR POPUP MODAL -->
+  <div id="vietqr-popup-modal" class="hidden fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-xs flex items-center justify-center p-4" onclick="if(event.target===this) closeModal('vietqr-popup-modal')">
+    <div class="bg-white rounded-3xl border-2 border-blue-200 max-w-xl w-full p-6 sm:p-8 shadow-2xl space-y-5 max-h-[92vh] overflow-y-auto">
+      <div class="flex items-start justify-between gap-3 border-b border-blue-100 pb-4">
+        <div>
+          <span class="inline-block text-[11px] font-semibold uppercase tracking-wider text-ocean-600 bg-ocean-50 px-3 py-0.5 rounded-full latin-num-font">VietQR 24/7</span>
+          <h3 data-i18n="qrBankBranchTitle" class="text-xl font-bold text-ocean-950 mt-1">VietinBank • CN Khánh Hòa</h3>
+        </div>
+        <button type="button" onclick="closeModal('vietqr-popup-modal')" class="w-10 h-10 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 flex items-center justify-center font-bold">✕</button>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-12 gap-5 items-center">
+        <div class="sm:col-span-7 space-y-3">
+          <div class="p-3.5 rounded-2xl bg-ocean-50 border border-blue-100">
+            <span data-i18n="qrHolderLbl" class="block text-[11px] font-semibold text-slate-500 uppercase">Chủ tài khoản</span>
+            <span class="block text-sm sm:text-base font-bold text-ocean-950 mt-0.5 latin-num-font">LE NGUYET ANH</span>
+          </div>
+
+          <div class="p-3.5 rounded-2xl bg-ocean-50 border border-blue-100 flex items-center justify-between gap-2">
+            <div>
+              <span data-i18n="qrAccNumLbl" class="block text-[11px] font-semibold text-slate-500 uppercase">Số tài khoản VietinBank</span>
+              <span class="block text-base sm:text-lg font-bold text-ocean-600 tracking-wide mt-0.5 num-zero">104873692687</span>
+            </div>
+            <button type="button" data-i18n="btnCopy" onclick="copyText('104873692687', I18N[currentLang].toastCopiedAcc)"
+                    class="px-3 py-1.5 rounded-xl bg-white hover:bg-ocean-600 text-ocean-700 hover:text-white border border-blue-200 text-xs font-semibold transition-colors">
+              Sao chép
+            </button>
+          </div>
+
+          <div class="p-3.5 rounded-2xl bg-amber-50 border border-amber-200">
+            <span data-i18n="qrAmountLbl" class="block text-[11px] font-semibold text-amber-800 uppercase">Số tiền thanh toán</span>
+            <span id="popup-qr-amount" class="block text-lg sm:text-xl font-bold text-amber-800 mt-0.5 num-zero">3.555.000 VNĐ</span>
+            <span id="popup-qr-desc" class="block text-xs text-slate-600 mt-0.5">HSK 1 3.0 • Lớp Tinh Hoa (4–6 học viên) • Trọn khóa 45 buổi</span>
+          </div>
+
+          <div class="p-3.5 rounded-2xl bg-ocean-50 border border-blue-200">
+            <div class="flex items-center justify-between gap-2 mb-1">
+              <span data-i18n="qrMemoLbl" class="text-[11px] font-semibold text-slate-500 uppercase">Nội dung chuyển khoản</span>
+              <button type="button" data-i18n="btnCopy" onclick="copyText(document.getElementById('popup-qr-memo').textContent, I18N[currentLang].toastCopiedMemo)"
+                      class="px-2.5 py-1 rounded-lg bg-ocean-600 hover:bg-ocean-700 text-white text-[11px] font-semibold">
+                Sao chép
+              </button>
+            </div>
+            <span id="popup-qr-memo" class="block text-sm font-bold text-ocean-950 break-all latin-num-font">Lê Nguyệt Anh + H1</span>
+          </div>
+        </div>
+
+        <div class="sm:col-span-5 flex flex-col items-center text-center space-y-3">
+          <div class="p-3 rounded-2xl bg-white border-2 border-blue-100 shadow-xs w-full max-w-[220px]">
+            <img id="popup-vietqr-img"
+                 src="https://img.vietqr.io/image/ICB-104873692687-compact2.png?amount=3555000&addInfo=Le%20Nguyet%20Anh%20%2B%20H1&accountName=LE%20NGUYET%20ANH"
+                 alt="Mã VietQR VietinBank Lê Nguyệt Anh"
+                 class="w-full h-auto rounded-xl">
+          </div>
+
+          <button type="button" onclick="downloadVietQRImage()"
+                  class="w-full max-w-[220px] py-3 px-4 rounded-xl bg-ocean-600 hover:bg-ocean-700 text-white text-xs font-semibold shadow-sm flex items-center justify-center gap-2 transition-all">
+            <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 16.5v2.25A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75V16.5M16.5 12L12 16.5m0 0L7.5 12m4.5 4.5V3"/>
+            </svg>
+            <span data-i18n="btnDownloadQR">Tải mã QR về máy</span>
+          </button>
+
+          <p data-i18n="qrIntegratedHint" class="text-[11px] text-slate-500 leading-relaxed">
+            Mã QR đã tích hợp sẵn số tiền &amp; nội dung chuyển khoản
+          </p>
+        </div>
+      </div>
+
+      <div class="pt-3 border-t border-blue-100 flex flex-wrap items-center justify-between gap-2.5">
+        <button type="button" data-i18n="btnChangeCourse" onclick="closeModal('vietqr-popup-modal'); openCoursePickerModal(modalModelKey)"
+                class="px-4 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-semibold">
+          ← Đổi khóa học
+        </button>
+        <button type="button" data-i18n="btnConfirmPaymentReceipt" onclick="openPaymentConfirmModal()"
+                class="px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold shadow-xs">
+          Xác nhận thanh toán &amp; Gửi biên lai
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL 3: MODEL DETAILS MODAL -->
+  <div id="model-detail-modal" class="hidden fixed inset-0 z-50 bg-slate-900/55 backdrop-blur-xs flex items-center justify-center p-4" onclick="if(event.target===this) closeModal('model-detail-modal')">
+    <div class="bg-white rounded-3xl border border-blue-100 max-w-xl w-full p-6 sm:p-7 shadow-2xl space-y-5 max-h-[90vh] overflow-y-auto">
+      <div class="flex items-start justify-between gap-3 border-b border-blue-100 pb-4">
+        <h3 id="detail-modal-title" class="text-xl font-bold text-ocean-950">Chi tiết hình thức học</h3>
+        <button type="button" onclick="closeModal('model-detail-modal')" class="w-10 h-10 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 flex items-center justify-center font-bold">✕</button>
+      </div>
+      <div id="detail-modal-body" class="space-y-4 text-sm text-slate-700 leading-relaxed"></div>
+      <div class="pt-3 flex justify-end border-t border-blue-100">
+        <button type="button" id="detail-modal-choose-btn" class="px-6 py-3 rounded-xl bg-ocean-600 hover:bg-ocean-700 text-white text-xs sm:text-sm font-semibold shadow-xs transition-colors">Chọn khóa học</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL 4: WECHAT ID & MESSAGE COPY MODAL -->
+  <div id="wechat-qr-modal" class="hidden fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-xs flex items-center justify-center p-4" onclick="if(event.target===this) closeModal('wechat-qr-modal')">
+    <div class="bg-white rounded-3xl border-2 border-teal-200 max-w-md w-full p-6 sm:p-7 shadow-2xl space-y-5 max-h-[92vh] overflow-y-auto">
+      <div class="flex items-start justify-between gap-3 border-b border-teal-100 pb-3.5">
+        <div>
+          <span data-i18n="wechatModalTag" class="inline-block text-[11px] font-semibold uppercase tracking-wider text-teal-700 bg-teal-50 px-3 py-0.5 rounded-full">Sao chép WeChat ID &amp; tin nhắn</span>
+          <h3 data-i18n="wechatModalTitle" class="text-xl font-bold text-ocean-950 mt-1">WeChat • Cô Nguyệt Anh</h3>
+        </div>
+        <button type="button" onclick="closeModal('wechat-qr-modal')" class="w-10 h-10 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 flex items-center justify-center font-bold">✕</button>
+      </div>
+
+      <div class="flex flex-col items-stretch text-left space-y-4">
+        <div class="w-full p-4 rounded-2xl bg-teal-50/80 border border-teal-200 flex items-center justify-between gap-3">
+          <div>
+            <span data-i18n="wechatIdLabel" class="block text-[11px] font-semibold text-teal-800 uppercase">WECHAT ID</span>
+            <span class="block text-lg font-bold text-ocean-950 latin-num-font mt-0.5">yueying1503</span>
+          </div>
+          <button type="button" onclick="copyWechatIdValue()" data-i18n="btnCopyWechatId"
+                  class="px-4 py-2.5 rounded-xl bg-teal-600 hover:bg-teal-700 text-white border border-teal-700 text-xs font-semibold shadow-xs transition-colors shrink-0">
+            Sao chép ID
+          </button>
+        </div>
+
+        <p data-i18n="wechatModalHint" class="text-xs text-slate-600 leading-relaxed">
+          Tin nhắn đăng ký học thử đã được sao chép sẵn. Bạn hãy sao chép ID <strong>yueying1503</strong>, mở WeChat tìm thêm bạn rồi dán tin nhắn gửi cô nhé!
+        </p>
+
+        <button type="button" onclick="copyTrialMessage()" data-i18n="btnCopyTrialAgain"
+                class="w-full py-3.5 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs sm:text-sm font-semibold shadow-sm transition-colors flex items-center justify-center">
+          Sao chép tin nhắn
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL 5: PAYMENT CONFIRMATION & RECEIPT MODAL -->
+  <div id="payment-confirm-modal" class="hidden fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-xs flex items-center justify-center p-4" onclick="if(event.target===this) closeModal('payment-confirm-modal')">
+    <div class="bg-white rounded-3xl border-2 border-emerald-200 max-w-5xl w-full p-6 sm:p-8 shadow-2xl space-y-5 max-h-[92vh] overflow-y-auto">
+      <div class="flex items-start justify-between gap-3 border-b border-emerald-100 pb-4">
+        <div>
+          <span data-i18n="payConfirmTag" class="inline-block text-[11px] font-semibold uppercase tracking-wider text-emerald-700 bg-emerald-50 px-3 py-0.5 rounded-full">Xác nhận chuyển khoản &amp; biên lai</span>
+          <h3 data-i18n="payConfirmTitle" class="text-xl font-bold text-ocean-950 mt-1">Điền Thông Tin Xác Nhận &amp; Gửi Biên Lai</h3>
+        </div>
+        <button type="button" onclick="closeModal('payment-confirm-modal')" class="w-10 h-10 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 flex items-center justify-center font-bold">✕</button>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-[minmax(0,1.08fr)_minmax(0,0.92fr)] gap-6 items-start">
+        <div class="space-y-4 min-w-0 w-full">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div class="min-w-0">
+              <label for="pay-student-name" data-i18n="lblPayName" class="block text-xs font-semibold text-ocean-950 uppercase tracking-wide mb-1.5">Họ và tên *</label>
+              <input type="text" id="pay-student-name" oninput="updatePaymentConfirmPreview()" placeholder="VD: Lê Nguyệt Anh" data-i18n-placeholder="phName"
+                     class="form-field-hover w-full px-4 py-3 rounded-xl bg-ocean-50/40 border border-blue-200 text-sm font-medium text-ocean-950 latin-num-font focus:outline-none focus:border-ocean-600">
+            </div>
+            <div class="min-w-0">
+              <label for="pay-student-phone" data-i18n="lblPayPhone" class="block text-xs font-semibold text-ocean-950 uppercase tracking-wide mb-1.5">Số điện thoại *</label>
+              <input type="text" id="pay-student-phone" oninput="updatePaymentConfirmPreview()" placeholder="VD: 0982 926 303" data-i18n-placeholder="phPhone"
+                     class="form-field-hover w-full px-4 py-3 rounded-xl bg-ocean-50/40 border border-blue-200 text-sm font-medium text-ocean-950 latin-num-font focus:outline-none focus:border-ocean-600">
+            </div>
+          </div>
+
+          <div class="min-w-0">
+            <label for="pay-course-input" data-i18n="lblPayCourse" class="block text-xs font-semibold text-ocean-950 uppercase tracking-wide mb-1.5">Khóa học *</label>
+            <input type="text" id="pay-course-input" oninput="updatePaymentConfirmPreview()"
+                   class="form-field-hover w-full px-4 py-3 rounded-xl bg-ocean-50/40 border border-blue-200 text-sm font-semibold text-ocean-950 latin-num-font focus:outline-none focus:border-ocean-600">
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div class="min-w-0">
+              <label for="pay-start-date" data-i18n="lblPayStartDate" class="block text-xs font-semibold text-ocean-950 uppercase tracking-wide mb-1.5">Ngày bắt đầu học</label>
+              <div class="form-field-hover relative flex items-center justify-between w-full min-h-[48px] rounded-xl bg-ocean-50/40 border border-blue-200 focus-within:border-ocean-600 px-3.5 py-2 gap-2 overflow-hidden">
+                <div class="flex items-center gap-1.5 min-w-0 flex-1 pr-1">
+                  <span id="pay-start-ddmmyyyy-text" class="min-w-0 text-sm font-semibold text-slate-400 select-none latin-num-font truncate">Ngày / Tháng / Năm</span>
+                  <span id="pay-start-weekday-badge" class="hidden text-[11px] font-bold text-ocean-700 bg-blue-100/90 px-2 py-0.5 rounded-md shrink-0 whitespace-nowrap latin-num-font"></span>
+                </div>
+                <label class="date-picker-trigger ml-auto shrink-0" title="Chọn ngày bắt đầu học">
+                  <svg class="w-4 h-4 text-ocean-800 pointer-events-none" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+                    <line x1="16" y1="2" x2="16" y2="6"/>
+                    <line x1="8" y1="2" x2="8" y2="6"/>
+                    <line x1="3" y1="10" x2="21" y2="10"/>
+                  </svg>
+                  <input type="date" id="pay-start-date" value="" onchange="updatePaymentConfirmPreview()" aria-label="Ngày bắt đầu học">
+                </label>
+              </div>
+            </div>
+
+            <div class="min-w-0">
+              <label for="pay-start-time" data-i18n="lblPayStartTime" class="block text-xs font-semibold text-ocean-950 uppercase tracking-wide mb-1.5">Giờ bắt đầu học</label>
+              <select id="pay-start-time" onchange="updatePaymentConfirmPreview()"
+                      class="form-field-hover w-full px-4 py-3 rounded-xl bg-ocean-50/40 border border-blue-200 text-sm font-semibold text-ocean-950 latin-num-font focus:outline-none focus:border-ocean-600">
+                <option value="" data-placeholder-start-time selected>-- Chọn giờ bắt đầu --</option>
+                <option value="08:00">08:00</option><option value="09:00">09:00</option>
+                <option value="10:00">10:00</option><option value="11:00">11:00</option>
+                <option value="12:00">12:00</option><option value="13:00">13:00</option>
+                <option value="14:00">14:00</option><option value="15:00">15:00</option>
+                <option value="16:00">16:00</option><option value="17:00">17:00</option>
+                <option value="18:00">18:00</option><option value="19:00">19:00</option>
+                <option value="20:00">20:00</option><option value="21:00">21:00</option>
+              </select>
+              <span id="pay-start-time-range" class="inline-block mt-1 text-xs font-semibold text-emerald-700 latin-num-font"></span>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div class="min-w-0">
+              <label for="pay-goal-input" data-i18n="lblPayGoal" class="block text-xs font-semibold text-ocean-950 uppercase tracking-wide mb-1.5">Mục tiêu học tập</label>
+              <input type="text" id="pay-goal-input" oninput="updatePaymentConfirmPreview()" placeholder="VD: Giao tiếp &amp; thi đỗ HSK" data-i18n-placeholder="phPayGoal"
+                     class="form-field-hover w-full px-4 py-3 rounded-xl bg-ocean-50/40 border border-blue-200 text-sm font-medium text-ocean-950 focus:outline-none focus:border-ocean-600">
+            </div>
+            <div class="min-w-0">
+              <label for="pay-schedule-input" data-i18n="lblPaySchedule" class="block text-xs font-semibold text-ocean-950 uppercase tracking-wide mb-1.5">Lịch học chính thức</label>
+              <input type="text" id="pay-schedule-input" oninput="updatePaymentConfirmPreview()" placeholder="VD: Thứ 2 &amp; Thứ 4 • 19:00 – 20:00" data-i18n-placeholder="phPaySchedule"
+                     class="form-field-hover w-full px-4 py-3 rounded-xl bg-ocean-50/40 border border-blue-200 text-sm font-medium text-ocean-950 latin-num-font focus:outline-none focus:border-ocean-600">
+            </div>
+          </div>
+
+          <div class="min-w-0 p-4 rounded-2xl bg-ocean-50/70 border border-blue-200 space-y-2.5">
+            <label for="pay-receipt-file" data-i18n="lblPayReceipt" class="block text-xs font-semibold text-ocean-950 uppercase tracking-wide">Ảnh chụp biên lai chuyển khoản học phí</label>
+            <div class="form-field-hover flex flex-wrap items-center gap-2.5 rounded-xl bg-white/85 border border-blue-200 px-3 py-2">
+              <input type="file" id="pay-receipt-file" accept="image/*" onchange="handleReceiptFileChange(event)" class="sr-only">
+              <button type="button" id="btn-choose-receipt-file" onclick="document.getElementById('pay-receipt-file').click()" data-i18n="btnChooseFile"
+                      class="py-2 px-3.5 rounded-xl bg-ocean-600 hover:bg-ocean-700 text-white text-xs font-semibold transition-colors shrink-0">
+                Chọn tệp
+              </button>
+              <span id="pay-receipt-status-text" class="text-xs text-slate-600 truncate min-w-0 flex-1 latin-num-font">Chưa chọn tệp nào</span>
+            </div>
+            <div id="pay-receipt-preview-wrap" class="hidden pt-1 flex items-center gap-3">
+              <img id="pay-receipt-preview-img" src="" alt="Biên lai chuyển khoản" class="w-20 h-20 object-cover rounded-xl border border-blue-200 bg-white shrink-0">
+              <span id="pay-receipt-file-name" class="text-xs font-semibold text-ocean-900 break-all"></span>
+            </div>
+            <p data-i18n="payReceiptNote" class="text-[11px] text-slate-600 leading-relaxed">
+              Lưu ý: Khi gửi tin nhắn đã sao chép sang ứng dụng chat, hãy đính kèm thêm ảnh chụp biên lai này để cô xác nhận nhanh nhất.
+            </p>
+          </div>
+        </div>
+
+        <div class="space-y-4 min-w-0 w-full">
+          <div>
+            <span data-i18n="payPreviewLbl" class="block text-xs font-semibold text-emerald-800 uppercase tracking-wide mb-1.5">Nội dung tin nhắn xác nhận hoàn chỉnh</span>
+            <pre id="payment-confirm-preview" class="detail-hover-item whitespace-pre-wrap text-xs text-ocean-950 bg-emerald-50/60 p-4 rounded-2xl border border-emerald-200 leading-relaxed w-full"></pre>
+          </div>
+
+          <button type="button" onclick="copyPaymentConfirmMessage()" data-i18n="btnCopyPaymentMsg"
+                  class="hover-lift-btn w-full py-3.5 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs sm:text-sm font-semibold shadow-sm transition-colors flex items-center justify-center">
+            Sao chép tin nhắn xác nhận
+          </button>
+
+          <div class="space-y-2.5 pt-1">
+            <span data-i18n="paySendChannelsLbl" class="block text-xs font-semibold uppercase tracking-wider text-slate-500">Gửi xác nhận &amp; biên lai qua kênh của Cô Nguyệt Anh:</span>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 w-full">
+              <a href="https://zalo.me/0982926303" target="_blank" rel="noopener noreferrer" onclick="handlePaymentChannelSend(event, 'zalo')"
+                 class="hover-lift-btn group py-2.5 px-3.5 rounded-xl bg-gradient-to-r from-blue-600 to-sky-500 hover:from-blue-700 hover:to-sky-600 text-white text-xs font-semibold flex items-center gap-2.5 shadow-2xs transition-all w-full">
+                <span class="w-7 h-7 rounded-lg bg-white p-1 flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5" viewBox="0 0 48 48" fill="none"><rect width="48" height="48" rx="12" fill="#0068FF"/><text x="24" y="29" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="700" font-family="sans-serif">Zalo</text></svg>
+                </span>
+                <span class="truncate latin-num-font">0982 926 303</span>
+              </a>
+
+              <button type="button" onclick="handlePaymentChannelSend(event, 'wechat')"
+                      class="hover-lift-btn py-2.5 px-3.5 rounded-xl bg-teal-50 hover:bg-teal-100 text-teal-950 border border-teal-200 text-xs font-semibold flex items-center gap-2.5 transition-all w-full">
+                <span class="w-7 h-7 rounded-lg bg-white p-1 border border-teal-200 flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5" viewBox="0 0 48 48" fill="none"><rect width="48" height="48" rx="12" fill="#07C160"/><path d="M20.5 13C14.149 13 9 17.369 9 22.75c0 3.046 1.644 5.764 4.222 7.552l-1.153 3.46 4.075-2.038c1.35.374 2.802.576 4.356.576.53 0 1.05-.024 1.56-.07A9.62 9.62 0 0119.5 28.5c0-5.247 4.477-9.5 10-9.5.39 0 .774.022 1.152.065C29.47 15.497 25.335 13 20.5 13z" fill="#FFFFFF"/><circle cx="16.8" cy="20.2" r="1.45" fill="#07C160"/><circle cx="24.2" cy="20.2" r="1.45" fill="#07C160"/><path d="M29.5 20.5c-4.694 0-8.5 3.358-8.5 7.5s3.806 7.5 8.5 7.5c1.054 0 2.063-.17 2.996-.48l3.52 1.76-.982-3.175C37.367 32.222 38.5 30.233 38.5 28c0-4.142-3.806-7.5-8.5-7.5z" fill="#FFFFFF"/><circle cx="26.7" cy="26.8" r="1.25" fill="#07C160"/><circle cx="32.3" cy="26.8" r="1.25" fill="#07C160"/></svg>
+                </span>
+                <span class="truncate latin-num-font">yueying1503</span>
+              </button>
+
+              <a href="https://www.tiktok.com/@yueyinglaoshi?is_from_webapp=1&sender_device=pc" target="_blank" rel="noopener noreferrer" onclick="handlePaymentChannelSend(event, 'tiktok')"
+                 class="hover-lift-btn py-2.5 px-3.5 rounded-xl bg-neutral-950 hover:bg-neutral-900 text-white border border-neutral-800 text-xs font-semibold flex items-center gap-2.5 shadow-2xs transition-all w-full">
+                <span class="w-7 h-7 rounded-lg bg-neutral-900 border border-neutral-700 p-1 flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5" viewBox="0 0 48 48" fill="none"><path d="M31.6 13.5c.8 1.9 2.3 3.4 4.2 4.2v4.3c-1.6-.1-3.2-.6-4.5-1.5v9.8c0 4.8-3.9 8.7-8.7 8.7s-8.7-3.9-8.7-8.7 3.9-8.7 8.7-8.7c.4 0 .9 0 1.3.1v4.5c-.4-.1-.8-.2-1.3-.2-2.3 0-4.2 1.9-4.2 4.2s1.9 4.2 4.2 4.2 4.4-1.8 4.4-4.2V13.5h4.6z" fill="#FFFFFF"/></svg>
+                </span>
+                <span class="truncate latin-num-font">@yueyinglaoshi</span>
+              </a>
+
+              <a href="https://www.facebook.com/nguyetanh.1503.lna/" target="_blank" rel="noopener noreferrer" onclick="handlePaymentChannelSend(event, 'facebook')"
+                 class="hover-lift-btn group py-2.5 px-3.5 rounded-xl bg-gradient-to-r from-[#1877F2] to-blue-600 hover:from-[#166FE5] hover:to-blue-700 text-white text-xs font-semibold flex items-center gap-2.5 shadow-2xs transition-all w-full">
+                <span class="w-7 h-7 rounded-lg bg-white p-1 flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5" viewBox="0 0 48 48" fill="none"><rect width="48" height="48" rx="12" fill="#1877F2"/><path d="M26.8 38V25.5h4.2l.6-4.9h-4.8v-3.1c0-1.4.4-2.4 2.4-2.4h2.6v-4.4c-.4-.1-2-.2-3.8-.2-3.8 0-6.4 2.3-6.4 6.5v3.6h-4.3v4.9h4.3V38h5.2z" fill="#FFFFFF"/></svg>
+                </span>
+                <span class="truncate latin-num-font">Nguyet Anh</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="pt-4 border-t border-blue-100 flex flex-wrap items-center justify-between gap-2.5">
+        <button type="button" data-i18n="btnBackVietQR" onclick="closeModal('payment-confirm-modal'); document.getElementById('vietqr-popup-modal').classList.remove('hidden');"
+                class="px-4 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-semibold">
+          ← Quay lại mã VietQR
+        </button>
+        <button type="button" data-i18n="btnCloseModal" onclick="closeModal('payment-confirm-modal')"
+                class="px-4 py-2.5 rounded-xl bg-ocean-50 hover:bg-blue-100 text-ocean-800 border border-blue-200 text-xs font-semibold">
+          Đóng cửa sổ
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const COURSE_CATALOG = {
+      H1: {
+        code: 'H1',
+        sessions: 45,
+        name: { vi: 'HSK 1 3.0', en: 'HSK 1 3.0', zh: 'HSK 1 3.0' },
+        sessionLabel: { vi: 'buổi', en: 'sessions', zh: '课时' },
+        models: {
+          elite: { unit: 79000, allowInstallment: false },
+          duo:   { unit: 109000, allowInstallment: true },
+          solo:  { unit: 149000, allowInstallment: true }
+        }
+      },
+      H2: {
+        code: 'H2',
+        sessions: 45,
+        name: { vi: 'HSK 2 3.0', en: 'HSK 2 3.0', zh: 'HSK 2 3.0' },
+        sessionLabel: { vi: 'buổi', en: 'sessions', zh: '课时' },
+        models: {
+          elite: { unit: 89000, allowInstallment: false },
+          duo:   { unit: 129000, allowInstallment: true },
+          solo:  { unit: 169000, allowInstallment: true }
+        }
+      },
+      H3: {
+        code: 'H3',
+        sessions: 50,
+        name: { vi: 'HSK 3 3.0', en: 'HSK 3 3.0', zh: 'HSK 3 3.0' },
+        sessionLabel: { vi: 'buổi', en: 'sessions', zh: '课时' },
+        models: {
+          elite: { unit: 119000, allowInstallment: false },
+          duo:   { unit: 169000, allowInstallment: true },
+          solo:  { unit: 199000, allowInstallment: true }
+        }
+      },
+      'TA Tre Em': {
+        code: 'TA Tre Em',
+        sessions: 40,
+        name: { vi: 'Tiếng Anh cho trẻ em', en: 'English for Kids', zh: '小学英语' },
+        sessionLabel: { vi: 'buổi', en: 'sessions', zh: '课时' },
+        models: {
+          solo: { unit: 159000, allowInstallment: true }
+        }
+      },
+      'TV NNN': {
+        code: 'TV NNN',
+        sessions: 30,
+        name: { vi: 'Tiếng Việt cho người nước ngoài', en: 'Vietnamese for Foreigners', zh: '对外越南语' },
+        sessionLabel: { vi: 'buổi', en: 'sessions', zh: '课时' },
+        models: {
+          solo: { unit: 259000, allowInstallment: true }
+        }
+      }
+    };
+
+    const MODEL_META = {
+      elite: {
+        title: { vi: 'Lớp Tinh Hoa (4–6 học viên)', en: 'Elite Group (4–6 students)', zh: '精英小班（4–6人）' },
+        courses: ['H1', 'H2', 'H3'],
+        detailsHtml: {
+          vi: `
+            <p><strong>Đối tượng phù hợp:</strong> Học viên thích môi trường thảo luận sôi nổi, luyện phản xạ nhóm, có động lực thi đua cùng bạn học và tối ưu chi phí trọn khóa.</p>
+            <div class="p-4 rounded-2xl bg-amber-50 border border-amber-200">
+              <p class="font-semibold text-amber-900 mb-1">💡 Rủ thêm bạn bè — Khai giảng sớm &amp; chọn giờ đẹp:</p>
+              <p>Các lớp HSK 1–3 nhóm 4–6 học viên sẽ mở lớp ngay khi đủ sĩ số. Nếu bạn đăng ký sớm và rủ thêm bạn thân hoặc đồng nghiệp cùng tham gia cho đủ nhóm 4–6 bạn, lớp có thể <strong>khai giảng sớm</strong> và <strong>ưu tiên khung giờ thuận tiện nhất cho cả nhóm</strong>.</p>
+            </div>
+            <ul class="space-y-1.5">
+              <li>✓ Lịch học cố định từ Thứ 2 đến Thứ 6 (nghỉ Thứ 7 &amp; Chủ Nhật).</li>
+              <li>✓ Đóng trọn khóa 1 lần để giữ ổn định sĩ số suốt lộ trình.</li>
+            </ul>`,
+          en: `
+            <p><strong>Best for:</strong> Learners who enjoy lively group discussion, speaking practice with peers, peer motivation, and full-course tuition savings.</p>
+            <div class="p-4 rounded-2xl bg-amber-50 border border-amber-200">
+              <p class="font-semibold text-amber-900 mb-1">💡 Invite friends — Earlier start &amp; preferred time slot:</p>
+              <p>HSK 1–3 group classes (4–6 students) open as soon as the group is full. Registering early and inviting friends or colleagues helps <strong>start earlier</strong> and <strong>prioritize a convenient schedule for the group</strong>.</p>
+            </div>
+            <ul class="space-y-1.5">
+              <li>✓ Classes run Monday to Friday (closed Saturday &amp; Sunday).</li>
+              <li>✓ Full-course payment keeps class size steady throughout the program.</li>
+            </ul>`,
+          zh: `
+            <p><strong>适合人群：</strong>喜欢活跃课堂互动、与同伴练习口语、互相督促并希望享受整期优惠学费的学习者。</p>
+            <div class="p-4 rounded-2xl bg-amber-50 border border-amber-200">
+              <p class="font-semibold text-amber-900 mb-1">💡 约伴同行 — 提前开班并优先选时段：</p>
+              <p>HSK 1–3 小班（4–6人）满员即开班。尽早报名并邀请好友或同事凑满4–6人，可<strong>更快开班</strong>并<strong>优先协调大家方便的时间段</strong>。</p>
+            </div>
+            <ul class="space-y-1.5">
+              <li>✓ 上课时间为周一至周五（周六、周日休息）。</li>
+              <li>✓ 整期一次性缴费，保障班级学习节奏稳定。</li>
+            </ul>`
+        }
+      },
+      duo: {
+        title: { vi: 'Lớp Song Hành (1:2)', en: 'Duo Class (1:2)', zh: '双人伴学班（1:2）' },
+        courses: ['H1', 'H2', 'H3'],
+        detailsHtml: {
+          vi: `
+            <p><strong>Đối tượng phù hợp:</strong> Đôi bạn thân, anh chị em trong gia đình, hoặc hai học viên cùng trình độ muốn tiết kiệm học phí mà vẫn tương tác sát sao.</p>
+            <ul class="space-y-1.5">
+              <li>✓ Linh hoạt sắp xếp khung giờ học từ Thứ 2 đến Thứ 6 (nghỉ Thứ 7 &amp; Chủ Nhật).</li>
+              <li>✓ Thời lượng tương tác gấp đôi, cô sửa phát âm và luyện phản xạ hội thoại liên tục.</li>
+              <li>✓ Đóng trọn khóa hoặc linh hoạt đóng trước 50% học phí để chốt lịch học chính thức và giữ trọn ưu đãi cho 2 bạn lớp 1:2.</li>
+            </ul>`,
+          en: `
+            <p><strong>Best for:</strong> Close friends, siblings, or two learners at the same level who want lower tuition with close teacher guidance.</p>
+            <ul class="space-y-1.5">
+              <li>✓ Flexible scheduling from Monday to Friday (closed Saturday &amp; Sunday).</li>
+              <li>✓ High speaking turns with immediate pronunciation feedback and conversation drills.</li>
+              <li>✓ Pay the full course upfront or flexibly pay 50% first to lock in your confirmed class schedule and keep the 1:2 preferential tuition for both learners.</li>
+            </ul>`,
+          zh: `
+            <p><strong>适合人群：</strong>好友搭档、兄弟姐妹或水平相近的两位学员，兼顾高互动指导与更实惠学费。</p>
+            <ul class="space-y-1.5">
+              <li>✓ 周一至周五灵活安排上课时间（周六、周日休息）。</li>
+              <li>✓ 互动机会充足，老师及时纠正发音并强化口语表达。</li>
+              <li>✓ 整期一次付清或灵活先付 50% 学费，即可锁定正式上课时间并为双人班保留 1:2 专属优惠学费。</li>
+            </ul>`
+        }
+      },
+      solo: {
+        title: { vi: 'Lớp Cá Nhân Hóa (1:1)', en: '1-on-1 Personalized Class', zh: '一对一专属定制班' },
+        courses: ['H1', 'H2', 'H3', 'TA Tre Em', 'TV NNN'],
+        detailsHtml: {
+          vi: `
+            <p><strong>Đối tượng phù hợp:</strong> Người đi làm bận rộn cần lịch linh hoạt, học viên luyện thi cấp tốc, trẻ em cần kèm sát 100%, hoặc người nước ngoài học tiếng Việt.</p>
+            <ul class="space-y-1.5">
+              <li>✓ Chủ động chọn khung giờ học từ Thứ 2 đến Thứ 6 (nghỉ Thứ 7 &amp; Chủ Nhật) và có thể thay đổi lịch linh hoạt trong tuần.</li>
+              <li>✓ 100% thời lượng tương tác trực tiếp cùng cô, bám sát tốc độ tiếp thu riêng.</li>
+              <li>✓ Đóng theo đợt 10 buổi/lần; riêng khóa 45 buổi chia 10 – 10 – 10 – 15 (đợt cuối 15 buổi). Có thể đóng trọn khóa hoặc đóng hết phần còn lại bất kỳ lúc nào.</li>
+            </ul>`,
+          en: `
+            <p><strong>Best for:</strong> Busy professionals needing flexible hours, fast-track exam prep, young kids needing dedicated 1-on-1 focus, or foreigners learning Vietnamese.</p>
+            <ul class="space-y-1.5">
+              <li>✓ Choose your preferred time slots Monday to Friday (closed Saturday &amp; Sunday) with flexible schedule changes during the week.</li>
+              <li>✓ 100% direct 1-on-1 attention tailored to your pace and goals.</li>
+              <li>✓ Paid in 10-session batches; 45-session courses split 10 – 10 – 10 – 15 (final batch 15 sessions). Pay the full course or remaining balance anytime.</li>
+            </ul>`,
+          zh: `
+            <p><strong>适合人群：</strong>需要灵活时间的上班族、冲刺备考学员、需要全程陪伴的少儿，以及学习越南语的外籍学员。</p>
+            <ul class="space-y-1.5">
+              <li>✓ 周一至周五自主选择上课时间段（周六、周日休息），周内可灵活调整课表。</li>
+              <li>✓ 100% 一对一深度互动，根据个人接受进度量身调整。</li>
+              <li>✓ 按每 10 课时分期缴费；45 课时为 10 – 10 – 10 – 15（最后一期 15 课时）。支持随时整期付清或补齐剩余学费。</li>
+            </ul>`
+        }
+      }
+    };
+
+    const I18N = {
+      vi: {
+        brandName: 'Học cùng Cô Nguyệt Anh',
+        brandSub: 'Google Meet • Có Video Record',
+        navTeacher: 'Về Giáo viên',
+        navModels: 'Khóa học & Học phí',
+        navRules: 'Nội quy & Lịch học',
+        navRegister: 'Học thử <span class="num-zero">0</span> VNĐ',
+        heroBadge: 'HỌC THỬ MIỄN PHÍ <span class="num-zero">0</span> VNĐ • GOOGLE MEET',
+        heroTitle: 'Học cùng Cô Nguyệt Anh — Tiếng Trung HSK 3.0, Tiếng Anh cho trẻ em & Tiếng Việt cho người nước ngoài',
+        heroSub: 'Lớp học trực tuyến tương tác cao qua Google Meet, có đầy đủ Video Record xem lại bài học sau mỗi buổi, lộ trình linh hoạt từ Thứ 2 đến Thứ 6 (nghỉ Thứ 7 & Chủ Nhật).',
+        heroBtnTrial: 'Đăng ký học thử <span class="num-zero">0</span> VNĐ',
+        heroBtnCourses: 'Chọn khóa học & Tạo mã QR',
+        val1Title: 'Trực tuyến Google Meet • 60 phút mỗi buổi',
+        val1Desc: 'Tương tác trực tiếp, sửa phát âm & luyện phản xạ ngay tại lớp.',
+        val2Title: 'Có Video Record & Audio Bài khóa',
+        val2Desc: 'Dễ dàng xem lại toàn bộ nội dung bài giảng và ôn tập mọi lúc.',
+        val3Title: 'Học thử miễn phí <span class="num-zero">0</span> VNĐ trước',
+        val3Desc: 'Trải nghiệm 1 buổi thực tế với cô trước khi quyết định đăng ký.',
+        teacherPill: 'Học vấn & Năng lực giảng dạy',
+        teacherTitle: 'Giáo Viên & Gia Sư Lê Nguyệt Anh (黎月英)',
+        btnViewMore: 'Xem thêm',
+        btnChooseCourse: 'Chọn khóa học',
+        statEduTag: 'Học vấn chính quy',
+        statEduTitle: 'Cử nhân Ngôn ngữ Anh (Song ngữ Anh – Trung)',
+        statEduSub: 'Loại Giỏi • ĐH Nha Trang',
+        statHskTag: 'Chứng chỉ Hán ngữ',
+        statHskSub: 'HSK5',
+        statHskkTag: 'Khẩu ngữ Hán ngữ',
+        statHskkSub: 'HSKK Cao cấp',
+        statPedTag: 'Nghiệp vụ & Quốc tế',
+        statPedTitle: 'Chứng chỉ Sư phạm (Loại Giỏi) & Thực tập NCCU Đài Loan',
+        statPedSub: 'Đại biểu APEC • Đài Bắc',
+        cred1Title: '1. Học vấn & Chứng chỉ ngoại ngữ',
+        cred1Item1: '• <strong>Cử nhân Ngôn ngữ Anh (Song ngữ Anh – Trung) loại Giỏi</strong> – ĐH Nha Trang (GPA 3.49/4.00).',
+        cred1Item2: '• <strong>HSK 5 (272/300)</strong> & <strong>HSKK Cao cấp (63/100)</strong>.',
+        cred2Title: '2. Chứng chỉ Sư phạm & Đào tạo quốc tế',
+        cred2Item1: '• <strong>Chứng nhận Bồi dưỡng Nghiệp vụ Sư phạm (Loại Giỏi – ĐTB 8,93/10)</strong> – 10/2026 – ĐH Sư phạm Hà Nội 2.',
+        cred2Item2: '• <strong>Chứng nhận "Lớp học Tiếng Trung Trực tuyến – Đào tạo Hè 2026"</strong> – 09/2026 – ĐH Bách khoa Ninh Ba.',
+        cred2Item3: '• <strong>Giấy chứng nhận hoàn thành xuất sắc lớp HSK 7–9</strong> – 07/2026 – QTEDU & Trại hè Quốc tế ĐH Hồ Bắc.',
+        cred2Item4: '• <strong>Thực tập Giảng dạy Tiếng Trung Song ngữ 6 tuần</strong> – 04–06/2024 – NCCU Đài Loan & ĐH Nha Trang.',
+        cred3Title: '3. Giải thưởng & Đối ngoại',
+        cred3Item1: '• <strong>Sinh viên Giỏi toàn khóa 2021–2025</strong> – 07/2025 – ĐH Nha Trang.',
+        cred3Item2: '• <strong>Đại biểu Thanh niên Quốc tế tại Diễn đàn APEC Đài Bắc</strong> – 11/2024.',
+        cred3Item3: '• <strong>Lọt vào Top 10, đạt "Giải Khuyến khích" &amp; Giải "Video được yêu thích nhất"</strong> Cuộc thi Hùng biện Tiếng Trung ĐH Nha Trang – 05/2024.',
+        cred4Title: '4. Kinh nghiệm giảng dạy & làm việc',
+        cred4Item1: '• <strong>Giáo viên & Gia sư ngoại ngữ trực tuyến (2024–2026):</strong> HSK 1–4, YCT, HSKK, Tiếng Anh trẻ em, Tiếng Việt cho người nước ngoài.',
+        cred4Item2: '• <strong>Phiên dịch viên đa ngôn ngữ Anh – Trung – Việt & Chăm sóc khách hàng quốc tế (2023–2025).</strong>',
+        modelsPill: 'Khóa học & Học phí theo phân loại',
+        modelsTitle: '3 Hình Thức Học Linh Hoạt',
+        modelsSub: 'Chọn hình thức lớp phù hợp bên dưới, sau đó bấm <strong>Chọn khóa học</strong> để chọn cấp độ và hiển thị ngay cửa sổ mã VietQR VietinBank.',
+        m1Tag: 'Nhóm 4–6 học viên',
+        m1Title: 'Lớp Tinh Hoa (4–6 học viên)',
+        m1Summary: 'Tương tác nhóm sôi nổi, luyện phản xạ đều đặn với chi phí tối ưu nhất.',
+        c1H1Label: '<span class="latin-num-font">HSK 1 3.0</span> <span class="text-xs font-normal text-slate-500 latin-num-font">(45 buổi)</span>',
+        c1H1Price: '79.000đ / buổi • 3.555.000đ',
+        c1H2Label: '<span class="latin-num-font">HSK 2 3.0</span> <span class="text-xs font-normal text-slate-500 latin-num-font">(45 buổi)</span>',
+        c1H2Price: '89.000đ / buổi • 4.005.000đ',
+        c1H3Label: '<span class="latin-num-font">HSK 3 3.0</span> <span class="text-xs font-normal text-slate-500 latin-num-font">(50 buổi)</span>',
+        c1H3Price: '119.000đ / buổi • 5.950.000đ',
+        m1TipBox: '<p class="font-bold text-amber-900">💡 Rủ thêm bạn bè — Khai giảng sớm &amp; chọn giờ đẹp:</p><p>Rủ thêm bạn cùng đăng ký đủ nhóm 4–6 học viên để lớp khai giảng sớm và ưu tiên khung giờ thuận tiện nhất cho cả nhóm. Đóng trọn khóa 1 lần để giữ ổn định sĩ số.</p>',
+        m2Tag: 'Lớp đôi 1:2',
+        m2Title: 'Lớp Song Hành (1:2)',
+        m2Summary: 'Dành cho 2 bạn cùng trình độ, linh hoạt sắp xếp lịch từ Thứ 2 đến Thứ 6.',
+        c2H1Label: '<span class="latin-num-font">HSK 1 3.0</span> <span class="text-xs font-normal text-slate-500 latin-num-font">(45 buổi)</span>',
+        c2H1Price: '109.000đ / buổi • 4.905.000đ',
+        c2H2Label: '<span class="latin-num-font">HSK 2 3.0</span> <span class="text-xs font-normal text-slate-500 latin-num-font">(45 buổi)</span>',
+        c2H2Price: '129.000đ / buổi • 5.805.000đ',
+        c2H3Label: '<span class="latin-num-font">HSK 3 3.0</span> <span class="text-xs font-normal text-slate-500 latin-num-font">(50 buổi)</span>',
+        c2H3Price: '169.000đ / buổi • 8.450.000đ',
+        m2TipBox: '<p>✓ Đóng trọn khóa hoặc linh hoạt đóng trước 50% học phí để chốt lịch học chính thức và giữ trọn ưu đãi cho 2 bạn lớp 1:2.</p>',
+        m3Tag: '1 CÔ 1 TRÒ • 1:1',
+        m3Title: 'Lớp Cá Nhân Hóa (1:1)',
+        m3Summary: 'Thiết kế giáo án riêng bám sát mục tiêu, linh hoạt lịch Thứ 2 – Thứ 6 và có thể thay đổi lịch linh hoạt trong tuần.',
+        c3H1Label: '<span class="latin-num-font">HSK 1 3.0</span> <span class="text-[11px] font-normal text-slate-500 latin-num-font">(45 buổi)</span>',
+        c3H1Price: '149.000đ / buổi • 6.705.000đ',
+        c3H2Label: '<span class="latin-num-font">HSK 2 3.0</span> <span class="text-[11px] font-normal text-slate-500 latin-num-font">(45 buổi)</span>',
+        c3H2Price: '169.000đ / buổi • 7.605.000đ',
+        c3H3Label: '<span class="latin-num-font">HSK 3 3.0</span> <span class="text-[11px] font-normal text-slate-500 latin-num-font">(50 buổi)</span>',
+        c3H3Price: '199.000đ / buổi • 9.950.000đ',
+        m3KidsRow: 'Tiếng Anh cho trẻ em <span class="text-xs font-normal text-slate-500 latin-num-font">(40 buổi)</span>',
+        m3KidsPrice: '159.000đ / buổi • 6.360.000đ',
+        m3ViRow: 'Tiếng Việt cho người nước ngoài <span class="text-xs font-normal text-slate-500 latin-num-font">(30 buổi)</span>',
+        m3ViPrice: '259.000đ / buổi • 7.770.000đ',
+        m3TipBox: '<p>✓ Đóng theo đợt 10 buổi/lần; riêng khóa 45 buổi chia 10 – 10 – 10 – 15 (đợt cuối 15 buổi). Có thể đóng trọn khóa hoặc đóng hết phần còn lại bất kỳ lúc nào; có thể thay đổi lịch linh hoạt trong tuần.</p>',
+        spotTag: 'LỊCH HỌC DỰ KIẾN HSK 3.0',
+        spotMeta: '60 phút mỗi buổi • Thứ 2 – Thứ 6 (Nghỉ Thứ 7 & Chủ Nhật)',
+        spotStartLbl: 'Thứ 2 – Thứ 6',
+        sched1Course: '<span class="latin-num-font">HSK 1 3.0</span> <span class="text-[11px] font-normal text-slate-500 latin-num-font">(45 buổi)</span>',
+        sched1: 'Thứ 2 & Thứ 4 • 19:00 – 20:00',
+        sched2Course: '<span class="latin-num-font">HSK 2 3.0</span> <span class="text-[11px] font-normal text-slate-500 latin-num-font">(45 buổi)</span>',
+        sched2: 'Thứ 3 & Thứ 5 • 20:00 – 21:00',
+        sched3Course: '<span class="latin-num-font">HSK 3 3.0</span> <span class="text-[11px] font-normal text-slate-500 latin-num-font">(50 buổi)</span>',
+        sched3: 'Thứ 4 & Thứ 6 • 20:00 – 21:00',
+        spotNoteBox: '<p>• <strong>Lớp nhóm 4–6 học viên:</strong> Khai giảng ngay khi đủ sĩ số (rủ thêm bạn bè để khai giảng sớm &amp; ưu tiên chọn giờ đẹp).</p><p>• <strong>Lớp 1:2 &amp; Lớp 1:1:</strong> Chủ động sắp xếp khung giờ linh hoạt từ Thứ 2 đến Thứ 6.</p>',
+        spotExtraBox: '<p class="font-bold text-ocean-950 text-[13px]">Quyền lợi đi kèm mỗi buổi học:</p><p>• Học trực tuyến qua <strong>Google Meet</strong>, sửa thanh điệu &amp; khẩu ngữ trực tiếp.</p><p>• Gửi đầy đủ <strong>Video Record</strong> bài giảng &amp; <strong>Audio Bài khóa</strong> ôn tập sau buổi.</p><p>• Trải nghiệm <strong>học thử miễn phí 0 VNĐ</strong> trước khi đăng ký chính thức.</p>',
+        rulesPill: 'Cam kết chất lượng & Kỷ luật học tập',
+        rulesTitle: 'Nội Quy & Chính Sách Lớp Học',
+        r1Title: '1. Chuẩn bị bài & Ôn tập',
+        r1a: '• Sau mỗi buổi, học viên chủ động nghe lại file ghi âm/ghi hình (<strong>Record</strong>) và <strong>audio Bài khóa</strong> để luyện phát âm chuẩn ngữ điệu, luyện phản xạ trôi chảy trước buổi kế tiếp.',
+        r1b: '• Hoàn thành đầy đủ <strong>bài tập về nhà</strong>; riêng các lớp <strong>HSK</strong> chủ động làm đầy đủ <strong>Sách bài tập</strong>.',
+        r2Title: '2. Chuyên cần & Quy định nghỉ phép',
+        r2a: '• <strong>Lớp nhóm (4–6 học viên):</strong> Học theo lộ trình chung nên không tổ chức học bù riêng; học viên nghỉ buổi nào xem lại <strong>Video Record đầy đủ</strong> của buổi đó.',
+        r2b: '• <strong>Lớp 1:1 &amp; 1:2:</strong> Báo nghỉ có phép trước giờ học <strong>tối thiểu 4 tiếng</strong> để sắp xếp học bù không trừ buổi; xin vào trễ 10–15 phút cần báo trước giờ học; vắng không phép hoặc báo sau giờ học sẽ <strong>trừ trực tiếp 1 buổi</strong> (tối đa <strong>5 buổi nghỉ mỗi khóa</strong>).',
+        r3Title: '3. Bảo lưu & Thời hạn đóng học phí',
+        r3a: '• Hỗ trợ bảo lưu khóa học <strong>tối đa 30 ngày</strong> (duy nhất <strong>1 lần mỗi khóa</strong>) trong trường hợp bất khả kháng.',
+        r3b: '• <strong>Thời hạn đóng học phí:</strong> Hoàn tất học phí trước khi bắt đầu buổi học đầu tiên của mỗi khóa hoặc mỗi chặng.',
+        regPill: 'Trải nghiệm học thử 0 VNĐ • Không cần đóng phí trước',
+        regTitle: 'Đăng Ký Học Thử Miễn Phí <span class="num-zero">0</span> VNĐ & Liên Hệ Cô',
+        formHeaderTrial: 'Phiếu Đăng Ký Học Thử <span class="num-zero">0</span> VNĐ',
+        lblName: 'Họ và tên học viên *',
+        phName: 'VD: Lê Nguyệt Anh',
+        lblPhone: 'SĐT / Zalo / WeChat *',
+        phPhone: 'VD: 0982 926 303',
+        lblCourse: 'Khóa học quan tâm *',
+        lblModel: 'Hình thức lớp *',
+        lblTrialDate: 'Ngày / Tháng / Năm *',
+        lblTrialTime: 'Thời gian học thử *',
+        lblNote: 'Ghi chú',
+        phNote: 'VD: Có thể học thử dự phòng thêm khung 19:00 – 20:00 hoặc 20:00 – 21:00 nếu giờ trên bận...',
+        btnTrialSubmit: 'Gửi đăng ký học thử <span class="num-zero">0</span> VNĐ qua Zalo',
+        previewTag: 'XÁC NHẬN LỊCH HỌC THỬ',
+        previewTitle: 'Tin Nhắn Gửi Giáo Viên',
+        btnCopy: 'Sao chép',
+        contactLbl: 'Gửi nhanh qua kênh liên hệ của Cô Nguyệt Anh:',
+        footerSub: 'Tiếng Trung HSK 3.0 • Tiếng Anh cho trẻ em • Tiếng Việt cho người nước ngoài',
+        footerWaLbl: 'WhatsApp:',
+        footerIgLbl: 'Instagram:',
+        footerEmailLbl: 'Email:',
+        footerVisitLbl: 'Lượt truy cập:',
+        pickerPlanLbl: 'Hình thức đóng học phí:',
+        planFull: 'Trọn khóa',
+        planBatch10: 'Đợt 10 buổi',
+        pickerNameLbl: 'Họ và tên học viên (để tạo nội dung chuyển khoản)',
+        pickerPayLbl: 'Số tiền thanh toán',
+        btnCreateQR: 'Tạo mã QR',
+        wechatModalTag: 'Sao chép WeChat ID & tin nhắn',
+        wechatModalTitle: 'WeChat • Cô Nguyệt Anh',
+        wechatIdLabel: 'WECHAT ID',
+        btnCopyWechatId: 'Sao chép ID',
+        wechatModalHint: 'Tin nhắn đăng ký học thử đã được sao chép sẵn. Bạn hãy sao chép ID <strong>yueying1503</strong>, mở WeChat tìm thêm bạn rồi dán tin nhắn gửi cô nhé!',
+        btnCopyTrialAgain: 'Sao chép tin nhắn',
+        payConfirmTag: 'Xác nhận chuyển khoản & biên lai',
+        payConfirmTitle: 'Điền Thông Tin Xác Nhận & Gửi Biên Lai',
+        lblPayName: 'Họ và tên *',
+        lblPayPhone: 'Số điện thoại *',
+        lblPayCourse: 'Khóa học *',
+        lblPayStartDate: 'Ngày bắt đầu học',
+        lblPayStartTime: 'Giờ bắt đầu học',
+        lblPayGoal: 'Mục tiêu học tập',
+        phPayGoal: 'VD: Giao tiếp & thi đỗ HSK',
+        lblPaySchedule: 'Lịch học chính thức',
+        phPaySchedule: 'VD: Thứ 2 & Thứ 4 • 19:00 – 20:00',
+        lblPayReceipt: 'Ảnh chụp biên lai chuyển khoản học phí',
+        payReceiptNote: 'Lưu ý: Khi gửi tin nhắn đã sao chép sang ứng dụng chat, hãy đính kèm thêm ảnh chụp biên lai này để cô xác nhận nhanh nhất.',
+        payPreviewLbl: 'Nội dung tin nhắn xác nhận hoàn chỉnh',
+        btnCopyPaymentMsg: 'Sao chép tin nhắn xác nhận',
+        paySendChannelsLbl: 'Gửi xác nhận & biên lai qua kênh của Cô Nguyệt Anh:',
+        btnBackVietQR: '← Quay lại mã VietQR',
+        btnCloseModal: 'Đóng cửa sổ',
+        btnChooseFile: 'Chọn tệp',
+        noFileChosen: 'Chưa chọn tệp nào',
+        qrBankBranchTitle: 'VietinBank • CN Khánh Hòa',
+        qrHolderLbl: 'Chủ tài khoản',
+        qrAccNumLbl: 'Số tài khoản VietinBank',
+        qrAmountLbl: 'Số tiền thanh toán',
+        qrMemoLbl: 'Nội dung chuyển khoản',
+        btnDownloadQR: 'Tải mã QR về máy',
+        qrIntegratedHint: 'Mã QR đã tích hợp sẵn số tiền & nội dung chuyển khoản',
+        btnChangeCourse: '← Đổi khóa học',
+        btnConfirmPaymentReceipt: 'Xác nhận thanh toán & Gửi biên lai',
+        toastCopiedAcc: 'Đã sao chép số tài khoản VietinBank!',
+        toastCopiedMemo: 'Đã sao chép nội dung chuyển khoản!'
+      },
+      en: {
+        brandName: 'Study with Miss Nguyet Anh',
+        brandSub: 'Google Meet • Full Video Recordings',
+        navTeacher: 'About Teacher',
+        navModels: 'Courses & Tuition',
+        navRules: 'Rules & Schedule',
+        navRegister: 'Free <span class="num-zero">0</span> VND Trial',
+        heroBadge: 'FREE <span class="num-zero">0</span> VND TRIAL • GOOGLE MEET',
+        heroTitle: 'Study with Miss Nguyet Anh — New HSK Course (HSK 3.0), English for Kids &amp; Vietnamese for Foreigners',
+        heroSub: 'Interactive online classes on Google Meet with full session video recordings, flexible schedules Monday to Friday (closed Saturday & Sunday).',
+        heroBtnTrial: 'Book Free <span class="num-zero">0</span> VND Trial',
+        heroBtnCourses: 'Choose Course & Create QR',
+        val1Title: 'Live Google Meet • 60 mins per session',
+        val1Desc: 'Direct interaction, pronunciation coaching, and speaking practice in class.',
+        val2Title: 'Video Recordings & Lesson Audio',
+        val2Desc: 'Review full lessons and practice speaking anytime at your own pace.',
+        val3Title: 'Free <span class="num-zero">0</span> VND Trial First',
+        val3Desc: 'Try a real live session with Miss Nguyet Anh before enrolling.',
+        teacherPill: 'Education & Teaching Credentials',
+        teacherTitle: 'Teacher & Tutor Le Nguyet Anh (黎月英)',
+        btnViewMore: 'See more',
+        btnChooseCourse: 'Choose course',
+        statEduTag: 'Academic Degree',
+        statEduTitle: 'BA in English Language (English–Chinese Bilingual)',
+        statEduSub: 'Distinction | Nha Trang University',
+        statHskTag: 'Chinese Proficiency',
+        statHskSub: 'HSK5',
+        statHskkTag: 'Oral Chinese Exam',
+        statHskkSub: 'HSKK Advanced',
+        statPedTag: 'Pedagogy & Global',
+        statPedTitle: 'Teaching Certificate (Distinction) & NCCU Taiwan Practicum',
+        statPedSub: 'APEC Delegate • Taipei',
+        cred1Title: '1. Education & Language Certifications',
+        cred1Item1: '• <strong>BA in English Language (English–Chinese Bilingual) with Distinction</strong> – Nha Trang University (GPA 3.49/4.00).',
+        cred1Item2: '• <strong>HSK 5 (272/300)</strong> & <strong>HSKK Advanced (63/100)</strong>.',
+        cred2Title: '2. Pedagogy & International Training',
+        cred2Item1: '• <strong>Pedagogy Training Certificate (Distinction – GPA 8.93/10)</strong> – 10/2026 – Hanoi National University of Education 2.',
+        cred2Item2: '• <strong>Certificate for "Online Chinese Class – Summer Training 2026"</strong> – 09/2026 – Ningbo Polytechnic.',
+        cred2Item3: '• <strong>Certificate of Excellence in HSK 7–9</strong> – 07/2026 – QTEDU & Hubei University International Summer Camp.',
+        cred2Item4: '• <strong>6-Week Bilingual Chinese Teaching Practicum</strong> – 04–06/2024 – NCCU Taiwan & Nha Trang University.',
+        cred3Title: '3. Honors & Youth Diplomacy',
+        cred3Item1: '• <strong>Outstanding Student for 2021–2025</strong> – 07/2025 – Nha Trang University.',
+        cred3Item2: '• <strong>International Youth Delegate at APEC Forum Taipei</strong> – 11/2024.',
+        cred3Item3: '• <strong>Top 10 Finalist, "Encouragement Award" &amp; "Most Favorite Video" Award</strong> at Nha Trang University Chinese Speech Contest – 05/2024.',
+        cred4Title: '4. Teaching & Work Experience',
+        cred4Item1: '• <strong>Online Language Teacher & Tutor (2024–2026):</strong> HSK 1–4, YCT, HSKK, English for Kids, Vietnamese for Foreigners.',
+        cred4Item2: '• <strong>Multilingual Interpreter (English – Mandarin – Vietnamese) & International Guest Relations (2023–2025).</strong>',
+        modelsPill: 'Courses & Tuition by Class Format',
+        modelsTitle: '3 Flexible Learning Formats',
+        modelsSub: 'Select a class format below, then click <strong>Choose course</strong> to pick a level and open the VietinBank VietQR modal.',
+        m1Tag: 'Group of 4–6 students',
+        m1Title: 'Elite Group (4–6 students)',
+        m1Summary: 'Lively group interaction and steady speaking practice at the best full-course value.',
+        c1H1Label: '<span class="latin-num-font">HSK 1 3.0</span> <span class="text-xs font-normal text-slate-500 latin-num-font">(45 sessions)</span>',
+        c1H1Price: '79,000 VND / session • 3,555,000 VND',
+        c1H2Label: '<span class="latin-num-font">HSK 2 3.0</span> <span class="text-xs font-normal text-slate-500 latin-num-font">(45 sessions)</span>',
+        c1H2Price: '89,000 VND / session • 4,005,000 VND',
+        c1H3Label: '<span class="latin-num-font">HSK 3 3.0</span> <span class="text-xs font-normal text-slate-500 latin-num-font">(50 sessions)</span>',
+        c1H3Price: '119,000 VND / session • 5,950,000 VND',
+        m1TipBox: '<p class="font-bold text-amber-900">💡 Invite friends — Earlier start &amp; preferred time slot:</p><p>Invite friends to complete a 4–6 student group so the class starts sooner at a time that suits everyone. Full-course payment keeps class size steady.</p>',
+        m2Tag: 'Duo Class 1:2',
+        m2Title: 'Duo Class (1:2)',
+        m2Summary: 'Designed for two learners at the same level with flexible Monday–Friday scheduling.',
+        c2H1Label: '<span class="latin-num-font">HSK 1 3.0</span> <span class="text-xs font-normal text-slate-500 latin-num-font">(45 sessions)</span>',
+        c2H1Price: '109,000 VND / session • 4,905,000 VND',
+        c2H2Label: '<span class="latin-num-font">HSK 2 3.0</span> <span class="text-xs font-normal text-slate-500 latin-num-font">(45 sessions)</span>',
+        c2H2Price: '129,000 VND / session • 5,805,000 VND',
+        c2H3Label: '<span class="latin-num-font">HSK 3 3.0</span> <span class="text-xs font-normal text-slate-500 latin-num-font">(50 sessions)</span>',
+        c2H3Price: '169,000 VND / session • 8,450,000 VND',
+        m2TipBox: '<p>✓ Pay the full course upfront or flexibly pay 50% first to lock in your confirmed class schedule and keep the 1:2 preferential tuition for both learners.</p>',
+        m3Tag: '1-on-1 Tutoring • 1:1',
+        m3Title: '1-on-1 Personalized Class',
+        m3Summary: 'Tailored lessons aligned with your goals, with flexible Monday–Friday scheduling and flexible schedule changes during the week.',
+        c3H1Label: '<span class="latin-num-font">HSK 1 3.0</span> <span class="text-[11px] font-normal text-slate-500 latin-num-font">(45 sessions)</span>',
+        c3H1Price: '149,000 VND / session • 6,705,000 VND',
+        c3H2Label: '<span class="latin-num-font">HSK 2 3.0</span> <span class="text-[11px] font-normal text-slate-500 latin-num-font">(45 sessions)</span>',
+        c3H2Price: '169,000 VND / session • 7,605,000 VND',
+        c3H3Label: '<span class="latin-num-font">HSK 3 3.0</span> <span class="text-[11px] font-normal text-slate-500 latin-num-font">(50 sessions)</span>',
+        c3H3Price: '199,000 VND / session • 9,950,000 VND',
+        m3KidsRow: 'English for Kids <span class="text-xs font-normal text-slate-500 latin-num-font">(40 sessions)</span>',
+        m3KidsPrice: '159,000 VND / session • 6,360,000 VND',
+        m3ViRow: 'Vietnamese for Foreigners <span class="text-xs font-normal text-slate-500 latin-num-font">(30 sessions)</span>',
+        m3ViPrice: '259,000 VND / session • 7,770,000 VND',
+        m3TipBox: '<p>✓ Pay in 10-session batches; 45-session courses split 10 – 10 – 10 – 15 (final batch 15 sessions). Pay the full course or remaining balance anytime; flexible schedule changes during the week.</p>',
+        spotTag: 'TENTATIVE HSK 3.0 SCHEDULE',
+        spotMeta: '60 mins per session • Monday – Friday (Closed Sat & Sun)',
+        spotStartLbl: 'Mon – Fri',
+        sched1Course: '<span class="latin-num-font">HSK 1 3.0</span> <span class="text-[11px] font-normal text-slate-500 latin-num-font">(45 sessions)</span>',
+        sched1: 'Mon & Wed • 19:00 – 20:00',
+        sched2Course: '<span class="latin-num-font">HSK 2 3.0</span> <span class="text-[11px] font-normal text-slate-500 latin-num-font">(45 sessions)</span>',
+        sched2: 'Tue & Thu • 20:00 – 21:00',
+        sched3Course: '<span class="latin-num-font">HSK 3 3.0</span> <span class="text-[11px] font-normal text-slate-500 latin-num-font">(50 sessions)</span>',
+        sched3: 'Wed & Fri • 20:00 – 21:00',
+        spotNoteBox: '<p>• <strong>Group classes (4–6 students):</strong> Start as soon as full (invite friends to start earlier and pick convenient hours).</p><p>• <strong>1:2 &amp; 1:1 classes:</strong> Flexible scheduling Monday to Friday.</p>',
+        spotExtraBox: '<p class="font-bold text-ocean-950 text-[13px]">Included in every session:</p><p>• Live on <strong>Google Meet</strong> with direct tone, pronunciation, and speaking feedback.</p><p>• Full session <strong>Video Recording</strong> &amp; <strong>lesson audio</strong> sent after class for review.</p><p>• Free <strong>0 VND trial session</strong> available before formal enrollment.</p>',
+        rulesPill: 'Quality Commitment & Class Policy',
+        rulesTitle: 'Classroom Rules & Policies',
+        r1Title: '1. Preparation & Review',
+        r1a: '• After each class, review the session <strong>recording</strong> and <strong>lesson audio</strong> to practice natural pronunciation and speaking fluency.',
+        r1b: '• Complete all <strong>homework</strong>; HSK learners complete the <strong>workbook</strong> exercises.',
+        r2Title: '2. Attendance & Leave Policy',
+        r2a: '• <strong>Group classes (4–6 students):</strong> Follow a shared syllabus without individual make-up classes; missed sessions can be reviewed via full <strong>Video Recordings</strong>.',
+        r2b: '• <strong>1:1 &amp; 1:2 classes:</strong> Notify at least <strong>4 hours in advance</strong> for a free make-up session; inform before class if 10–15 minutes late; unexcused absence or notifying after class time deducts <strong>1 session</strong> (up to <strong>5 absences per course</strong>).',
+        r3Title: '3. Deferral & Tuition Deadline',
+        r3a: '• Course deferral up to <strong>30 days</strong> (once per course) for unforeseen circumstances.',
+        r3b: '• <strong>Tuition deadline:</strong> Complete payment before the first session of each course or installment batch.',
+        regPill: 'Try First • No Upfront Fee Required',
+        regTitle: 'Book Free <span class="num-zero">0</span> VND Trial & Contact Teacher',
+        formHeaderTrial: 'Free <span class="num-zero">0</span> VND Trial Request',
+        lblName: 'Student Full Name *',
+        phName: 'e.g. Le Nguyet Anh',
+        lblPhone: 'Phone / Zalo / WeChat *',
+        phPhone: 'e.g. +84 982 926 303',
+        lblCourse: 'Course of Interest *',
+        lblModel: 'Class Format *',
+        lblTrialDate: 'Day / Month / Year *',
+        lblTrialTime: 'Trial Session Time *',
+        lblNote: 'Notes',
+        phNote: 'e.g. Backup slots like 19:00 – 20:00 or 20:00 – 21:00 also work if needed...',
+        btnTrialSubmit: 'Send Free <span class="num-zero">0</span> VND Trial via Zalo',
+        previewTag: 'TRIAL CONFIRMATION MESSAGE',
+        previewTitle: 'Message to Teacher',
+        btnCopy: 'Copy',
+        contactLbl: 'Reach Miss Nguyet Anh directly via:',
+        footerSub: 'New HSK Course (HSK 3.0) • English for Kids • Vietnamese for Foreigners',
+        footerWaLbl: 'WhatsApp:',
+        footerIgLbl: 'Instagram:',
+        footerEmailLbl: 'Email:',
+        footerVisitLbl: 'Site Views:',
+        pickerPlanLbl: 'Tuition Payment Plan:',
+        planFull: 'Full Course',
+        planBatch10: '10-Session Batch',
+        pickerNameLbl: 'Student Name (for bank transfer reference)',
+        pickerPayLbl: 'Amount to Transfer',
+        btnCreateQR: 'Create QR Code',
+        wechatModalTag: 'Copy WeChat ID & Message',
+        wechatModalTitle: 'WeChat • Miss Nguyet Anh',
+        wechatIdLabel: 'WECHAT ID',
+        btnCopyWechatId: 'Copy ID',
+        wechatModalHint: 'Your trial registration message has been copied. Copy ID <strong>yueying1503</strong>, add Miss Nguyet Anh on WeChat, and paste the message to send!',
+        btnCopyTrialAgain: 'Copy Message',
+        payConfirmTag: 'Payment & Receipt Confirmation',
+        payConfirmTitle: 'Fill Confirmation Details & Send Receipt',
+        lblPayName: 'Full Name *',
+        lblPayPhone: 'Phone Number *',
+        lblPayCourse: 'Course *',
+        lblPayStartDate: 'Start Date',
+        lblPayStartTime: 'Start Time',
+        lblPayGoal: 'Learning Goal',
+        phPayGoal: 'e.g. Speaking & passing HSK',
+        lblPaySchedule: 'Confirmed Schedule',
+        phPaySchedule: 'e.g. Mon & Wed • 19:00 – 20:00',
+        lblPayReceipt: 'Tuition Transfer Receipt Photo',
+        payReceiptNote: 'Note: When pasting the copied message into chat, please attach this receipt photo so Miss Nguyet Anh can confirm quickly.',
+        payPreviewLbl: 'Complete Confirmation Message',
+        btnCopyPaymentMsg: 'Copy Confirmation Message',
+        paySendChannelsLbl: 'Send confirmation & receipt via Miss Nguyet Anh:',
+        btnBackVietQR: '← Back to VietQR',
+        btnCloseModal: 'Close Window',
+        btnChooseFile: 'Choose file',
+        noFileChosen: 'No file chosen',
+        qrBankBranchTitle: 'VietinBank • Khanh Hoa Branch',
+        qrHolderLbl: 'Account Holder',
+        qrAccNumLbl: 'VietinBank Account Number',
+        qrAmountLbl: 'Amount to Transfer',
+        qrMemoLbl: 'Transfer Reference',
+        btnDownloadQR: 'Download QR Code',
+        qrIntegratedHint: 'QR code already includes exact amount & transfer reference',
+        btnChangeCourse: '← Change Course',
+        btnConfirmPaymentReceipt: 'Confirm Payment & Send Receipt',
+        toastCopiedAcc: 'Copied VietinBank account number!',
+        toastCopiedMemo: 'Copied bank transfer reference!'
+      },
+      zh: {
+        brandName: '跟月英老师学外语',
+        brandSub: 'Google Meet 线上 • 附课堂回放录像',
+        navTeacher: '师资背景',
+        navModels: '课程与学费',
+        navRules: '班规与课表',
+        navRegister: '0 越盾试听',
+        heroBadge: '免费 0 越盾试听 • GOOGLE MEET',
+        heroTitle: '跟月英老师学外语 — 新 HSK 教程 (HSK 3.0)、小学英语与对外越南语',
+        heroSub: '通过 Google Meet 进行高互动在线教学，每节课提供完整回放录像，周一至周五灵活排课（周六、周日休息）。',
+        heroBtnTrial: '预约 0 越盾免费试听',
+        heroBtnCourses: '选择课程并生成二维码',
+        val1Title: 'Google Meet 在线 • 每节 60 分钟',
+        val1Desc: '实时互动教学，当堂纠正发音并强化口语反应。',
+        val2Title: '完整课堂录像与课文音频',
+        val2Desc: '随时回看课程内容与跟读音频，巩固复习更轻松。',
+        val3Title: '先享 0 越盾免费试听',
+        val3Desc: '正式报名前先体验一节真实试听课，满意后再决定是否报名。',
+        teacherPill: '学历背景与教学资质',
+        teacherTitle: '外语教师兼辅导老师黎月英（Le Nguyet Anh）',
+        btnViewMore: '查看更多',
+        btnChooseCourse: '选择课程',
+        statEduTag: '正规学历',
+        statEduTitle: '英语语言文学学士（英汉双语方向）',
+        statEduSub: '优秀毕业生 • 芽庄大学',
+        statHskTag: '汉语水平考试',
+        statHskSub: 'HSK5级',
+        statHskkTag: '汉语口语考试',
+        statHskkSub: 'HSKK高级',
+        statPedTag: '师范资质与国际经历',
+        statPedTitle: '教师资格研修证书（优秀） & 台湾政治大学实习',
+        statPedSub: 'APEC 青年代表 • 台北',
+        cred1Title: '一、学历背景与外语证书',
+        cred1Item1: '• <strong>英语语言文学学士（英汉双语方向）优秀毕业生</strong> – 芽庄大学（绩点 3.49/4.00）。',
+        cred1Item2: '• <strong>HSK 5（272/300）</strong> & <strong>HSKK 高级（63/100）</strong>。',
+        cred2Title: '二、师范资质与国际培训',
+        cred2Item1: '• <strong>高等师范业务研修证书（优秀 – 平均分 8.93/10）</strong> – 10/2026 – 河内师范大学二校。',
+        cred2Item2: '• <strong>“2026暑期线上汉语课堂”结业证书</strong> – 09/2026 – 宁波职业技术学院。',
+        cred2Item3: '• <strong>HSK 7–9 优秀结业证书</strong> – 07/2026 – QTEDU & 湖北大学国际夏令营。',
+        cred2Item4: '• <strong>英汉双语教学实习（6周）</strong> – 04–06/2024 – 台湾政治大学 NCCU & 芽庄大学。',
+        cred3Title: '三、学术荣誉与国际交流',
+        cred3Item1: '• <strong>2021–2025 全程优秀学生奖状</strong> – 07/2025 – 芽庄大学。',
+        cred3Item2: '• <strong>APEC 青年论坛国际代表（台北）</strong> – 11/2024。',
+        cred3Item3: '• <strong>闯入前十强，荣获“鼓励奖”及“最受欢迎视频奖”</strong> 芽庄大学汉语演讲比赛 – 05/2024。',
+        cred4Title: '四、教学与工作经历',
+        cred4Item1: '• <strong>线上外语教师兼辅导老师（2024–2026年）：</strong>HSK 1–4、YCT、HSKK、少儿英语、对外越南语。',
+        cred4Item2: '• <strong>多语种口译（英语 – 汉语 – 越南语）及国际客户服务（2023–2025年）。</strong>',
+        modelsPill: '按班型分类的课程与学费',
+        modelsTitle: '三种灵活上课模式',
+        modelsSub: '选择下方适合的班型后，点击<strong>选择课程</strong>挑选级别，即可直接弹出越银 VietQR 付款窗口。',
+        m1Tag: '4–6 人小班',
+        m1Title: '精英小班（4–6人）',
+        m1Summary: '小组互动氛围活跃，规律开口练习，整期学费更划算。',
+        c1H1Label: '<strong>HSK 1 3.0</strong> <span class="text-xs font-normal text-slate-500">（45课时）</span>',
+        c1H1Price: '<strong>79,000 越盾 / 课时 • 3,555,000 越盾</strong>',
+        c1H2Label: '<strong>HSK 2 3.0</strong> <span class="text-xs font-normal text-slate-500">（45课时）</span>',
+        c1H2Price: '<strong>89,000 越盾 / 课时 • 4,005,000 越盾</strong>',
+        c1H3Label: '<strong>HSK 3 3.0</strong> <span class="text-xs font-normal text-slate-500">（50课时）</span>',
+        c1H3Price: '<strong>119,000 越盾 / 课时 • 5,950,000 越盾</strong>',
+        m1TipBox: '<p class="font-bold text-amber-900">💡 约伴同行 — 提前开班并优先选时段：</p><p>约好友一起凑满 4–6 人小班，可<strong>更快开班</strong>并<strong>优先协调大家方便的时间段</strong>。整期一次性缴费，保持班级人数稳定。</p>',
+        m2Tag: '双人伴学 1:2',
+        m2Title: '双人伴学班（1:2）',
+        m2Summary: '适合两位水平相近的学员，周一至周五灵活安排时间。',
+        c2H1Label: '<strong>HSK 1 3.0</strong> <span class="text-xs font-normal text-slate-500">（45课时）</span>',
+        c2H1Price: '<strong>109,000 越盾 / 课时 • 4,905,000 越盾</strong>',
+        c2H2Label: '<strong>HSK 2 3.0</strong> <span class="text-xs font-normal text-slate-500">（45课时）</span>',
+        c2H2Price: '<strong>129,000 越盾 / 课时 • 5,805,000 越盾</strong>',
+        c2H3Label: '<strong>HSK 3 3.0</strong> <span class="text-xs font-normal text-slate-500">（50课时）</span>',
+        c2H3Price: '<strong>169,000 越盾 / 课时 • 8,450,000 越盾</strong>',
+        m2TipBox: '<p>✓ 整期一次付清或灵活先付 50% 学费，即可锁定正式上课时间并为双人班保留 1:2 专属优惠学费。</p>',
+        m3Tag: '一对一专属 • 1:1',
+        m3Title: '一对一专属定制班',
+        m3Summary: '量身定制教学方案，紧扣学习目标，周一至周五灵活排课，周内可灵活调整课表。',
+        c3H1Label: '<strong>HSK 1 3.0</strong> <span class="text-[11px] font-normal text-slate-500">（45课时）</span>',
+        c3H1Price: '<strong>149,000 越盾 / 课时 • 6,705,000 越盾</strong>',
+        c3H2Label: '<strong>HSK 2 3.0</strong> <span class="text-[11px] font-normal text-slate-500">（45课时）</span>',
+        c3H2Price: '<strong>169,000 越盾 / 课时 • 7,605,000 越盾</strong>',
+        c3H3Label: '<strong>HSK 3 3.0</strong> <span class="text-[11px] font-normal text-slate-500">（50课时）</span>',
+        c3H3Price: '<strong>199,000 越盾 / 课时 • 9,950,000 越盾</strong>',
+        m3KidsRow: '<strong>小学英语</strong> <span class="text-xs font-normal text-slate-500">（40课时）</span>',
+        m3KidsPrice: '<strong>159,000 越盾 / 课时 • 6,360,000 越盾</strong>',
+        m3ViRow: '<strong>对外越南语</strong> <span class="text-xs font-normal text-slate-500">（30课时）</span>',
+        m3ViPrice: '<strong>259,000 越盾 / 课时 • 7,770,000 越盾</strong>',
+        m3TipBox: '<p>✓ 按每 10 课时分期缴费；其中 45 课时为 10 – 10 – 10 – 15（最后一期 15 课时）。支持随时整期付清或补齐剩余学费；周内可灵活调整课表。</p>',
+        spotTag: '<strong>新 HSK 教程 (HSK 3.0) 拟定课表</strong>',
+        spotMeta: '每节 60 分钟 • 周一至周五（周六、周日休息）',
+        spotStartLbl: '周一 – 周五',
+        sched1Course: '<strong>HSK 1 3.0</strong> <span class="text-[11px] font-normal text-slate-500">（45课时）</span>',
+        sched1: '<strong>周一 & 周三 • 19:00 – 20:00</strong>',
+        sched2Course: '<strong>HSK 2 3.0</strong> <span class="text-[11px] font-normal text-slate-500">（45课时）</span>',
+        sched2: '<strong>周二 & 周四 • 20:00 – 21:00</strong>',
+        sched3Course: '<strong>HSK 3 3.0</strong> <span class="text-[11px] font-normal text-slate-500">（50课时）</span>',
+        sched3: '<strong>周三 & 周五 • 20:00 – 21:00</strong>',
+        spotNoteBox: '<p>• <strong>4–6 人小班：</strong>满员即开班（约伴同行可<strong>更快开班</strong>并<strong>优先协调合适时段</strong>）。</p><p>• <strong>1:2 与 1:1 班级：</strong>周一至周五自主灵活安排时间。</p>',
+        spotExtraBox: '<p class="font-bold text-ocean-950 text-[13px]">每节课配套服务：</p><p>• 通过 <strong>Google Meet</strong> 实时上课，当堂纠正声调与口语表达。</p><p>• 课后提供完整课堂<strong>录像</strong>与<strong>课文音频</strong>，方便随时复习。</p><p>• 正式报名前可先预约 <strong>0 越盾免费试听</strong>。</p>',
+        rulesPill: '教学品质承诺与课堂规范',
+        rulesTitle: '课堂规则与管理制度',
+        r1Title: '1. 课前准备与课后复习',
+        r1a: '• 每节课后主动回听课堂<strong>录像</strong>与<strong>课文音频</strong>，练习标准语音语调与口语表达。',
+        r1b: '• 按时完成<strong>课后作业</strong>；<strong>HSK 班级</strong>须认真完成<strong>练习册</strong>题目。',
+        r2Title: '2. 出勤与请假规定',
+        r2a: '• <strong>小组班（4–6人）：</strong>按统一教学进度推进，不另设单独补课；缺席课时可通过完整<strong>课堂录像</strong>补看学习。',
+        r2b: '• <strong>1:1 与 1:2 班级：</strong>请假需提前<strong>至少 4 小时</strong>告知以便免费安排补课；迟到 10–15 分钟请提前说明；无故缺席或课后才请假将<strong>扣除 1 课时</strong>（每期最多请假 <strong>5 课时</strong>）。',
+        r3Title: '3. 保留学籍与缴费期限',
+        r3a: '• 遇不可抗力情况可申请保留学籍，最长 <strong>30 天</strong>（每期仅限 <strong>1 次</strong>）。',
+        r3b: '• <strong>缴费期限：</strong>请在每期或每阶段第一节课开始前完成学费支付。',
+        regPill: '先试听体验 • 无需提前缴费',
+        regTitle: '预约 0 越盾免费试听 & 联系老师',
+        formHeaderTrial: '0 越盾免费试听报名表',
+        lblName: '学员姓名 *',
+        phName: '例如：Le Nguyet Anh',
+        lblPhone: '电话 / Zalo / 微信 *',
+        phPhone: '例如：0982 926 303',
+        lblCourse: '意向课程 *',
+        lblModel: '上课班型 *',
+        lblTrialDate: '日 / 月 / 年 *',
+        lblTrialTime: '试听时间 *',
+        lblNote: '备注',
+        phNote: '如上述时段不便，也可补充 19:00–20:00 或 20:00–21:00 等备用试听时间...',
+        btnTrialSubmit: '<strong>通过 Zalo 发送 0 越盾试听预约</strong>',
+        previewTag: '试听预约确认信息',
+        previewTitle: '发送给老师的留言',
+        btnCopy: '复制',
+        contactLbl: '通过以下联系方式直接联系月英老师：',
+        footerSub: '新 HSK 教程 (HSK 3.0) • 小学英语 • 对外越南语',
+        footerWaLbl: 'WhatsApp：',
+        footerIgLbl: '照片墙：',
+        footerEmailLbl: '邮箱：',
+        footerVisitLbl: '访问量：',
+        pickerPlanLbl: '学费支付方式：',
+        planFull: '整期支付',
+        planBatch10: '10课时一期',
+        pickerNameLbl: '学员姓名（用于生成转账附言）',
+        pickerPayLbl: '应付学费金额',
+        btnCreateQR: '<strong>生成二维码</strong>',
+        wechatModalTag: '复制微信号与留言',
+        wechatModalTitle: '微信 • 黎月英老师',
+        wechatIdLabel: '微信号',
+        btnCopyWechatId: '复制 ID',
+        wechatModalHint: '试听预约留言已自动复制。请复制微信号 <strong>yueying1503</strong>，打开微信添加好友后粘贴留言发送给老师即可！',
+        btnCopyTrialAgain: '<strong>复制留言</strong>',
+        payConfirmTag: '确认转账与回执',
+        payConfirmTitle: '填写确认信息并发送回执',
+        lblPayName: '姓名 *',
+        lblPayPhone: '电话号码 *',
+        lblPayCourse: '课程 *',
+        lblPayStartDate: '开课日期',
+        lblPayStartTime: '开课时间',
+        lblPayGoal: '学习目标',
+        phPayGoal: '例如：口语提升与通过 HSK',
+        lblPaySchedule: '正式上课时间',
+        phPaySchedule: '例如：周一 & 周三 • 19:00 – 20:00',
+        lblPayReceipt: '学费转账回执截图',
+        payReceiptNote: '提示：将复制的留言粘贴到聊天窗口时，请一并附上转账回执截图，方便老师尽快确认。',
+        payPreviewLbl: '完整确认留言内容',
+        btnCopyPaymentMsg: '复制确认留言',
+        paySendChannelsLbl: '通过以下方式发送确认与回执给黎月英老师：',
+        btnBackVietQR: '← 返回 VietQR 二维码',
+        btnCloseModal: '关闭窗口',
+        btnChooseFile: '选择文件',
+        noFileChosen: '未选择任何文件',
+        qrBankBranchTitle: 'VietinBank 越南工商银行 • 庆和分行',
+        qrHolderLbl: '收款人户名',
+        qrAccNumLbl: 'VietinBank 银行账号',
+        qrAmountLbl: '应付学费金额',
+        qrMemoLbl: '转账附言',
+        btnDownloadQR: '保存二维码到手机/电脑',
+        qrIntegratedHint: '二维码已自动包含应付金额与转账附言',
+        btnChangeCourse: '← 更换课程',
+        btnConfirmPaymentReceipt: '确认已付款并发送回执',
+        toastCopiedAcc: '已复制 VietinBank 银行账号！',
+        toastCopiedMemo: '已复制转账附言！'
+      }
+    };
+
+    let currentLang = 'vi';
+    let modalModelKey = 'elite';
+    let modalSelectedCourse = 'H1';
+    let modalSelectedPlan = 'full';
+    let modalSelectedSessions = 45;
+    let modalSelectedPlanDesc = '';
+    let modalHasChosenRemainingCount = false;
+    let currentPopupQrUrl = '';
+    let currentVisitCount = 145;
+    let selectedReceiptFileName = '';
+
+    function copyQrAccountNumber() {
+      const msg = currentLang === 'zh'
+        ? '已复制越银账号！'
+        : (currentLang === 'en' ? 'Copied VietinBank account number!' : 'Đã sao chép số tài khoản VietinBank!');
+      copyText('104873692687', msg);
+    }
+
+    function copyQrMemoText() {
+      const memo = document.getElementById('popup-qr-memo')?.textContent || '';
+      const msg = currentLang === 'zh'
+        ? '已复制转账附言！'
+        : (currentLang === 'en' ? 'Copied transfer note!' : 'Đã sao chép nội dung chuyển khoản!');
+      copyText(memo, msg);
+    }
+
+    function copyWechatIdValue() {
+      const msg = currentLang === 'zh'
+        ? '已复制微信号：yueying1503！'
+        : (currentLang === 'en' ? 'Copied WeChat ID: yueying1503!' : 'Đã sao chép WeChat ID: yueying1503!');
+      copyText('yueying1503', msg);
+    }
+
+    function formatVisitNumber(count, lang = currentLang) {
+      const safeNum = Math.max(0, Number(count) || 0);
+      if (lang === 'en') {
+        return safeNum.toLocaleString('en-US');
+      }
+      return safeNum.toString().replace(/\B(?=(\d{3})+(?!\d))/g, '.');
+    }
+
+    function renderVisitCounter(count) {
+      if (typeof count === 'number' && !Number.isNaN(count) && count >= 0) {
+        currentVisitCount = count;
+      }
+      const el = document.getElementById('visit-counter-value');
+      if (el) {
+        el.textContent = formatVisitNumber(currentVisitCount, currentLang);
+      }
+    }
+
+    function initVisitCounter() {
+      const baseFallback = 145;
+      const storageKey = 'na_class_visit_count_natural_v1';
+      let localCount = baseFallback;
+
+      try {
+        const saved = Number(localStorage.getItem(storageKey));
+        if (!Number.isNaN(saved) && saved >= baseFallback) {
+          localCount = saved + 1;
+        } else {
+          localCount = baseFallback + 1;
+        }
+        localStorage.setItem(storageKey, String(localCount));
+      } catch (err) {
+        localCount = baseFallback + 1;
+      }
+
+      renderVisitCounter(localCount);
+    }
+
+    function getRemainingQuickPresets(totalSessions) {
+      const presets = [];
+      if (totalSessions % 10 === 5) {
+        const maxAllowed = totalSessions - 10;
+        for (let val = 15; val <= maxAllowed; val += 10) {
+          presets.push(val);
+        }
+      } else {
+        for (let val = 10; val < totalSessions; val += 10) {
+          presets.push(val);
+        }
+      }
+      return presets;
+    }
+
+    function getInstallmentChunks(totalSessions, lang = currentLang, modelKey = modalModelKey) {
+      const sLbl = lang === 'zh' ? '课时' : (lang === 'en' ? 'sessions' : 'buổi');
+
+      if (modelKey === 'duo') {
+        const stage1Sessions = 25;
+        const stage2Sessions = Math.max(1, totalSessions - stage1Sessions);
+        const stage1Label = lang === 'zh'
+          ? `第一阶段：${stage1Sessions}${sLbl}`
+          : (lang === 'en' ? `Stage 1: ${stage1Sessions} ${sLbl}` : `Chặng 1: ${stage1Sessions} ${sLbl}`);
+        const stage2Label = lang === 'zh'
+          ? `第二阶段（剩余）：${stage2Sessions}${sLbl}`
+          : (lang === 'en' ? `Stage 2 (Remaining): ${stage2Sessions} ${sLbl}` : `Chặng 2 (Phần còn lại): ${stage2Sessions} ${sLbl}`);
+        return [
+          {
+            key: 'full',
+            sessions: totalSessions,
+            label: lang === 'zh'
+              ? `整期支付（${totalSessions}${sLbl}）`
+              : (lang === 'en' ? `Full course (${totalSessions} ${sLbl})` : `Trọn khóa (${totalSessions} ${sLbl})`),
+            shortLabel: lang === 'zh' ? `整期 ${totalSessions}${sLbl}` : (lang === 'en' ? `Full ${totalSessions} ${sLbl}` : `Trọn khóa ${totalSessions} ${sLbl}`)
+          },
+          {
+            key: 'duo_stage_1',
+            sessions: stage1Sessions,
+            label: stage1Label,
+            shortLabel: `${stage1Sessions} ${sLbl}`
+          },
+          {
+            key: 'duo_stage_2',
+            sessions: stage2Sessions,
+            label: stage2Label,
+            shortLabel: `${stage2Sessions} ${sLbl}`
+          }
+        ];
+      }
+
+      const batchWord = lang === 'zh' ? '第' : (lang === 'en' ? 'Batch ' : 'Đợt ');
+      const finalTag = lang === 'zh' ? '（最后一期）' : (lang === 'en' ? ' (final)' : ' (đợt cuối)');
+      const remBase = lang === 'zh' ? '补齐剩余课时' : (lang === 'en' ? 'Remaining sessions' : 'Đóng hết phần còn lại');
+
+      const baseChunks = [];
+      let rem = totalSessions;
+      let idx = 1;
+      while (rem > 0) {
+        let take = 10;
+        if (totalSessions === 45 && rem === 15) {
+          take = 15;
+        } else if (rem < 10) {
+          take = rem;
+        }
+        const isFinal = (rem - take === 0) && (totalSessions === 45 && take === 15);
+        const label = lang === 'zh'
+          ? `${batchWord}${idx}（${take}${sLbl}）${isFinal ? finalTag : ''}`
+          : `${batchWord}${idx}: ${take} ${sLbl}${isFinal ? finalTag : ''}`;
+        baseChunks.push({
+          key: `batch_${idx}`,
+          sessions: take,
+          label,
+          shortLabel: `${take} ${sLbl}`
+        });
+        rem -= take;
+        idx += 1;
+      }
+
+      const options = [
+        {
+          key: 'full',
+          sessions: totalSessions,
+          label: lang === 'zh'
+            ? `整期支付（${totalSessions}${sLbl}）`
+            : (lang === 'en' ? `Full course (${totalSessions} ${sLbl})` : `Trọn khóa (${totalSessions} ${sLbl})`),
+          shortLabel: lang === 'zh' ? `整期 ${totalSessions}${sLbl}` : (lang === 'en' ? `Full ${totalSessions} ${sLbl}` : `Trọn khóa ${totalSessions} ${sLbl}`)
+        },
+        ...baseChunks
+      ];
+
+      if (totalSessions > 10) {
+        const defaultRemaining = Math.max(1, totalSessions - baseChunks[0].sessions);
+        const shownCount = (modalSelectedPlan === 'remaining_all' && modalHasChosenRemainingCount)
+          ? modalSelectedSessions
+          : defaultRemaining;
+        const buttonLabel = (modalSelectedPlan === 'remaining_all' && modalHasChosenRemainingCount)
+          ? (lang === 'zh'
+            ? `${remBase}（${shownCount}${sLbl}）`
+            : `${remBase} (${shownCount} ${sLbl})`)
+          : remBase;
+
+        options.push({
+          key: 'remaining_all',
+          sessions: shownCount,
+          defaultRemaining,
+          label: buttonLabel,
+          shortLabel: lang === 'zh' ? `剩余 ${shownCount}${sLbl}` : (lang === 'en' ? `Rem. ${shownCount} ${sLbl}` : `Còn lại ${shownCount} ${sLbl}`)
+        });
+      }
+
+      return options;
+    }
+
+    function formatVND(num) {
+      return num.toString().replace(/\B(?=(\d{3})+(?!\d))/g, '.');
+    }
+
+    function removeAccents(str) {
+      return str.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd').replace(/Đ/g, 'D').replace(/\//g, ' ').replace(/\s+/g, ' ').trim();
+    }
+
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      document.getElementById('toast-msg').textContent = msg;
+      toast.classList.remove('translate-y-12', 'opacity-0');
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => toast.classList.add('translate-y-12', 'opacity-0'), 2500);
+    }
+
+    function fallbackCopyToClipboard(text) {
+      let ok = false;
+      const ta = document.createElement('textarea');
+      try {
+        ta.value = text;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed';
+        ta.style.top = '0';
+        ta.style.left = '0';
+        ta.style.width = '2px';
+        ta.style.height = '2px';
+        ta.style.opacity = '0.01';
+        document.body.appendChild(ta);
+        ta.focus();
+        ta.select();
+        ta.setSelectionRange(0, ta.value.length);
+        ok = Boolean(document.execCommand('copy'));
+      } catch (err) {
+        ok = false;
+      } finally {
+        if (ta.parentNode) {
+          ta.parentNode.removeChild(ta);
+        }
+      }
+      return ok;
+    }
+
+    async function copyText(text, msg, options = {}) {
+      const content = String(text ?? '');
+      const defaultCopiedMsg = currentLang === 'zh'
+        ? '已复制！'
+        : (currentLang === 'en' ? 'Copied!' : 'Đã sao chép!');
+      const confirmMsg = msg || defaultCopiedMsg;
+      let copied = false;
+
+      if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+        try {
+          await navigator.clipboard.writeText(content);
+          copied = true;
+        } catch (err) {
+          copied = fallbackCopyToClipboard(content);
+        }
+      } else {
+        copied = fallbackCopyToClipboard(content);
+      }
+
+      if (!options.silent) {
+        const fallbackMsg = currentLang === 'zh'
+          ? '内容已准备好 — 请按 Ctrl+V / 粘贴发送！'
+          : (currentLang === 'en'
+            ? 'Content ready — press Ctrl+V / Paste to send!'
+            : 'Đã chuẩn bị nội dung — hãy nhấn giữ / Ctrl+V để dán!');
+        showToast(copied ? confirmMsg : fallbackMsg);
+      }
+      return copied;
+    }
+
+    function getLatestTrialPreviewMessage() {
+      if (typeof updateTrialPreview === 'function') {
+        updateTrialPreview();
+      }
+      const previewEl = document.getElementById('trial-message-preview');
+      return previewEl ? (previewEl.textContent || '').trim() : '';
+    }
+
+    function buildChannelMessage(channel) {
+      const baseMsg = getLatestTrialPreviewMessage();
+      if (channel === 'wechat') {
+        const suffix = currentLang === 'zh'
+          ? '\n• 微信号：yueying1503'
+          : (currentLang === 'en' ? '\n• WeChat ID: yueying1503' : '\n• WeChat: yueying1503');
+        return baseMsg.includes('yueying1503') ? baseMsg : `${baseMsg}${suffix}`;
+      }
+      return baseMsg;
+    }
+
+    function syncContactChannelLinks(messageText) {
+      const encodedText = encodeURIComponent(messageText || '');
+      const waHref = encodedText
+        ? `https://wa.me/84982926303?text=${encodedText}`
+        : 'https://wa.me/84982926303';
+
+      const waLink = document.getElementById('contact-whatsapp-link');
+      if (waLink) {
+        waLink.href = waHref;
+      }
+
+      const footerWaLink = document.getElementById('footer-whatsapp-link');
+      if (footerWaLink) {
+        footerWaLink.href = waHref;
+      }
+
+      const fbLink = document.getElementById('contact-facebook-link');
+      if (fbLink) {
+        fbLink.href = 'https://www.facebook.com/nguyetanh.1503.lna/';
+      }
+
+      const ttLink = document.getElementById('contact-tiktok-link');
+      if (ttLink) {
+        ttLink.href = 'https://www.tiktok.com/@yueyinglaoshi?is_from_webapp=1&sender_device=pc';
+      }
+
+      const gmailLink = document.getElementById('footer-gmail-link');
+      if (gmailLink) {
+        const subjectText = currentLang === 'zh'
+          ? '预约 0 越盾免费试听课 — 黎月英老师'
+          : (currentLang === 'en'
+            ? 'Free 0 VND Trial Lesson Booking — Miss Nguyet Anh'
+            : 'Đăng ký học thử 0 VNĐ — Cô Nguyệt Anh');
+        gmailLink.href = `https://mail.google.com/mail/?view=cm&fs=1&to=nguyetanh.ji.61@gmail.com&su=${encodeURIComponent(subjectText)}&body=${encodeURIComponent(messageText || '')}`;
+      }
+    }
+
+    async function handleContactChannelClick(event, channel) {
+      const msg = buildChannelMessage(channel);
+      syncContactChannelLinks(msg);
+
+      if (channel === 'zalo') {
+        event.preventDefault();
+        await copyText(msg, currentLang === 'zh' ? '已复制留言并打开 Zalo，请粘贴发送给黎月英老师！' : (currentLang === 'en' ? 'Copied message & opened Zalo — paste to send to Miss Nguyet Anh!' : 'Đã sao chép tin nhắn! Mở Zalo và dán (Ctrl+V / Dán) gửi Cô Nguyệt Anh.'), { silent: false });
+        window.open('https://zalo.me/0982926303', '_blank', 'noopener,noreferrer');
+        return;
+      }
+
+      if (channel === 'facebook') {
+        event.preventDefault();
+        const fbToast = currentLang === 'zh'
+          ? '已复制留言并打开 Facebook，请粘贴发送给黎月英老师！'
+          : (currentLang === 'en'
+            ? 'Copied message & opened Facebook — paste to send to Miss Nguyet Anh!'
+            : 'Đã sao chép tin nhắn! Mở Facebook và dán (Ctrl+V / Dán) gửi Cô Nguyệt Anh.');
+        await copyText(msg, fbToast, { silent: false });
+        window.open('https://www.facebook.com/nguyetanh.1503.lna/', '_blank', 'noopener,noreferrer');
+        return;
+      }
+
+      if (channel === 'whatsapp') {
+        event.preventDefault();
+        const waUrl = `https://wa.me/84982926303?text=${encodeURIComponent(msg)}`;
+        await copyText(msg, currentLang === 'zh' ? '已复制留言并打开 WhatsApp 聊天窗口！' : (currentLang === 'en' ? 'Copied message & opened WhatsApp with pre-filled text!' : 'Đã sao chép tin nhắn và mở WhatsApp kèm nội dung sẵn!'), { silent: false });
+        window.open(waUrl, '_blank', 'noopener,noreferrer');
+        return;
+      }
+
+      if (channel === 'wechat') {
+        if (event && typeof event.preventDefault === 'function') {
+          event.preventDefault();
+        }
+        const wechatToast = currentLang === 'zh'
+          ? '已复制试听留言并打开微信号复制窗口（ID: yueying1503）！'
+          : (currentLang === 'en'
+            ? 'Copied trial message & opened WeChat ID window (ID: yueying1503)!'
+            : 'Đã sao chép tin nhắn & mở cửa sổ sao chép WeChat ID: yueying1503!');
+        await copyText(msg, wechatToast, { silent: false });
+        const wechatModal = document.getElementById('wechat-qr-modal');
+        if (wechatModal) {
+          wechatModal.classList.remove('hidden');
+        }
+        return;
+      }
+
+      if (channel === 'tiktok') {
+        event.preventDefault();
+        const ttToast = currentLang === 'zh'
+          ? '已复制留言并打开 TikTok，请粘贴发送给黎月英老师！'
+          : (currentLang === 'en'
+            ? 'Copied message & opened TikTok — paste to send to Miss Nguyet Anh!'
+            : 'Đã sao chép tin nhắn! Mở TikTok và dán (Ctrl+V / Dán) gửi Cô Nguyệt Anh.');
+        await copyText(msg, ttToast, { silent: false });
+        window.open('https://www.tiktok.com/@yueyinglaoshi?is_from_webapp=1&sender_device=pc', '_blank', 'noopener,noreferrer');
+        return;
+      }
+
+      if (channel === 'email') {
+        const gmailLink = document.getElementById('footer-gmail-link');
+        const gmailUrl = gmailLink ? gmailLink.href : 'https://mail.google.com/mail/?view=cm&fs=1&to=nguyetanh.ji.61@gmail.com';
+        const mailToast = currentLang === 'zh'
+          ? '已复制试听留言并打开 Gmail 写信页面！'
+          : (currentLang === 'en'
+            ? 'Copied message & opened Gmail compose!'
+            : 'Đã sao chép tin nhắn & mở trang soạn thư Gmail!');
+        await copyText(msg, mailToast, { silent: false });
+        if (!gmailLink) {
+          event.preventDefault();
+          window.open(gmailUrl, '_blank', 'noopener,noreferrer');
+        }
+      }
+    }
+
+    function closeModal(id) {
+      document.getElementById(id).classList.add('hidden');
+    }
+
+    function openModelDetailModal(modelKey) {
+      const meta = MODEL_META[modelKey];
+      document.getElementById('detail-modal-title').textContent = meta.title[currentLang] || meta.title.vi;
+      document.getElementById('detail-modal-body').innerHTML = meta.detailsHtml[currentLang] || meta.detailsHtml.vi;
+      document.getElementById('detail-modal-choose-btn').textContent = I18N[currentLang].btnChooseCourse;
+      document.getElementById('detail-modal-choose-btn').onclick = () => {
+        closeModal('model-detail-modal');
+        openCoursePickerModal(modelKey);
+      };
+      document.getElementById('model-detail-modal').classList.remove('hidden');
+    }
+
+    function openCoursePickerModal(modelKey) {
+      modalModelKey = modelKey;
+      const meta = MODEL_META[modelKey];
+      modalSelectedCourse = meta.courses[0];
+      modalSelectedPlan = 'full';
+      modalHasChosenRemainingCount = false;
+
+      document.getElementById('picker-model-tag').textContent = meta.title[currentLang] || meta.title.vi;
+      document.getElementById('picker-modal-title').textContent = I18N[currentLang].btnChooseCourse;
+      renderCoursePickerList();
+      document.getElementById('course-picker-modal').classList.remove('hidden');
+    }
+
+    function renderCoursePickerList() {
+      const meta = MODEL_META[modalModelKey];
+      const listEl = document.getElementById('picker-course-list');
+      listEl.innerHTML = meta.courses.map(code => {
+        const c = COURSE_CATALOG[code];
+        const m = c.models[modalModelKey];
+        const total = m.unit * c.sessions;
+        const active = code === modalSelectedCourse;
+        const cTitle = c.name[currentLang] || c.name.vi;
+        const sLbl = c.sessionLabel[currentLang] || c.sessionLabel.vi;
+        return `
+          <button type="button" onclick="selectModalCourse('${code}')"
+                  class="w-full text-left p-4 rounded-2xl border-2 transition-all flex items-center justify-between gap-3 ${active ? 'border-ocean-600 bg-ocean-50' : 'border-blue-100 bg-white hover:border-ocean-500'}">
+            <div>
+              <span class="block text-sm sm:text-base font-bold text-ocean-950 latin-num-font">${cTitle} (${c.sessions} ${sLbl})</span>
+              <span class="block text-xs text-slate-500 mt-0.5 latin-num-font">${formatVND(m.unit)}đ / ${sLbl}</span>
+            </div>
+            <div class="text-right">
+              <span class="block text-sm sm:text-base font-bold text-ocean-600 latin-num-font">${formatVND(total)}đ</span>
+              <span class="block text-[11px] text-slate-500">${I18N[currentLang].planFull}</span>
+            </div>
+          </button>
+        `;
+      }).join('');
+
+      const cObj = COURSE_CATALOG[modalSelectedCourse];
+      const mObj = cObj.models[modalModelKey];
+      const planBox = document.getElementById('picker-plan-box');
+      const optsContainer = document.getElementById('picker-installment-options');
+
+      if (mObj.allowInstallment) {
+        planBox.classList.remove('hidden');
+        const options = getInstallmentChunks(cObj.sessions, currentLang, modalModelKey);
+        if (!options.some(o => o.key === modalSelectedPlan)) {
+          modalSelectedPlan = 'full';
+          modalHasChosenRemainingCount = false;
+        }
+        optsContainer.innerHTML = options.map(opt => {
+          const active = opt.key === modalSelectedPlan;
+          const amt = mObj.unit * opt.sessions;
+          const safeLabel = opt.label.replace(/'/g, "\\'");
+          return `
+            <button type="button" onclick="selectModalPlan('${opt.key}', ${opt.sessions}, '${safeLabel}')"
+                    class="p-2.5 rounded-xl text-left transition-all ${active ? 'border-2 border-ocean-600 bg-ocean-600 text-white' : 'border border-blue-200 bg-white text-ocean-900 hover:border-ocean-500'}">
+              <span class="block text-xs font-semibold latin-num-font">${opt.label}</span>
+              <span class="block text-[11px] mt-0.5 latin-num-font ${active ? 'text-sky-100' : 'text-ocean-700 font-bold'}">${formatVND(amt)}đ</span>
+            </button>
+          `;
+        }).join('');
+
+        let customBox = document.getElementById('picker-remaining-custom-box');
+        if (!customBox) {
+          customBox = document.createElement('div');
+          customBox.id = 'picker-remaining-custom-box';
+          customBox.className = 'mt-3 pt-3 border-t border-blue-200/80 space-y-2.5';
+          planBox.appendChild(customBox);
+        }
+
+        if (modalModelKey !== 'duo' && modalSelectedPlan === 'remaining_all') {
+          const sLbl = cObj.sessionLabel[currentLang] || cObj.sessionLabel.vi;
+          const presets = getRemainingQuickPresets(cObj.sessions);
+          const quickTitle = currentLang === 'zh'
+            ? '请选择剩余课时档位：'
+            : (currentLang === 'en' ? 'Select a remaining session preset:' : 'Chọn mốc số buổi phần còn lại:');
+
+          customBox.classList.remove('hidden');
+          customBox.innerHTML = `
+            <span class="block text-[11px] font-semibold text-ocean-900">${quickTitle}</span>
+            <div class="flex flex-wrap items-center gap-2">
+              ${presets.map(pVal => {
+                const isPicked = modalHasChosenRemainingCount && Number(modalSelectedSessions) === Number(pVal);
+                return `
+                  <button type="button" onclick="chooseRemainingPreset(${pVal})"
+                          class="px-3 py-1.5 rounded-lg text-xs font-bold latin-num-font transition-all ${isPicked ? 'bg-amber-500 text-slate-950 shadow-xs' : 'bg-white text-ocean-800 border border-blue-200 hover:border-ocean-500'}">
+                    ${pVal} ${sLbl}
+                  </button>
+                `;
+              }).join('')}
+            </div>
+          `;
+        } else {
+          customBox.classList.add('hidden');
+          customBox.innerHTML = '';
+        }
+
+        const curOpt = options.find(o => o.key === modalSelectedPlan) || options[0];
+        if (modalModelKey !== 'duo' && modalSelectedPlan === 'remaining_all' && modalHasChosenRemainingCount) {
+          const sLbl = cObj.sessionLabel[currentLang] || cObj.sessionLabel.vi;
+          const remBase = currentLang === 'zh' ? '补齐剩余课时' : (currentLang === 'en' ? 'Remaining sessions' : 'Đóng hết phần còn lại');
+          modalSelectedPlanDesc = currentLang === 'zh'
+            ? `${remBase}（${modalSelectedSessions}${sLbl}）`
+            : `${remBase} (${modalSelectedSessions} ${sLbl})`;
+        } else {
+          modalSelectedSessions = curOpt.sessions;
+          modalSelectedPlanDesc = curOpt.label;
+        }
+      } else {
+        planBox.classList.add('hidden');
+        optsContainer.innerHTML = '';
+        const customBox = document.getElementById('picker-remaining-custom-box');
+        if (customBox) {
+          customBox.classList.add('hidden');
+          customBox.innerHTML = '';
+        }
+        modalSelectedPlan = 'full';
+        modalHasChosenRemainingCount = false;
+        modalSelectedSessions = cObj.sessions;
+        const sLbl = cObj.sessionLabel[currentLang] || cObj.sessionLabel.vi;
+        modalSelectedPlanDesc = `${I18N[currentLang].planFull} ${cObj.sessions} ${sLbl}`;
+      }
+
+      updatePickerPreviewOnly();
+    }
+
+    function chooseRemainingPreset(sessionCount) {
+      const cObj = COURSE_CATALOG[modalSelectedCourse];
+      const allowedPresets = getRemainingQuickPresets(cObj.sessions);
+      const pickedVal = Number(sessionCount);
+      const validVal = allowedPresets.includes(pickedVal)
+        ? pickedVal
+        : (allowedPresets[0] || Math.max(1, cObj.sessions - 10));
+      modalSelectedPlan = 'remaining_all';
+      modalHasChosenRemainingCount = true;
+      modalSelectedSessions = validVal;
+      renderCoursePickerList();
+    }
+
+    function selectModalCourse(code) {
+      modalSelectedCourse = code;
+      modalHasChosenRemainingCount = false;
+      renderCoursePickerList();
+    }
+
+    function selectModalPlan(planKey, sessionsCount, planLabel) {
+      const cObj = COURSE_CATALOG[modalSelectedCourse];
+      modalSelectedPlan = planKey;
+      if (planKey === 'remaining_all') {
+        modalSelectedSessions = sessionsCount || Math.max(1, cObj.sessions - 10);
+        modalSelectedPlanDesc = planLabel || '';
+      } else {
+        modalHasChosenRemainingCount = false;
+        modalSelectedSessions = sessionsCount || cObj.sessions;
+        modalSelectedPlanDesc = planLabel || '';
+      }
+      renderCoursePickerList();
+    }
+
+    function updatePickerPreviewOnly() {
+      const cObj = COURSE_CATALOG[modalSelectedCourse];
+      const mObj = cObj.models[modalModelKey];
+      const sessions = mObj.allowInstallment ? modalSelectedSessions : cObj.sessions;
+      document.getElementById('picker-total-preview').textContent = `${formatVND(mObj.unit * sessions)} VNĐ`;
+    }
+
+    function openDirectVietQRModal() {
+      const cObj = COURSE_CATALOG[modalSelectedCourse];
+      const mObj = cObj.models[modalModelKey];
+      const sessions = mObj.allowInstallment ? modalSelectedSessions : cObj.sessions;
+      const totalVND = mObj.unit * sessions;
+      const sLbl = cObj.sessionLabel[currentLang] || cObj.sessionLabel.vi;
+      const planLabel = (mObj.allowInstallment && modalSelectedPlanDesc)
+        ? modalSelectedPlanDesc
+        : `${I18N[currentLang].planFull} ${cObj.sessions} ${sLbl}`;
+      const modelTitle = MODEL_META[modalModelKey].title[currentLang] || MODEL_META[modalModelKey].title.vi;
+
+      const rawName = (document.getElementById('picker-student-name')?.value || '').trim();
+      const defaultName = (currentLang === 'zh' || currentLang === 'en') ? 'Le Nguyet Anh' : 'Lê Nguyệt Anh';
+      const studentName = rawName.length > 0 ? rawName.replace(/\//g, ' ') : defaultName;
+      const memoDisplay = `${studentName} + ${cObj.code}`;
+      const memoAscii = `${removeAccents(studentName)} + ${cObj.code}`;
+
+      currentPopupQrUrl = `https://img.vietqr.io/image/ICB-104873692687-compact2.png?amount=${totalVND}&addInfo=${encodeURIComponent(memoAscii)}&accountName=LE%20NGUYET%20ANH`;
+
+      document.getElementById('popup-qr-amount').textContent = `${formatVND(totalVND)} VNĐ`;
+      document.getElementById('popup-qr-desc').textContent = `${cObj.name[currentLang] || cObj.name.vi} • ${modelTitle} • ${planLabel}`;
+      document.getElementById('popup-qr-memo').textContent = memoDisplay;
+      document.getElementById('popup-vietqr-img').src = currentPopupQrUrl;
+
+      closeModal('course-picker-modal');
+      document.getElementById('vietqr-popup-modal').classList.remove('hidden');
+    }
+
+    function openPaymentConfirmModal() {
+      const defaultCourseText = document.getElementById('popup-qr-desc')?.textContent || '';
+      const pickerName = (document.getElementById('picker-student-name')?.value || '').trim();
+      const trialName = (document.getElementById('trial-name')?.value || '').trim();
+      const trialPhone = (document.getElementById('trial-phone')?.value || '').trim();
+
+      const payNameEl = document.getElementById('pay-student-name');
+      const payPhoneEl = document.getElementById('pay-student-phone');
+      const payCourseEl = document.getElementById('pay-course-input');
+
+      if (payNameEl && !payNameEl.value.trim()) {
+        payNameEl.value = pickerName || trialName;
+      }
+      if (payPhoneEl && !payPhoneEl.value.trim() && trialPhone) {
+        payPhoneEl.value = trialPhone;
+      }
+      if (payCourseEl) {
+        payCourseEl.value = defaultCourseText;
+      }
+
+      closeModal('vietqr-popup-modal');
+      updatePaymentConfirmPreview();
+      document.getElementById('payment-confirm-modal').classList.remove('hidden');
+    }
+
+    function syncReceiptFileStatusText() {
+      const statusEl = document.getElementById('pay-receipt-status-text');
+      if (!statusEl) return;
+      const dict = I18N[currentLang] || I18N.vi;
+      if (selectedReceiptFileName) {
+        statusEl.textContent = selectedReceiptFileName;
+        statusEl.className = 'text-xs font-semibold text-ocean-950 truncate min-w-0 flex-1 latin-num-font';
+      } else {
+        statusEl.textContent = dict.noFileChosen || 'Chưa chọn tệp nào';
+        statusEl.className = 'text-xs text-slate-600 truncate min-w-0 flex-1';
+      }
+    }
+
+    function handleReceiptFileChange(event) {
+      const file = event?.target?.files?.[0];
+      const wrap = document.getElementById('pay-receipt-preview-wrap');
+      const img = document.getElementById('pay-receipt-preview-img');
+      const nameSpan = document.getElementById('pay-receipt-file-name');
+      if (!file) {
+        selectedReceiptFileName = '';
+        if (wrap) wrap.classList.add('hidden');
+        if (img) img.src = '';
+        if (nameSpan) nameSpan.textContent = '';
+        syncReceiptFileStatusText();
+        updatePaymentConfirmPreview();
+        return;
+      }
+      selectedReceiptFileName = file.name;
+      if (wrap) wrap.classList.remove('hidden');
+      if (nameSpan) nameSpan.textContent = file.name;
+      if (img) {
+        const reader = new FileReader();
+        reader.onload = (e) => {
+          img.src = e.target?.result || '';
+        };
+        reader.readAsDataURL(file);
+      }
+      syncReceiptFileStatusText();
+      updatePaymentConfirmPreview();
+    }
+
+    function formatPayStartDateAndTime() {
+      const dateInput = document.getElementById('pay-start-date');
+      const timeSelect = document.getElementById('pay-start-time');
+      const boxText = document.getElementById('pay-start-ddmmyyyy-text');
+      const wdBadge = document.getElementById('pay-start-weekday-badge');
+      const rangeSpan = document.getElementById('pay-start-time-range');
+
+      const hasDate = Boolean(dateInput && dateInput.value);
+      let dateText = currentLang === 'zh' ? '未选择' : (currentLang === 'en' ? 'Not selected' : 'Chưa chọn');
+      if (hasDate) {
+        const [y, m, d] = dateInput.value.split('-').map(Number);
+        const dt = new Date(y, m - 1, d);
+        const wdLabel = getWeekdayName(dt, currentLang);
+        const ddmmyyyy = `${String(d).padStart(2, '0')}/${String(m).padStart(2, '0')}/${y}`;
+        if (boxText) {
+          boxText.textContent = ddmmyyyy;
+          boxText.className = 'min-w-0 text-sm font-bold text-ocean-950 select-none latin-num-font shrink-0';
+        }
+        if (wdBadge) {
+          wdBadge.textContent = wdLabel;
+          wdBadge.classList.remove('hidden');
+        }
+        dateText = `${ddmmyyyy} (${wdLabel})`;
+      } else {
+        if (boxText) {
+          boxText.textContent = getEmptyDatePlaceholder(currentLang);
+          boxText.className = 'min-w-0 text-sm font-semibold text-slate-400 select-none latin-num-font truncate';
+        }
+        if (wdBadge) {
+          wdBadge.textContent = '';
+          wdBadge.classList.add('hidden');
+        }
+      }
+
+      const rawTime = timeSelect ? timeSelect.value.trim() : '';
+      const parsedStart = rawTime ? parseFlexibleTime(rawTime) : null;
+      const rangeText = parsedStart ? addOneHour(parsedStart) : '';
+      if (rangeSpan) {
+        rangeSpan.textContent = rangeText;
+      }
+      const timeText = parsedStart
+        ? rangeText
+        : (currentLang === 'zh' ? '未选择' : (currentLang === 'en' ? 'Not selected' : 'Chưa chọn'));
+
+      return { dateText, timeText };
+    }
+
+    function buildPaymentConfirmMessage() {
+      const nameVal = (document.getElementById('pay-student-name')?.value || '').trim();
+      const phoneVal = (document.getElementById('pay-student-phone')?.value || '').trim();
+      const courseVal = (document.getElementById('pay-course-input')?.value || '').trim() || (document.getElementById('popup-qr-desc')?.textContent || '').trim();
+      const goalVal = (document.getElementById('pay-goal-input')?.value || '').trim();
+      const scheduleVal = (document.getElementById('pay-schedule-input')?.value || '').trim();
+      const amountVal = (document.getElementById('popup-qr-amount')?.textContent || '').trim();
+      const memoVal = (document.getElementById('popup-qr-memo')?.textContent || '').trim();
+      const { dateText, timeText } = formatPayStartDateAndTime();
+
+      const receiptText = selectedReceiptFileName
+        ? (currentLang === 'zh'
+          ? `已选择截图（${selectedReceiptFileName}，请在聊天中一并发送）`
+          : (currentLang === 'en'
+            ? `Selected (${selectedReceiptFileName} — please attach in chat)`
+            : `Đã chọn ảnh (${selectedReceiptFileName} — vui lòng gửi kèm trên chat)`))
+        : (currentLang === 'zh'
+          ? '请在聊天中附上转账回执截图'
+          : (currentLang === 'en'
+            ? 'Please attach transfer receipt photo in chat'
+            : 'Vui lòng gửi kèm ảnh biên lai chuyển khoản trên chat'));
+
+      if (currentLang === 'en') {
+        return (
+          `Hello Miss Nguyet Anh, I have completed tuition payment and would like to confirm:\n` +
+          `• Full name: ${nameVal || '(Not entered)'}\n` +
+          `• Phone number: ${phoneVal || '(Not entered)'}\n` +
+          `• Course: ${courseVal}\n` +
+          `• Start date: ${dateText}\n` +
+          `• Start time: ${timeText}\n` +
+          `• Learning goal: ${goalVal || '(Not entered)'}\n` +
+          `• Confirmed schedule: ${scheduleVal || '(Not entered)'}\n` +
+          `• Amount: ${amountVal}\n` +
+          `• Transfer note: ${memoVal}\n` +
+          `• Receipt photo: ${receiptText}`
+        );
+      }
+
+      if (currentLang === 'zh') {
+        return (
+          `月英老师您好，我已完成学费转账，申请确认报名信息：\n` +
+          `• 姓名：${nameVal || '（未填写）'}\n` +
+          `• 电话号码：${phoneVal || '（未填写）'}\n` +
+          `• 课程：${courseVal}\n` +
+          `• 开课日期：${dateText}\n` +
+          `• 开课时间：${timeText}\n` +
+          `• 学习目标：${goalVal || '（未填写）'}\n` +
+          `• 正式上课时间：${scheduleVal || '（未填写）'}\n` +
+          `• 金额：${amountVal}\n` +
+          `• 转账附言：${memoVal}\n` +
+          `• 转账回执截图：${receiptText}`
+        );
+      }
+
+      return (
+        `Chào Cô Nguyệt Anh, em đã chuyển khoản học phí và gửi thông tin xác nhận:\n` +
+        `• Họ và tên: ${nameVal || '(Chưa nhập)'}\n` +
+        `• Số điện thoại: ${phoneVal || '(Chưa nhập)'}\n` +
+        `• Khóa học: ${courseVal}\n` +
+        `• Ngày bắt đầu học: ${dateText}\n` +
+        `• Giờ bắt đầu học: ${timeText}\n` +
+        `• Mục tiêu học tập: ${goalVal || '(Chưa nhập)'}\n` +
+        `• Lịch học chính thức: ${scheduleVal || '(Chưa nhập)'}\n` +
+        `• Số tiền: ${amountVal}\n` +
+        `• Nội dung CK: ${memoVal}\n` +
+        `• Ảnh biên lai: ${receiptText}`
+      );
+    }
+
+    function updatePaymentConfirmPreview() {
+      const preEl = document.getElementById('payment-confirm-preview');
+      if (preEl) {
+        preEl.textContent = buildPaymentConfirmMessage();
+      }
+    }
+
+    async function copyPaymentConfirmMessage() {
+      const msg = buildPaymentConfirmMessage();
+      const doneText = currentLang === 'zh'
+        ? '已复制确认留言，请在聊天中附上回执截图发送给老师！'
+        : (currentLang === 'en'
+          ? 'Copied confirmation message — attach your receipt photo in chat!'
+          : 'Đã sao chép tin nhắn xác nhận! Hãy dán và gửi kèm ảnh biên lai cho cô nhé.');
+      return copyText(msg, doneText);
+    }
+
+    async function handlePaymentChannelSend(event, channel) {
+      const msg = buildPaymentConfirmMessage();
+      if (channel === 'zalo') {
+        event.preventDefault();
+        await copyText(msg, 'Đã sao chép tin nhắn xác nhận! Mở Zalo, dán nội dung và gửi kèm ảnh biên lai cho Cô Nguyệt Anh.');
+        window.open('https://zalo.me/0982926303', '_blank', 'noopener,noreferrer');
+        return;
+      }
+      if (channel === 'wechat') {
+        event.preventDefault();
+        await copyText(msg, 'Đã sao chép tin nhắn xác nhận & mở WeChat ID: yueying1503 (nhớ gửi kèm ảnh biên lai)!');
+        document.getElementById('wechat-qr-modal')?.classList.remove('hidden');
+        return;
+      }
+      if (channel === 'tiktok') {
+        event.preventDefault();
+        await copyText(msg, 'Đã sao chép tin nhắn xác nhận! Mở TikTok, dán nội dung và gửi kèm ảnh biên lai cho Cô Nguyệt Anh.');
+        window.open('https://www.tiktok.com/@yueyinglaoshi?is_from_webapp=1&sender_device=pc', '_blank', 'noopener,noreferrer');
+        return;
+      }
+      if (channel === 'facebook') {
+        event.preventDefault();
+        await copyText(msg, 'Đã sao chép tin nhắn xác nhận! Mở Facebook, dán nội dung và gửi kèm ảnh biên lai cho Cô Nguyệt Anh.');
+        window.open('https://www.facebook.com/nguyetanh.1503.lna/', '_blank', 'noopener,noreferrer');
+      }
+    }
+
+    async function downloadVietQRImage() {
+      const memo = document.getElementById('popup-qr-memo').textContent.replace(/\s+/g, '_');
+      const filename = `VietQR_${memo}.png`;
+      try {
+        const resp = await fetch(currentPopupQrUrl, { mode: 'cors' });
+        const blob = await resp.blob();
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = filename;
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        URL.revokeObjectURL(url);
+        showToast(currentLang === 'zh' ? '已保存含金额与附言的二维码！' : (currentLang === 'en' ? 'Downloaded QR code with amount & reference!' : 'Đã tải mã QR kèm số tiền & nội dung về máy!'));
+      } catch (err) {
+        window.open(currentPopupQrUrl, '_blank', 'noopener,noreferrer');
+      }
+    }
+
+    function parseFlexibleTime(rawStr) {
+      if (!rawStr) return null;
+      let s = rawStr.trim().toLowerCase().replace(/h/g, ':').replace(/\s+/g, '');
+      if (/^\d{1,2}$/.test(s)) {
+        const h = Number(s);
+        return (h >= 7 && h <= 21) ? `${String(h).padStart(2, '0')}:00` : null;
+      }
+      const m = s.match(/^(\d{1,2}):(\d{1,2})$/);
+      if (!m) return null;
+      const h = Number(m[1]), min = Number(m[2]);
+      if (h < 7 || h > 21 || (h === 21 && min > 0) || min < 0 || min > 59) return null;
+      return `${String(h).padStart(2, '0')}:${String(min).padStart(2, '0')}`;
+    }
+
+    function addOneHour(startHHMM) {
+      const [hh, mm] = startHHMM.split(':').map(Number);
+      return `${startHHMM} – ${String((hh + 1) % 24).padStart(2, '0')}:${String(mm).padStart(2, '0')}`;
+    }
+
+    function getWeekdayName(dateObj, lang = currentLang) {
+      const daysMap = {
+        vi: { 0: 'Chủ Nhật', 1: 'Thứ 2', 2: 'Thứ 3', 3: 'Thứ 4', 4: 'Thứ 5', 5: 'Thứ 6', 6: 'Thứ 7' },
+        en: { 0: 'Sun', 1: 'Mon', 2: 'Tue', 3: 'Wed', 4: 'Thu', 5: 'Fri', 6: 'Sat' },
+        zh: { 0: '周日', 1: '周一', 2: '周二', 3: '周三', 4: '周四', 5: '周五', 6: '周六' }
+      };
+      return (daysMap[lang] || daysMap.vi)[dateObj.getDay()];
+    }
+
+    function getEmptyDatePlaceholder(lang = currentLang) {
+      return lang === 'zh' ? '日 / 月 / 年' : (lang === 'en' ? 'Day / Month / Year' : 'Ngày / Tháng / Năm');
+    }
+
+    function populateTrialDateOptions() {
+      const dateInput = document.getElementById('trial-date-input');
+      const timeInput = document.getElementById('trial-time-input');
+      const wdInside = document.getElementById('trial-weekday-inside');
+      const boxText = document.getElementById('trial-ddmmyyyy-box-text');
+      const durPreview = document.getElementById('trial-duration-preview');
+      if (dateInput) dateInput.value = '';
+      if (timeInput) timeInput.value = '';
+      if (boxText) {
+        boxText.textContent = getEmptyDatePlaceholder(currentLang);
+        boxText.className = 'min-w-0 text-sm font-semibold text-slate-400 select-none latin-num-font truncate';
+      }
+      if (wdInside) {
+        wdInside.textContent = '';
+        wdInside.classList.add('hidden');
+      }
+      if (durPreview) durPreview.textContent = '';
+    }
+
+    function formatSelectedDateAndSlot() {
+      const dateInput = document.getElementById('trial-date-input');
+      const timeInput = document.getElementById('trial-time-input');
+      const wdInside = document.getElementById('trial-weekday-inside');
+      const boxText = document.getElementById('trial-ddmmyyyy-box-text');
+      const durPreview = document.getElementById('trial-duration-preview');
+
+      const hasDate = Boolean(dateInput && dateInput.value);
+      const rawTime = timeInput ? timeInput.value.trim() : '';
+      const parsedStart = rawTime ? parseFlexibleTime(rawTime) : null;
+      const rangeText = parsedStart ? addOneHour(parsedStart) : '';
+
+      let datePart = '';
+      let wd = null;
+      if (hasDate) {
+        const [y, m, d] = dateInput.value.split('-').map(Number);
+        const dt = new Date(y, m - 1, d);
+        wd = dt.getDay();
+        const wdLabel = getWeekdayName(dt, currentLang);
+        const dd = String(d).padStart(2, '0');
+        const mm = String(m).padStart(2, '0');
+        const ddmmyyyy = `${dd}/${mm}/${y}`;
+        if (boxText) {
+          boxText.textContent = ddmmyyyy;
+          boxText.className = 'min-w-0 text-sm font-bold text-ocean-950 select-none latin-num-font shrink-0';
+        }
+        if (wdInside) {
+          wdInside.textContent = wdLabel;
+          wdInside.classList.remove('hidden');
+          wdInside.className = (wd === 0 || wd === 6)
+            ? 'text-[11px] font-bold text-amber-800 bg-amber-100 px-2 py-0.5 rounded-md shrink-0 whitespace-nowrap latin-num-font'
+            : 'text-[11px] font-bold text-ocean-700 bg-blue-100/90 px-2 py-0.5 rounded-md shrink-0 whitespace-nowrap latin-num-font';
+        }
+        datePart = `${ddmmyyyy} (${wdLabel})`;
+      } else {
+        if (boxText) {
+          boxText.textContent = getEmptyDatePlaceholder(currentLang);
+          boxText.className = 'min-w-0 text-sm font-semibold text-slate-400 select-none latin-num-font truncate';
+        }
+        if (wdInside) {
+          wdInside.textContent = '';
+          wdInside.classList.add('hidden');
+        }
+      }
+
+      if (durPreview) {
+        if (!parsedStart) {
+          durPreview.textContent = '';
+        } else {
+          durPreview.textContent = rangeText;
+          durPreview.className = 'inline-block mt-1 text-xs font-semibold text-emerald-700 latin-num-font';
+        }
+      }
+
+      const notSelectedDate = currentLang === 'zh' ? '未选择日期' : (currentLang === 'en' ? 'Not selected' : 'Chưa chọn ngày');
+      const notSelectedTime = currentLang === 'zh' ? '未选择时间' : (currentLang === 'en' ? 'Not selected' : 'Chưa chọn giờ');
+      return {
+        hasDate,
+        hasTime: Boolean(parsedStart),
+        dateText: hasDate ? datePart : notSelectedDate,
+        timeText: parsedStart ? rangeText : notSelectedTime
+      };
+    }
+
+    function onTrialCourseChange() {
+      const courseCode = document.getElementById('trial-course').value;
+      const modelSelect = document.getElementById('trial-model');
+      if (!courseCode || !COURSE_CATALOG[courseCode]) {
+        Array.from(modelSelect.options).forEach(opt => {
+          opt.disabled = false;
+        });
+        updateTrialPreview();
+        return;
+      }
+      const course = COURSE_CATALOG[courseCode];
+      Array.from(modelSelect.options).forEach(opt => {
+        if (!opt.value) {
+          opt.disabled = false;
+        } else {
+          opt.disabled = !course.models[opt.value];
+        }
+      });
+      if (modelSelect.value && !course.models[modelSelect.value]) {
+        modelSelect.value = '';
+      }
+      updateTrialPreview();
+    }
+
+    const REQUIRED_FIELD_MESSAGES = {
+      vi: 'Vui lòng điền vào trường này.',
+      en: 'Please fill out this field.',
+      zh: '请填写此字段。'
+    };
+
+    function getRequiredFieldMessage(lang = currentLang) {
+      return REQUIRED_FIELD_MESSAGES[lang] || REQUIRED_FIELD_MESSAGES.vi;
+    }
+
+    function isRequiredFieldEmpty(el) {
+      if (!el || !el.hasAttribute('required')) return false;
+      const type = (el.getAttribute('type') || '').toLowerCase();
+      if (type === 'checkbox' || type === 'radio') {
+        return !el.checked;
+      }
+      return !el.value || el.value.trim() === '';
+    }
+
+    function syncRequiredFieldValidationMessage(el, lang = currentLang) {
+      if (!el || !el.hasAttribute('required') || typeof el.setCustomValidity !== 'function') return;
+      if (isRequiredFieldEmpty(el)) {
+        el.setCustomValidity(getRequiredFieldMessage(lang));
+      } else {
+        el.setCustomValidity('');
+      }
+    }
+
+    function syncAllRequiredValidationMessages(lang = currentLang) {
+      const fields = document.querySelectorAll('input[required], select[required], textarea[required]');
+      fields.forEach(el => {
+        syncRequiredFieldValidationMessage(el, lang);
+      });
+    }
+
+    function initRequiredFieldValidationListeners() {
+      const fields = document.querySelectorAll('input[required], select[required], textarea[required]');
+      fields.forEach(el => {
+        if (el.dataset.reqValidationBound === 'true') return;
+        el.dataset.reqValidationBound = 'true';
+
+        el.addEventListener('invalid', () => {
+          syncRequiredFieldValidationMessage(el, currentLang);
+        });
+
+        el.addEventListener('input', () => {
+          syncRequiredFieldValidationMessage(el, currentLang);
+        });
+
+        el.addEventListener('change', () => {
+          syncRequiredFieldValidationMessage(el, currentLang);
+        });
+      });
+      syncAllRequiredValidationMessages(currentLang);
+    }
+
+    function updateTrialPreview() {
+      const rawName = document.getElementById('trial-name').value.trim();
+      const phoneVal = document.getElementById('trial-phone').value.trim();
+      const courseCode = document.getElementById('trial-course').value;
+      const modelKey = document.getElementById('trial-model').value;
+      const noteVal = document.getElementById('trial-note').value.trim();
+      const { dateText, timeText } = formatSelectedDateAndSlot();
+
+      const courseTitle = (courseCode && COURSE_CATALOG[courseCode])
+        ? (COURSE_CATALOG[courseCode].name[currentLang] || COURSE_CATALOG[courseCode].name.vi)
+        : (currentLang === 'zh' ? '未选择' : (currentLang === 'en' ? 'Not selected' : 'Chưa chọn'));
+
+      const modelTitle = (modelKey && MODEL_META[modelKey])
+        ? (MODEL_META[modelKey].title[currentLang] || MODEL_META[modelKey].title.vi)
+        : (currentLang === 'zh' ? '未选择' : (currentLang === 'en' ? 'Not selected' : 'Chưa chọn'));
+
+      let renderedMessage = '';
+      if (currentLang === 'en') {
+        renderedMessage =
+          `Hello Miss Nguyet Anh, I would like to book a FREE 0 VND trial lesson first:\n` +
+          `• Full name: ${rawName || '(Not entered)'}\n` +
+          `• Phone / Zalo / WeChat: ${phoneVal || '(Not entered)'}\n` +
+          `• Course: ${courseTitle}\n` +
+          `• Class format: ${modelTitle}\n` +
+          `• Day / Month / Year: ${dateText}\n` +
+          `• Trial time: ${timeText}` +
+          (noteVal ? `\n• Notes: ${noteVal}` : '');
+      } else if (currentLang === 'zh') {
+        renderedMessage =
+          `月英老师您好，我想先预约 0 越盾免费试听课：\n` +
+          `• 姓名：${rawName || '（未填写）'}\n` +
+          `• 联系方式：${phoneVal || '（未填写）'}\n` +
+          `• 意向课程：${courseTitle}\n` +
+          `• 意向班型：${modelTitle}\n` +
+          `• 试听日期（日/月/年）：${dateText}\n` +
+          `• 试听时间：${timeText}` +
+          (noteVal ? `\n• 备注：${noteVal}` : '');
+      } else {
+        renderedMessage =
+          `Chào Cô Nguyệt Anh, em muốn đăng ký HỌC THỬ 0 VNĐ trước:\n` +
+          `• Họ tên: ${rawName || '(Chưa nhập họ tên)'}\n` +
+          `• SĐT/Zalo: ${phoneVal || '(Chưa nhập SĐT/Zalo)'}\n` +
+          `• Khóa học quan tâm: ${courseTitle}\n` +
+          `• Hình thức mong muốn: ${modelTitle}\n` +
+          `• Ngày / Tháng / Năm học thử: ${dateText}\n` +
+          `• Giờ học thử: ${timeText}` +
+          (noteVal ? `\n• Ghi chú: ${noteVal}` : '');
+      }
+
+      const previewEl = document.getElementById('trial-message-preview');
+      if (previewEl) {
+        previewEl.textContent = renderedMessage;
+      }
+      syncContactChannelLinks(renderedMessage);
+    }
+
+    async function copyTrialMessage() {
+      const latestMsg = getLatestTrialPreviewMessage();
+      const doneText = currentLang === 'zh'
+        ? '已复制最新试听预约留言！'
+        : (currentLang === 'en' ? 'Copied latest trial message!' : 'Đã sao chép tin nhắn đăng ký học thử mới nhất!');
+      return copyText(latestMsg, doneText);
+    }
+
+    async function handleTrialSubmit(e) {
+      e.preventDefault();
+      const nameVal = document.getElementById('trial-name').value.trim();
+      const phoneVal = document.getElementById('trial-phone').value.trim();
+      const courseVal = document.getElementById('trial-course').value;
+      const modelVal = document.getElementById('trial-model').value;
+      const dateVal = document.getElementById('trial-date-input').value;
+      const timeVal = document.getElementById('trial-time-input').value;
+
+      if (!nameVal || !phoneVal || !courseVal || !modelVal || !dateVal || !timeVal) {
+        const warnMsg = currentLang === 'zh'
+          ? '请先完整填写姓名、联系方式并选择课程、班型、日期与试听时间！'
+          : (currentLang === 'en'
+            ? 'Please fill in your name and contact, and select course, class format, date, and trial time first!'
+            : 'Vui lòng nhập đầy đủ họ tên, SĐT/Zalo và chọn Khóa học, Hình thức lớp, Ngày và Giờ học thử!');
+        showToast(warnMsg);
+        return;
+      }
+
+      const latestMsg = getLatestTrialPreviewMessage();
+      syncContactChannelLinks(latestMsg);
+      await copyText(latestMsg, currentLang === 'zh' ? '已复制试听留言并打开 Zalo，请粘贴发送给黎月英老师！' : (currentLang === 'en' ? 'Copied trial message & opened Zalo — paste to send to Miss Nguyet Anh!' : 'Đã sao chép tin nhắn! Mở Zalo và dán (Ctrl+V / Dán) gửi Cô Nguyệt Anh.'));
+      window.open('https://zalo.me/0982926303', '_blank', 'noopener,noreferrer');
+    }
+
+    function toggleMobileMenu() {
+      document.getElementById('mobile-menu').classList.toggle('hidden');
+    }
+
+    function applyLanguageTranslations(lang) {
+      const dict = I18N[lang] || I18N.vi;
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (dict[key] !== undefined) {
+          el.innerHTML = dict[key];
+        }
+      });
+
+      document.querySelectorAll('[data-i18n-placeholder]').forEach(el => {
+        const key = el.getAttribute('data-i18n-placeholder');
+        if (dict[key] !== undefined) {
+          el.setAttribute('placeholder', dict[key]);
+        }
+      });
+
+      const courseSelect = document.getElementById('trial-course');
+      if (courseSelect) {
+        Array.from(courseSelect.options).forEach(opt => {
+          const c = COURSE_CATALOG[opt.value];
+          if (c) {
+            const cName = c.name[lang] || c.name.vi;
+            const sLbl = c.sessionLabel[lang] || c.sessionLabel.vi;
+            opt.textContent = `${cName} (${c.sessions} ${sLbl})`;
+          }
+        });
+      }
+
+      const modelSelect = document.getElementById('trial-model');
+      if (modelSelect) {
+        Array.from(modelSelect.options).forEach(opt => {
+          const m = MODEL_META[opt.value];
+          if (m) {
+            opt.textContent = m.title[lang] || m.title.vi;
+          }
+        });
+      }
+
+      const phCourse = document.querySelector('option[data-placeholder-course]');
+      if (phCourse) {
+        phCourse.textContent = lang === 'zh' ? '-- 请选择课程 --' : (lang === 'en' ? '-- Choose a course --' : '-- Chọn khóa học --');
+      }
+      const phModel = document.querySelector('option[data-placeholder-model]');
+      if (phModel) {
+        phModel.textContent = lang === 'zh' ? '-- 请选择班型 --' : (lang === 'en' ? '-- Choose a class format --' : '-- Chọn hình thức lớp --');
+      }
+      const phTime = document.querySelector('option[data-placeholder-time]');
+      if (phTime) {
+        phTime.textContent = lang === 'zh' ? '-- 请选择试听时间 --' : (lang === 'en' ? '-- Choose a time slot --' : '-- Chọn giờ học thử --');
+      }
+      const phStartTime = document.querySelector('option[data-placeholder-start-time]');
+      if (phStartTime) {
+        phStartTime.textContent = lang === 'zh' ? '-- 请选择开课时间 --' : (lang === 'en' ? '-- Choose start time --' : '-- Chọn giờ bắt đầu --');
+      }
+    }
+
+    function syncDatePlaceholdersLanguage(lang = currentLang) {
+      const placeholderText = getEmptyDatePlaceholder(lang);
+      const trialDateInput = document.getElementById('trial-date-input');
+      const trialBoxText = document.getElementById('trial-ddmmyyyy-box-text');
+      if (trialBoxText && (!trialDateInput || !trialDateInput.value)) {
+        trialBoxText.textContent = placeholderText;
+      }
+
+      const payDateInput = document.getElementById('pay-start-date');
+      const payBoxText = document.getElementById('pay-start-ddmmyyyy-text');
+      if (payBoxText && (!payDateInput || !payDateInput.value)) {
+        payBoxText.textContent = placeholderText;
+      }
+    }
+
+    function setLanguage(lang) {
+      currentLang = lang;
+      document.documentElement.setAttribute('lang', lang);
+      ['vi', 'en', 'zh'].forEach(code => {
+        const btn = document.getElementById(`lang-${code}`);
+        const extra = code === 'zh' ? ' zh-font' : '';
+        btn.className = (code === lang
+          ? 'lang-pill-btn px-3 py-2 rounded-full bg-ocean-600 text-white shadow-xs transition-all'
+          : 'lang-pill-btn px-3 py-2 rounded-full text-slate-600 hover:text-ocean-600 transition-all') + extra;
+      });
+      applyLanguageTranslations(lang);
+      syncDatePlaceholdersLanguage(lang);
+      syncAllRequiredValidationMessages(lang);
+      syncReceiptFileStatusText();
+      if (typeof syncPopupQrAmountLabel === 'function') {
+        syncPopupQrAmountLabel();
+      }
+      renderVisitCounter(currentVisitCount);
+      updateTrialPreview();
+      updatePaymentConfirmPreview();
+      if (!document.getElementById('course-picker-modal')?.classList.contains('hidden')) {
+        renderCoursePickerList();
+      }
+      syncViewportLayout();
+    }
+
+    function syncViewportLayout() {
+      const vw = Math.min(window.innerWidth || document.documentElement.clientWidth || 1280, document.documentElement.clientWidth || 1280);
+      document.body.dataset.deviceMode = vw < 640 ? 'mobile-sm' : (vw < 1024 ? 'tablet-mobile' : (vw < 1280 ? 'laptop' : 'desktop'));
+      document.querySelectorAll('.model-card').forEach(card => {
+        card.style.width = '100%';
+        card.style.maxWidth = '100%';
+      });
+      if (vw >= 768) {
+        const menu = document.getElementById('mobile-menu');
+        if (menu) menu.classList.add('hidden');
+      }
+    }
+
+    document.querySelectorAll('.model-card, .hover-glow-card, .detail-hover-item').forEach(card => {
+      card.addEventListener('pointermove', (e) => {
+        const rect = card.getBoundingClientRect();
+        const x = e.clientX - rect.left;
+        const y = e.clientY - rect.top;
+        card.style.setProperty('--mx', `${x}px`);
+        card.style.setProperty('--my', `${y}px`);
+      });
+      card.addEventListener('pointerleave', () => {
+        card.style.setProperty('--mx', '50%');
+        card.style.setProperty('--my', '50%');
+      });
+    });
+
+    window.addEventListener('resize', syncViewportLayout, { passive: true });
+    window.addEventListener('orientationchange', syncViewportLayout, { passive: true });
+
+    window.addEventListener('DOMContentLoaded', () => {
+      populateTrialDateOptions();
+      onTrialCourseChange();
+      initRequiredFieldValidationListeners();
+      setLanguage('vi');
+      syncDatePlaceholdersLanguage('vi');
+      updateTrialPreview();
+      initVisitCounter();
+      updatePaymentConfirmPreview();
+      syncViewportLayout();
+    });
+  </script>
+</body>
+</html>
